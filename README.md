@@ -1,7 +1,7 @@
 # YKS Hazırlık — free YKS practice app
 
 A PWA for YKS students that works on phones and desktops. It has:
-- official ÖSYM past exams: TYT and AYT for 2022–2026, 1,250+ questions
+- official ÖSYM past exams: TYT and AYT for 2022–2026, 1,450+ questions
 - exam and practice modes
 - a net calculator, a mistake notebook and statistics
 - Today rings for the daily goal
