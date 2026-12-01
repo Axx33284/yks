@@ -34,7 +34,7 @@ DPI = 200
 NUM_RE = re.compile(r"^\s*(\d{1,2})\.\s*$")
 GROUP_RE = re.compile(r"^\s*(\d{1,2})\s*-\s*(\d{1,2})\.\s*soruları", re.I)
 HEADER_RE = re.compile(r"^\s*\d{4}-(TYT|AYT|YDT)/(\S+)")
-SUBJECT_RANGE_RE = re.compile(r"([A-ZÇĞİÖŞÜa-zçğıöşü][\wçğıöşüÇĞİÖŞÜ ]+?)\s*\((\d+)\s*-\s*(\d+)\)")
+SUBJECT_RANGE_RE = re.compile(r"([A-ZÇĞİÖŞÜa-zçğıöşü][\wçğıöşüÇĞİÖŞÜ \-]+?)\s*\((\d+)\s*-\s*(\d+)\)")
 
 
 def slug(code):
@@ -150,9 +150,14 @@ def main():
         code = header.group(2)
         if code not in by_code:
             sec = {"code": code, "title": "", "subjects": [], "questions": {}, "groups": []}
-            for r, t in lines:
-                if r.y1 < top and t.strip().endswith(("TESTİ", "TESTI")):
-                    sec["title"] = t.strip()
+            head = [(r, t.strip()) for r, t in lines if r.y1 < top and t.strip()]
+            for i, (r, t) in enumerate(head):
+                if t.endswith(("TESTİ", "TESTI")):
+                    title = t
+                    # title wrapped onto two lines? (e.g. "TÜRK DİLİ VE EDEBİYATI-SOSYAL" / "BİLİMLER-1 TESTİ")
+                    if i > 0 and head[i - 1][1].isupper() and not HEADER_RE.match(head[i - 1][1]):
+                        title = head[i - 1][1] + " " + t
+                    sec["title"] = title
             instr = " ".join(t for r, t in lines if r.y1 < top)
             for m in SUBJECT_RANGE_RE.finditer(instr):
                 name = re.sub(r"\s+", " ", m.group(1)).strip()

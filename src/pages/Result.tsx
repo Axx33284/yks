@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
+import { CountUp, Group, PageHeader, Segmented } from '../components/ui'
 import { imgUrl } from '../data'
 import { sectionName, subjectName, useT } from '../i18n'
 import { fmtTime, resolveItems, type ResolvedItem } from '../scoring'
@@ -13,7 +14,7 @@ export default function Result() {
   const attempt = useStore((s) => s.attempts[attemptId])
   const { startAttempt, wrongs } = useStore()
   const [items, setItems] = useState<ResolvedItem[] | null>(null)
-  const [onlyWrong, setOnlyWrong] = useState(true)
+  const [filter, setFilter] = useState<'wrong' | 'all'>('wrong')
   const [open, setOpen] = useState<string | null>(null)
 
   useEffect(() => {
@@ -26,9 +27,10 @@ export default function Result() {
 
   const graded = new Map(attempt.graded?.map((g) => [g.k, g]))
   const scores = attempt.scores ?? []
+  const totals = scores.reduce((s, x) => ({ c: s.c + x.correct, w: s.w + x.wrong, b: s.b + x.blank }), { c: 0, w: 0, b: 0 })
   const hasAlt = items?.some((it) => it.section.groups.filter((g) => g.kind === 'note').length === 2)
   const wrongKeys = attempt.items.filter((k) => graded.get(k)?.r === 'w' && wrongs[k])
-  const list = (items ?? []).filter((it) => !onlyWrong || graded.get(it.k)?.r !== 'c')
+  const list = (items ?? []).filter((it) => filter === 'all' || graded.get(it.k)?.r !== 'c')
 
   const resolve = () => {
     const id = startAttempt({ examId: null, label: `${attempt.label} · ${t('wrongOnes')}`, mode: 'practice', items: wrongKeys, limitSec: 0 })
@@ -36,97 +38,112 @@ export default function Result() {
   }
 
   return (
-    <div className="space-y-5">
-      <header>
-        <p className="text-sm text-muted">{attempt.label}</p>
-        <h1 className="text-2xl font-bold">{t('results')}</h1>
-      </header>
+    <>
+      <PageHeader title={t('results')} subtitle={attempt.label} />
 
-      <section className="rounded-3xl bg-gradient-to-br from-[#2a2f6b] to-[#6f7dff] p-5 text-center text-white">
-        <div className="text-sm opacity-80">{t('totalNet')}</div>
-        <div className="text-6xl font-extrabold tabular-nums">{attempt.totalNet}</div>
-        <div className="mt-1 text-xs opacity-70">{t('netRule')}</div>
-        <div className="mt-3 text-xs opacity-80">
-          {t('timeSpent')}: {fmtTime(attempt.elapsedSec)}
-        </div>
-      </section>
+      <div className="grid grid-cols-1 gap-x-8 lg:grid-cols-[340px_minmax(0,1fr)]">
+        <div>
+          <section className="group mb-7 p-6 text-center">
+            <div className="t-foot text-secondary">{t('totalNet')}</div>
+            <div className="t-large tabular !text-[64px] !leading-[72px] text-tint">
+              <CountUp value={attempt.totalNet ?? 0} decimals={2} />
+            </div>
+            <div className="mt-3 flex justify-center gap-5 t-sub tabular">
+              <span className="text-green-text">✓ {totals.c}</span>
+              <span className="text-red-text">✗ {totals.w}</span>
+              <span className="text-secondary">○ {totals.b}</span>
+            </div>
+            <div className="t-cap mt-3 text-secondary">
+              {t('netRule')} · {t('timeSpent')} {fmtTime(attempt.elapsedSec)}
+            </div>
+          </section>
 
-      <section className="card divide-y divide-line overflow-hidden">
-        <div className="grid grid-cols-[1fr_repeat(4,3rem)] gap-1 px-4 py-2 text-[11px] font-semibold text-muted">
-          <span />
-          <span className="text-center text-ok">{t('correct')}</span>
-          <span className="text-center text-bad">{t('wrong')}</span>
-          <span className="text-center">{t('blank')}</span>
-          <span className="text-center">{t('net')}</span>
-        </div>
-        {scores.map((s) => (
-          <div key={s.code} className="grid grid-cols-[1fr_repeat(4,3rem)] items-center gap-1 px-4 py-3 text-sm">
-            <span className="font-semibold">{sectionName(s.code, s.title, lang)}</span>
-            <span className="text-center tabular-nums text-ok">{s.correct}</span>
-            <span className="text-center tabular-nums text-bad">{s.wrong}</span>
-            <span className="text-center tabular-nums text-muted">{s.blank}</span>
-            <span className="text-center font-bold tabular-nums">{s.net}</span>
+          <div className="mb-7 grid grid-cols-2 gap-2">
+            <button onClick={resolve} disabled={wrongKeys.length === 0} className="btn btn-filled">
+              {t('solveAgain')} ({wrongKeys.length})
+            </button>
+            <Link to="/" className="btn btn-gray">
+              {t('backHome')}
+            </Link>
           </div>
-        ))}
-      </section>
-      {hasAlt && <p className="px-1 text-xs text-muted">{t('altNote')}</p>}
+        </div>
 
-      <div className="grid grid-cols-2 gap-2">
-        <button onClick={resolve} disabled={wrongKeys.length === 0} className="btn btn-accent">
-          {t('solveAgain')} ({wrongKeys.length})
-        </button>
-        <Link to="/" className="btn btn-ghost">
-          {t('backHome')}
-        </Link>
+        <div>
+          <Group footer={hasAlt ? t('altNote') : undefined}>
+            <div className="row t-cap !min-h-9 font-semibold text-secondary">
+              <span className="flex-1" />
+              <span className="w-10 text-center">{t('correctShort')}</span>
+              <span className="w-10 text-center">{t('wrongShort')}</span>
+              <span className="w-12 text-center">{t('net')}</span>
+            </div>
+            {scores.map((s) => (
+              <div key={s.code} className="row">
+                <span className="flex-1">{sectionName(s.code, s.title, lang)}</span>
+                <span className="tabular w-10 text-center text-green-text">{s.correct}</span>
+                <span className="tabular w-10 text-center text-red-text">{s.wrong}</span>
+                <span className="tabular w-12 text-center font-semibold">{s.net}</span>
+              </div>
+            ))}
+          </Group>
+        </div>
       </div>
 
-      <section className="space-y-2">
-        <div className="flex items-center justify-between">
-          <h2 className="font-semibold">{t('review')}</h2>
-          <div className="flex gap-1 rounded-full bg-card2 p-1 text-xs font-semibold">
-            <button onClick={() => setOnlyWrong(true)} className={`rounded-full px-3 py-1 ${onlyWrong ? 'bg-card shadow' : 'text-muted'}`}>
-              {t('onlyWrong')}
-            </button>
-            <button onClick={() => setOnlyWrong(false)} className={`rounded-full px-3 py-1 ${!onlyWrong ? 'bg-card shadow' : 'text-muted'}`}>
-              {t('all')}
-            </button>
-          </div>
+      <div className="mb-3 flex items-center justify-between gap-3">
+        <h2 className="t-title3">{t('review')}</h2>
+        <div className="w-56">
+          <Segmented
+            value={filter}
+            onChange={setFilter}
+            options={[
+              { value: 'wrong', label: t('onlyWrong') },
+              { value: 'all', label: t('all') },
+            ]}
+          />
         </div>
-        {!items && <p className="text-muted">{t('loading')}</p>}
+      </div>
+      {!items && <p className="t-sub text-secondary">{t('loading')}</p>}
+      <div className="group">
         {list.map((it) => {
           const g = graded.get(it.k)
           const your = attempt.answers[it.k]
+          const isOpen = open === it.k
           return (
-            <div key={it.k} className="card overflow-hidden">
-              <button className="flex w-full items-center gap-3 p-3 text-start" onClick={() => setOpen(open === it.k ? null : it.k)}>
+            <div key={it.k} className="row !block !p-0">
+              <button className="flex w-full items-center gap-3 px-4 py-2.5 text-start" onClick={() => setOpen(isOpen ? null : it.k)} aria-expanded={isOpen}>
                 <span
-                  className={`grid size-9 place-items-center rounded-xl text-sm font-bold text-white ${
-                    g?.r === 'c' ? 'bg-ok' : g?.r === 'w' ? 'bg-bad' : 'bg-muted'
+                  className={`tabular grid size-8 shrink-0 place-items-center rounded-full text-[14px] font-semibold text-white ${
+                    g?.r === 'c' ? 'bg-green' : g?.r === 'w' ? 'bg-red' : 'bg-tertiary'
                   }`}
                 >
                   {it.q.n}
                 </span>
-                <div className="flex-1 text-sm">
-                  <div className="font-semibold">
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate">
                     {sectionName(it.section.code, it.section.title, lang)}
-                    {it.q.subject && <span className="text-muted"> · {subjectName(it.q.subject, lang)}</span>}
-                  </div>
-                  <div className="text-xs text-muted">
-                    {t('yourAnswer')}: <b>{your ?? '—'}</b> · {t('correctAnswer')}: <b className="text-ok">{it.q.answer}</b>
-                    {g && !g.counted && ' · (—)'}
-                  </div>
-                </div>
+                    {it.q.subject && <span className="text-secondary"> · {subjectName(it.q.subject, lang)}</span>}
+                  </span>
+                  <span className="t-foot text-secondary">
+                    {t('yourAnswer')} <b className="text-label">{your ?? '—'}</b> · {t('correctAnswer')}{' '}
+                    <b className="text-green-text">{it.q.answer}</b>
+                  </span>
+                </span>
               </button>
-              {open === it.k && (
-                <div className="space-y-2 px-3 pb-3">
-                  {it.group && <img src={imgUrl(it.exam.id, it.group.img)} className="paper w-full" alt="" />}
-                  <img src={imgUrl(it.exam.id, it.q.img)} className="paper w-full" alt="" />
+              {isOpen && (
+                <div className="anim-fade space-y-2 px-4 pb-4">
+                  {it.group && (
+                    <div className="paper">
+                      <img src={imgUrl(it.exam.id, it.group.img)} alt="" />
+                    </div>
+                  )}
+                  <div className="paper">
+                    <img src={imgUrl(it.exam.id, it.q.img)} alt="" />
+                  </div>
                 </div>
               )}
             </div>
           )
         })}
-      </section>
-    </div>
+      </div>
+    </>
   )
 }

@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { IconMistakes } from '../components/Icons'
+import { PageHeader, Segmented } from '../components/ui'
 import { examTitle, imgUrl } from '../data'
 import { sectionName, subjectName, useT } from '../i18n'
 import { resolveItems, type ResolvedItem } from '../scoring'
@@ -20,7 +22,6 @@ export default function Mistakes() {
 
   useEffect(() => {
     let alive = true
-    setItems(null)
     resolveItems(keys).then((r) => alive && setItems(r), () => alive && setItems([]))
     return () => {
       alive = false
@@ -29,74 +30,80 @@ export default function Mistakes() {
   }, [keySig])
 
   const solve = () => {
-    const id = startAttempt({
-      examId: null,
-      label: tab === 'wrong' ? t('mistakes') : t('saved'),
-      mode: 'practice',
-      items: keys,
-      limitSec: 0,
-    })
+    const id = startAttempt({ examId: null, label: tab === 'wrong' ? t('mistakes') : t('saved'), mode: 'practice', items: keys, limitSec: 0 })
     nav(`/play/${id}`)
   }
 
   return (
-    <div className="space-y-4">
-      <h1 className="text-2xl font-bold">{t('mistakes')}</h1>
-      <p className="text-sm text-muted">{t('mistakesSub')}</p>
-
-      <div className="flex gap-1 rounded-full bg-card2 p-1 text-sm font-semibold">
-        {(['wrong', 'saved'] as const).map((x) => (
-          <button
-            key={x}
-            onClick={() => setTab(x)}
-            className={`flex-1 rounded-full py-2 ${tab === x ? 'bg-card shadow' : 'text-muted'}`}
-          >
-            {x === 'wrong' ? t('wrongOnes') : t('saved')} ({Object.keys(x === 'wrong' ? wrongs : bookmarks).length})
-          </button>
-        ))}
+    <>
+      <PageHeader title={t('mistakes')} subtitle={t('mistakesSub')} />
+      <div className="mb-5">
+        <Segmented
+          value={tab}
+          onChange={(v) => {
+            setTab(v)
+            setOpen(null)
+          }}
+          options={[
+            { value: 'wrong', label: `${t('wrongOnes')} (${Object.keys(wrongs).length})` },
+            { value: 'saved', label: `${t('saved')} (${Object.keys(bookmarks).length})` },
+          ]}
+        />
       </div>
 
       {keys.length === 0 ? (
-        <div className="card p-6 text-center text-muted">
-          <p>{t('noMistakes')}</p>
-          <Link to="/tests" className="btn btn-primary mt-4">
+        <div className="anim-pop flex flex-col items-center px-6 py-16 text-center">
+          <span className="mb-4 grid size-16 place-items-center rounded-full bg-fill text-secondary">
+            <IconMistakes className="size-8" />
+          </span>
+          <p className="t-headline mb-1">{t('noMistakes')}</p>
+          <Link to="/tests" className="btn btn-tinted mt-4">
             {t('browseTests')}
           </Link>
         </div>
       ) : (
         <>
-          <button onClick={solve} className="btn btn-accent w-full">
+          <button onClick={solve} className="btn btn-filled mb-6 w-full lg:w-auto">
             {t('solveAgain')} ({keys.length})
           </button>
-          {!items && <p className="text-muted">{t('loading')}</p>}
-          <div className="space-y-2">
-            {items?.map((it) => (
-              <div key={it.k} className="card overflow-hidden">
-                <div className="flex items-center gap-3 p-3">
-                  <button className="flex-1 text-start text-sm" onClick={() => setOpen(open === it.k ? null : it.k)}>
-                    <div className="font-semibold">
-                      {examTitle(it.exam)} · {sectionName(it.section.code, it.section.title, lang)} · {t('question')} {it.q.n}
-                    </div>
-                    {it.q.subject && <div className="text-xs text-muted">{subjectName(it.q.subject, lang)}</div>}
-                  </button>
-                  <button
-                    onClick={() => (tab === 'wrong' ? removeWrong(it.k) : toggleBookmark(it.k))}
-                    className="text-xs text-muted underline"
-                  >
-                    {t('remove')}
-                  </button>
-                </div>
-                {open === it.k && (
-                  <div className="space-y-2 px-3 pb-3">
-                    {it.group && <img src={imgUrl(it.exam.id, it.group.img)} className="paper w-full" alt="" />}
-                    <img src={imgUrl(it.exam.id, it.q.img)} className="paper w-full" alt="" />
+          {!items && <p className="t-sub text-secondary">{t('loading')}</p>}
+          <div key={tab} className="group anim-fade">
+            {items?.map((it) => {
+              const isOpen = open === it.k
+              return (
+                <div key={it.k} className="row !block !p-0">
+                  <div className="flex items-center gap-2 px-4 py-2.5">
+                    <button className="min-w-0 flex-1 text-start" onClick={() => setOpen(isOpen ? null : it.k)} aria-expanded={isOpen}>
+                      <span className="block truncate">
+                        {examTitle(it.exam)} · {sectionName(it.section.code, it.section.title, lang)} · {t('question')} {it.q.n}
+                      </span>
+                      {it.q.subject && <span className="t-foot text-secondary">{subjectName(it.q.subject, lang)}</span>}
+                    </button>
+                    <button
+                      onClick={() => (tab === 'wrong' ? removeWrong(it.k) : toggleBookmark(it.k))}
+                      className="btn btn-plain t-sub !text-red-text"
+                    >
+                      {t('remove')}
+                    </button>
                   </div>
-                )}
-              </div>
-            ))}
+                  {isOpen && (
+                    <div className="anim-fade space-y-2 px-4 pb-4">
+                      {it.group && (
+                        <div className="paper">
+                          <img src={imgUrl(it.exam.id, it.group.img)} alt="" />
+                        </div>
+                      )}
+                      <div className="paper">
+                        <img src={imgUrl(it.exam.id, it.q.img)} alt="" />
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )
+            })}
           </div>
         </>
       )}
-    </div>
+    </>
   )
 }

@@ -1,7 +1,14 @@
 # YKS Hazırlık — free YKS practice app
 
-A mobile-first PWA for YKS students: official ÖSYM past exams, exam and practice modes, a net calculator,
-a mistake notebook, statistics, and an Arabic, Turkish and English interface. Progress is saved on the device.
+A PWA for YKS students that works on phones and desktops. It has:
+- official ÖSYM past exams: TYT and AYT for 2022–2026, 1,250+ questions
+- exam and practice modes
+- a net calculator, a mistake notebook and statistics
+- Today rings for the daily goal
+- light and dark appearance
+- an Arabic, Turkish and English interface
+
+Progress is saved on the device.
 
 ## Run it locally
 ```

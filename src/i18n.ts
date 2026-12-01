@@ -150,6 +150,38 @@ const dict = {
   inProgress: { ar: 'قيد الحل', tr: 'Devam ediyor', en: 'In progress' },
   answered: { ar: 'مُجاب', tr: 'cevaplandı', en: 'answered' },
   delete: { ar: 'حذف', tr: 'Sil', en: 'Delete' },
+  // v2
+  today: { ar: 'اليوم', tr: 'Bugün', en: 'Today' },
+  ringQuestions: { ar: 'الأسئلة', tr: 'Soru', en: 'Questions' },
+  ringAccuracy: { ar: 'الدقة', tr: 'Doğruluk', en: 'Accuracy' },
+  ringMinutes: { ar: 'الدقائق', tr: 'Dakika', en: 'Minutes' },
+  goal: { ar: 'الهدف', tr: 'Hedef', en: 'Goal' },
+  dailyGoal: { ar: 'هدف الأسئلة اليومي', tr: 'Günlük soru hedefi', en: 'Daily question goal' },
+  appearance: { ar: 'المظهر', tr: 'Görünüm', en: 'Appearance' },
+  automatic: { ar: 'تلقائي', tr: 'Otomatik', en: 'Automatic' },
+  appearanceHint: {
+    ar: '«تلقائي» يتبع إعدادات جهازك.',
+    tr: '“Otomatik” cihazının ayarını izler.',
+    en: '“Automatic” follows your device setting.',
+  },
+  netCalc: { ar: 'حاسبة الصافي', tr: 'Net Hesaplama', en: 'Net Calculator' },
+  netCalcDesc: { ar: 'أدخل عدد الإجابات الصحيحة والخاطئة لكل قسم', tr: 'Her test için doğru ve yanlış sayını gir', en: 'Enter correct and wrong counts per section' },
+  examsSolved: { ar: 'امتحانات محلولة', tr: 'sınav çözüldü', en: 'exams solved' },
+  solved: { ar: 'تم الحل', tr: 'Çözüldü', en: 'Solved' },
+  quickActions: { ar: 'اختصارات', tr: 'Kısayollar', en: 'Shortcuts' },
+  newest: { ar: 'أحدث امتحان', tr: 'En yeni sınav', en: 'Newest exam' },
+  startNow: { ar: 'ابدأ الآن', tr: 'Hemen başla', en: 'Start now' },
+  bestNet: { ar: 'أفضل صافي', tr: 'En iyi net', en: 'Best net' },
+  sections: { ar: 'الأقسام', tr: 'Testler', en: 'Sections' },
+  min: { ar: 'د', tr: 'dk', en: 'min' },
+  remaining: { ar: 'متبقٍ', tr: 'kaldı', en: 'left' },
+  keyboardHint: {
+    ar: 'لوحة المفاتيح: A–E للإجابة، ← → للتنقل',
+    tr: 'Klavye: A–E cevap, ← → gezin',
+    en: 'Keyboard: A–E to answer, ← → to move',
+  },
+  wrongShort: { ar: 'خطأ', tr: 'Y', en: 'W' },
+  correctShort: { ar: 'صح', tr: 'D', en: 'C' },
 } as const
 
 export type TKey = keyof typeof dict
@@ -170,6 +202,8 @@ const SECTION_NAMES: Record<string, Record<Lang, string>> = {
   TEM: { ar: 'الرياضيات الأساسية', tr: 'Temel Matematik', en: 'Basic Mathematics' },
   FEN: { ar: 'العلوم', tr: 'Fen Bilimleri', en: 'Science' },
   MAT: { ar: 'الرياضيات', tr: 'Matematik', en: 'Mathematics' },
+  'TDE-SB1': { ar: 'الأدب التركي – الاجتماعيات 1', tr: 'Edebiyat – Sosyal 1', en: 'Literature – Social 1' },
+  SB2: { ar: 'العلوم الاجتماعية 2', tr: 'Sosyal Bilimler 2', en: 'Social Sciences 2' },
 }
 
 const SUBJECT_NAMES: Record<string, Record<Lang, string>> = {
@@ -180,6 +214,12 @@ const SUBJECT_NAMES: Record<string, Record<Lang, string>> = {
   'Fizik': { ar: 'الفيزياء', tr: 'Fizik', en: 'Physics' },
   'Kimya': { ar: 'الكيمياء', tr: 'Kimya', en: 'Chemistry' },
   'Biyoloji': { ar: 'الأحياء', tr: 'Biyoloji', en: 'Biology' },
+  'Türk Dili ve Edebiyatı': { ar: 'اللغة التركية وآدابها', tr: 'Türk Dili ve Edebiyatı', en: 'Turkish Language & Literature' },
+  'Tarih-1': { ar: 'التاريخ 1', tr: 'Tarih-1', en: 'History 1' },
+  'Tarih-2': { ar: 'التاريخ 2', tr: 'Tarih-2', en: 'History 2' },
+  'Coğrafya-1': { ar: 'الجغرافيا 1', tr: 'Coğrafya-1', en: 'Geography 1' },
+  'Coğrafya-2': { ar: 'الجغرافيا 2', tr: 'Coğrafya-2', en: 'Geography 2' },
+  'Felsefe Grubu': { ar: 'مجموعة الفلسفة', tr: 'Felsefe Grubu', en: 'Philosophy group' },
 }
 
 export function sectionName(code: string, title: string, lang: Lang) {

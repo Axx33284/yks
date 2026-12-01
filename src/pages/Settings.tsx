@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
+import { IconMoon, IconSun } from '../components/Icons'
+import { Group, PageHeader, Segmented } from '../components/ui'
 import { LANGS, useT } from '../i18n'
 import { useStore } from '../store'
 
@@ -24,17 +26,17 @@ export default function SettingsPage() {
     const s = useStore.getState()
     const data = {
       app: 'yks-hazirlik',
-      v: 1,
+      v: 2,
       settings: s.settings,
       attempts: s.attempts,
       pins: s.pins,
       bookmarks: s.bookmarks,
       wrongs: s.wrongs,
       activity: s.activity,
+      days: s.days,
     }
-    const blob = new Blob([JSON.stringify(data)], { type: 'application/json' })
     const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }))
     a.download = `yks-progress-${new Date().toISOString().slice(0, 10)}.json`
     a.click()
     URL.revokeObjectURL(a.href)
@@ -52,94 +54,133 @@ export default function SettingsPage() {
   }
 
   return (
-    <div className="space-y-5">
-      <h1 className="text-2xl font-bold">{t('settings')}</h1>
+    <>
+      <PageHeader title={t('settings')} />
+      <div className="grid grid-cols-1 gap-x-6 lg:grid-cols-2">
+        <div>
+          <Group header={t('appearance')} footer={t('appearanceHint')}>
+            <div className="grid grid-cols-3 gap-3 p-4">
+              {(['system', 'light', 'dark'] as const).map((th) => (
+                <button
+                  key={th}
+                  onClick={() => setSettings({ theme: th })}
+                  aria-pressed={settings.theme === th}
+                  className="group/th flex flex-col items-center gap-2"
+                >
+                  <ThemePreview kind={th} selected={settings.theme === th} />
+                  <span className={`t-foot ${settings.theme === th ? 'font-semibold text-tint' : 'text-secondary'}`}>
+                    {th === 'system' ? t('automatic') : t(th)}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </Group>
 
-      <Section title={t('language')}>
-        <div className="grid grid-cols-3 gap-2">
-          {LANGS.map((l) => (
-            <button
-              key={l.code}
-              onClick={() => setSettings({ lang: l.code })}
-              className={`btn ${settings.lang === l.code ? 'btn-primary' : 'btn-ghost'}`}
-            >
-              {l.label}
+          <Group header={t('language')}>
+            <div className="p-3">
+              <Segmented
+                label={t('language')}
+                value={settings.lang}
+                onChange={(v) => setSettings({ lang: v })}
+                options={LANGS.map((l) => ({ value: l.code, label: l.label }))}
+              />
+            </div>
+          </Group>
+
+          <Group header={t('goal')}>
+            <label className="row">
+              <span className="flex-1">{t('dailyGoal')}</span>
+              <select
+                value={settings.dailyGoal}
+                onChange={(e) => setSettings({ dailyGoal: Number(e.target.value) })}
+                className="tabular rounded-[8px] bg-fill px-2 py-1.5 text-tint outline-none"
+              >
+                {[20, 40, 60, 80, 100, 150, 200].map((n) => (
+                  <option key={n} value={n}>
+                    {n}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="row">
+              <span className="flex-1">{t('examDate')}</span>
+              <input
+                type="date"
+                value={settings.examDate}
+                onChange={(e) => e.target.value && setSettings({ examDate: e.target.value })}
+                className="rounded-[8px] bg-fill px-2 py-1.5 text-tint outline-none"
+              />
+            </label>
+          </Group>
+        </div>
+
+        <div>
+          <Group header={t('installApp')} footer={t('installDesc')}>
+            {installEvt ? (
+              <button onClick={() => installEvt.prompt()} className="row text-tint">
+                {t('install')}
+              </button>
+            ) : (
+              <div className="row text-secondary">{t('appName')}</div>
+            )}
+          </Group>
+
+          <Group header={t('backup')} footer={msg || t('backupDesc')}>
+            <button onClick={doExport} className="row text-tint">
+              {t('export')}
             </button>
-          ))}
-        </div>
-      </Section>
-
-      <Section title={t('theme')}>
-        <div className="grid grid-cols-3 gap-2">
-          {(['dark', 'light', 'system'] as const).map((th) => (
-            <button
-              key={th}
-              onClick={() => setSettings({ theme: th })}
-              className={`btn ${settings.theme === th ? 'btn-primary' : 'btn-ghost'}`}
-            >
-              {t(th)}
+            <button onClick={() => fileRef.current?.click()} className="row text-tint">
+              {t('import')}
             </button>
-          ))}
+            <input ref={fileRef} type="file" accept="application/json" hidden onChange={(e) => e.target.files?.[0] && doImport(e.target.files[0])} />
+          </Group>
+
+          <Group>
+            <button onClick={() => confirm(t('resetConfirm')) && resetAll()} className="row text-red-text">
+              {t('reset')}
+            </button>
+          </Group>
+
+          <Group header={t('about')} footer={t('copyright')}>
+            <p className="t-sub p-4 text-secondary">{t('aboutText')}</p>
+          </Group>
         </div>
-      </Section>
-
-      <Section title={t('examDate')}>
-        <input
-          type="date"
-          value={settings.examDate}
-          onChange={(e) => e.target.value && setSettings({ examDate: e.target.value })}
-          className="w-full rounded-xl border border-line bg-card2 px-3 py-3"
-        />
-      </Section>
-
-      <Section title={t('installApp')}>
-        <p className="text-sm text-muted">{t('installDesc')}</p>
-        {installEvt && (
-          <button onClick={() => installEvt.prompt()} className="btn btn-accent mt-3 w-full">
-            {t('install')}
-          </button>
-        )}
-      </Section>
-
-      <Section title={t('backup')}>
-        <p className="text-sm text-muted">{t('backupDesc')}</p>
-        <div className="mt-3 grid grid-cols-2 gap-2">
-          <button onClick={doExport} className="btn btn-ghost">
-            {t('export')}
-          </button>
-          <button onClick={() => fileRef.current?.click()} className="btn btn-ghost">
-            {t('import')}
-          </button>
-        </div>
-        <input
-          ref={fileRef}
-          type="file"
-          accept="application/json"
-          hidden
-          onChange={(e) => e.target.files?.[0] && doImport(e.target.files[0])}
-        />
-        {msg && <p className="mt-2 text-sm text-primary">{msg}</p>}
-        <button
-          onClick={() => confirm(t('resetConfirm')) && resetAll()}
-          className="btn mt-3 w-full bg-bad/10 text-sm text-bad"
-        >
-          {t('reset')}
-        </button>
-      </Section>
-
-      <Section title={t('about')}>
-        <p className="text-sm text-muted">{t('aboutText')}</p>
-        <p className="mt-2 text-xs text-muted">{t('copyright')}</p>
-      </Section>
-    </div>
+      </div>
+    </>
   )
 }
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+/** Mini window preview like iOS / macOS Appearance settings. */
+function ThemePreview({ kind, selected }: { kind: 'system' | 'light' | 'dark'; selected: boolean }) {
+  const light = (
+    <div className="flex h-full flex-col gap-1 bg-[#f2f2f7] p-1.5">
+      <div className="h-2 w-2/3 rounded-sm bg-black/80" />
+      <div className="flex-1 rounded-[4px] bg-white" />
+    </div>
+  )
+  const dark = (
+    <div className="flex h-full flex-col gap-1 bg-black p-1.5">
+      <div className="h-2 w-2/3 rounded-sm bg-white/85" />
+      <div className="flex-1 rounded-[4px] bg-[#1c1c1e]" />
+    </div>
+  )
   return (
-    <section className="card p-4">
-      <h2 className="mb-3 font-semibold">{title}</h2>
-      {children}
-    </section>
+    <span
+      className={`relative block aspect-[4/3] w-full overflow-hidden rounded-[10px] ring-offset-2 ring-offset-[var(--surface)] transition-shadow ${
+        selected ? 'ring-[3px] ring-tint' : 'ring-1 ring-separator'
+      }`}
+    >
+      {kind === 'light' && light}
+      {kind === 'dark' && dark}
+      {kind === 'system' && (
+        <span className="grid h-full grid-cols-2">
+          <span className="overflow-hidden">{light}</span>
+          <span className="overflow-hidden">{dark}</span>
+        </span>
+      )}
+      <span className="absolute bottom-1 end-1 grid size-5 place-items-center rounded-full bg-white/80 text-black/70">
+        {kind === 'dark' ? <IconMoon className="size-3" /> : <IconSun className="size-3" />}
+      </span>
+    </span>
   )
 }

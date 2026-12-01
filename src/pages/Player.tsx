@@ -1,14 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
-import {
-  IconBookmark,
-  IconChevron,
-  IconClock,
-  IconFlag,
-  IconGrid,
-  IconTranslate,
-  IconX,
-} from '../components/Icons'
+import { IconBookmark, IconChevron, IconClock, IconFlag, IconGrid, IconTranslate, IconX } from '../components/Icons'
+import { Badge, Sheet } from '../components/ui'
 import { REPORT_URL } from '../config'
 import { LETTERS, imgUrl, type Letter } from '../data'
 import { sectionName, subjectName, useT } from '../i18n'
@@ -28,8 +21,8 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   const nav = useNavigate()
   const lang = useStore((s) => s.settings.lang)
   const attempt = useStore((s) => s.attempts[attemptId])
-  const { answer, setCurrent, tick, finishAttempt, toggleBookmark, markPracticeResult } = useStore.getState()
   const bookmarks = useStore((s) => s.bookmarks)
+  const { answer, setCurrent, tick, finishAttempt, toggleBookmark, markPracticeResult } = useStore.getState()
 
   const [items, setItems] = useState<ResolvedItem[] | null>(null)
   const [loadErr, setLoadErr] = useState(false)
@@ -50,6 +43,8 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   const isPractice = attempt.mode === 'practice'
   const revealed = isPractice && !!chosen
   const remaining = attempt.limitSec ? attempt.limitSec - attempt.elapsedSec : 0
+  const answeredCount = Object.keys(attempt.answers).length
+  const last = i === attempt.items.length - 1
 
   const finish = useCallback(async () => {
     if (finishing.current) return
@@ -61,7 +56,7 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
     nav(`/result/${attemptId}`, { replace: true })
   }, [items, attempt.items, attemptId, finishAttempt, nav])
 
-  // timer (pauses when the tab is hidden)
+  // timer — pauses while the page is hidden
   useEffect(() => {
     const id = setInterval(() => {
       if (document.visibilityState === 'visible') tick(attemptId, 1)
@@ -76,24 +71,51 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
     }
   }, [remaining, attempt.limitSec, items, finish, t])
 
-  const go = (n: number) => {
-    if (n < 0 || n >= attempt.items.length) return
-    setCurrent(attemptId, n)
-    window.scrollTo({ top: 0 })
-  }
+  const go = useCallback(
+    (n: number) => {
+      if (n < 0 || n >= attempt.items.length) return
+      setCurrent(attemptId, n)
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    },
+    [attempt.items.length, attemptId, setCurrent],
+  )
 
-  const choose = (L: Letter) => {
-    if (!item) return
-    if (isPractice) {
-      if (chosen) return // locked once answered in practice mode
-      answer(attemptId, k, L)
-      markPracticeResult(k, L === item.q.answer)
-      return
+  const choose = useCallback(
+    (L: Letter) => {
+      if (!item) return
+      if (isPractice) {
+        if (chosen) return // locked once answered in practice mode
+        answer(attemptId, k, L)
+        markPracticeResult(k, L === item.q.answer)
+        return
+      }
+      answer(attemptId, k, chosen === L ? null : L)
+    },
+    [item, isPractice, chosen, answer, attemptId, k, markPracticeResult],
+  )
+
+  const confirmFinish = useCallback(() => {
+    const blank = attempt.items.length - Object.keys(useStore.getState().attempts[attemptId].answers).length
+    if (confirm(`${t('finishConfirm')} ${blank}`)) finish()
+  }, [attempt.items.length, attemptId, finish, t])
+
+  // keyboard: A–E answer, arrows move (mirrored in RTL), B bookmark, Esc closes overlays
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (sheet || textOpen || zoom || e.metaKey || e.ctrlKey || e.altKey) return
+      const key = e.key.toUpperCase()
+      if ((LETTERS as string[]).includes(key)) choose(key as Letter)
+      else if (e.key === 'ArrowRight') go(lang === 'ar' ? i - 1 : i + 1)
+      else if (e.key === 'ArrowLeft') go(lang === 'ar' ? i + 1 : i - 1)
+      else if (e.key === 'Enter') (last ? confirmFinish() : go(i + 1))
+      else return
+      e.preventDefault()
     }
-    answer(attemptId, k, chosen === L ? null : L)
-  }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [choose, go, i, lang, last, confirmFinish, sheet, textOpen, zoom])
 
-  // swipe between questions
+  // swipe between questions on touch screens
   const touch = useRef<{ x: number; y: number } | null>(null)
   const onTouchStart = (e: React.TouchEvent) => (touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY })
   const onTouchEnd = (e: React.TouchEvent) => {
@@ -102,175 +124,189 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
     const dy = e.changedTouches[0].clientY - touch.current.y
     touch.current = null
     if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx)) return
-    const forward = lang === 'ar' ? dx > 0 : dx < 0
-    go(forward ? i + 1 : i - 1)
-  }
-
-  const answeredCount = Object.keys(attempt.answers).length
-  const confirmFinish = () => {
-    const blank = attempt.items.length - answeredCount
-    if (confirm(`${t('finishConfirm')} ${blank}`)) finish()
+    go((lang === 'ar' ? dx > 0 : dx < 0) ? i + 1 : i - 1)
   }
 
   const sectionLabel = item ? sectionName(item.section.code, item.section.title, lang) : ''
   const subject = item?.q.subject ? subjectName(item.q.subject, lang) : null
+  const lowTime = attempt.limitSec > 0 && remaining < 300
+
+  const tools = (
+    <>
+      <button
+        onClick={() => toggleBookmark(k)}
+        aria-pressed={!!bookmarks[k]}
+        className={`btn btn-gray btn-icon ${bookmarks[k] ? '!text-orange' : ''}`}
+        aria-label={t('bookmark')}
+        title={t('bookmark')}
+      >
+        <IconBookmark filled={!!bookmarks[k]} />
+      </button>
+      <button onClick={() => setTextOpen(true)} className="btn btn-gray btn-icon" aria-label={t('textAndTranslate')} title={t('textAndTranslate')}>
+        <IconTranslate />
+      </button>
+      {REPORT_URL && item && (
+        <a
+          className="btn btn-gray btn-icon"
+          aria-label={t('report')}
+          title={t('report')}
+          target="_blank"
+          rel="noreferrer"
+          href={`${REPORT_URL}?title=${encodeURIComponent(`[${item.exam.id}] ${item.section.code} ${item.q.n}`)}`}
+        >
+          <IconFlag />
+        </a>
+      )}
+    </>
+  )
+
+  const navButtons = (
+    <>
+      <button onClick={() => go(i - 1)} disabled={i === 0} className="btn btn-gray btn-icon" aria-label={t('prev')}>
+        <IconChevron className="size-5 rotate-180 rtl:rotate-0" />
+      </button>
+      {last ? (
+        <button onClick={confirmFinish} className="btn btn-filled flex-1">
+          {t('finish')}
+        </button>
+      ) : (
+        <button onClick={() => go(i + 1)} className="btn btn-filled flex-1">
+          {t('next')}
+          <IconChevron className="size-4 rtl:rotate-180" />
+        </button>
+      )}
+    </>
+  )
 
   return (
-    <div className="flex min-h-full flex-col">
+    <div className="min-h-screen bg-bg">
       {/* top bar */}
-      <header className="sticky top-0 z-20 border-b border-line bg-card/95 backdrop-blur safe-top">
-        <div className="flex items-center gap-2 px-3 py-2.5">
-          <button onClick={() => nav(-1)} className="btn btn-ghost p-2" aria-label={t('exit')}>
+      <header className="material sticky top-0 z-20 border-b border-separator safe-top">
+        <div className="mx-auto flex max-w-6xl items-center gap-2 px-3 py-2 lg:px-8">
+          <button onClick={() => nav(-1)} className="btn btn-gray btn-icon" aria-label={t('exit')}>
             <IconX />
           </button>
-          <div className="min-w-0 flex-1">
-            <div className="truncate text-sm font-semibold">{attempt.label}</div>
-            <div className="text-xs text-muted">
-              {i + 1} / {attempt.items.length} · {answeredCount} {t('answered')}
+          <div className="min-w-0 flex-1 px-1">
+            <div className="t-headline truncate">{attempt.label}</div>
+            <div className="t-foot tabular text-secondary">
+              {t('question')} {i + 1} / {attempt.items.length} · {answeredCount} {t('answered')}
             </div>
           </div>
           <div
-            className={`flex items-center gap-1 rounded-full px-3 py-1.5 text-sm font-bold tabular-nums ${
-              attempt.limitSec && remaining < 300 ? 'bg-bad/15 text-bad' : 'bg-card2'
+            className={`t-sub tabular flex items-center gap-1 rounded-full px-3 py-1.5 font-semibold transition-colors ${
+              lowTime ? 'bg-red/12 text-red-text' : 'bg-fill'
             }`}
+            aria-label={attempt.limitSec ? `${fmtTime(remaining)} ${t('remaining')}` : undefined}
           >
             <IconClock className="size-4" />
             {fmtTime(attempt.limitSec ? remaining : attempt.elapsedSec)}
           </div>
-          <button onClick={() => setSheet(true)} className="btn btn-ghost p-2" aria-label={t('answerSheet')}>
+          <button onClick={() => setSheet(true)} className="btn btn-gray btn-icon lg:hidden" aria-label={t('answerSheet')}>
             <IconGrid />
           </button>
         </div>
-        <div className="h-1 bg-card2">
-          <div className="h-full bg-primary transition-all" style={{ width: `${((i + 1) / attempt.items.length) * 100}%` }} />
+        <div className="h-[3px] bg-fill">
+          <div
+            className="h-full bg-tint transition-[width] duration-300 ease-[var(--ease-ios)]"
+            style={{ width: `${((i + 1) / attempt.items.length) * 100}%` }}
+          />
         </div>
       </header>
 
-      {/* question */}
-      <div className="flex-1 px-3 pb-44 pt-3" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
-        {loadErr && <p className="p-4 text-bad">{t('loadError')}</p>}
-        {!items && !loadErr && <p className="p-4 text-muted">{t('loading')}</p>}
-        {item && (
-          <div key={k} className="pop space-y-3">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="chip bg-primary/15 text-primary">{sectionLabel}</span>
-              {subject && subject !== sectionLabel && <span className="chip">{subject}</span>}
-              <span className="chip">
-                {t('question')} {item.q.n}
-              </span>
-            </div>
-
-            {item.group && (
-              <button className="paper block w-full" onClick={() => setZoom(imgUrl(item.exam.id, item.group!.img))}>
+      <div className="mx-auto max-w-6xl lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-8 lg:px-8 lg:py-6">
+        {/* question */}
+        <div className="px-3 pb-52 pt-3 lg:px-0 lg:pb-10 lg:pt-0" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
+          {loadErr && <p className="t-sub p-4 text-red-text">{t('loadError')}</p>}
+          {!items && !loadErr && <div className="paper h-80 animate-pulse opacity-40" />}
+          {item && (
+            <div key={k} className="anim-pop mx-auto max-w-3xl space-y-3">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Badge tone="tint">{sectionLabel}</Badge>
+                {subject && subject !== sectionLabel && <Badge>{subject}</Badge>}
+                <Badge>
+                  {t('question')} {item.q.n}
+                </Badge>
+              </div>
+              {item.group && (
+                <button className="paper block w-full cursor-zoom-in" onClick={() => setZoom(imgUrl(item.exam.id, item.group!.img))}>
+                  <img src={imgUrl(item.exam.id, item.group.img)} width={item.group.w} height={item.group.h} alt="" />
+                </button>
+              )}
+              <button className="paper block w-full cursor-zoom-in" onClick={() => setZoom(imgUrl(item.exam.id, item.q.img))}>
                 <img
-                  src={imgUrl(item.exam.id, item.group.img)}
-                  width={item.group.w}
-                  height={item.group.h}
-                  className="h-auto w-full"
-                  alt=""
+                  src={imgUrl(item.exam.id, item.q.img)}
+                  width={item.q.w}
+                  height={item.q.h}
+                  alt={`${t('question')} ${item.q.n}`}
                 />
               </button>
-            )}
-            <button className="paper block w-full" onClick={() => setZoom(imgUrl(item.exam.id, item.q.img))}>
-              <img
-                src={imgUrl(item.exam.id, item.q.img)}
-                width={item.q.w}
-                height={item.q.h}
-                className="h-auto w-full"
-                alt={`${t('question')} ${item.q.n}`}
+              <p className="t-cap text-center text-secondary">{t('tapToZoom')}</p>
+              {revealed && <Feedback ok={chosen === item.q.answer} answer={item.q.answer} />}
+            </div>
+          )}
+        </div>
+
+        {/* desktop side panel */}
+        <aside className="hidden lg:sticky lg:top-24 lg:block lg:self-start">
+          <div className="group mb-4 p-3">
+            <Choices item={item} chosen={chosen} revealed={revealed} onChoose={choose} vertical />
+          </div>
+          <div className="mb-4 flex items-center gap-2">
+            {tools}
+            <div className="flex flex-1 gap-2">{navButtons}</div>
+          </div>
+          {items && (
+            <div className="group p-4">
+              <AnswerGrid
+                items={items}
+                answers={attempt.answers}
+                current={i}
+                practice={isPractice}
+                bookmarks={bookmarks}
+                onPick={go}
               />
-            </button>
-            <p className="text-center text-[11px] text-muted">{t('tapToZoom')}</p>
-
-            {revealed && (
-              <div
-                className={`pop rounded-2xl p-3 text-center font-semibold ${
-                  chosen === item.q.answer ? 'bg-ok/15 text-ok' : 'bg-bad/15 text-bad'
-                }`}
-              >
-                {chosen === item.q.answer ? `✓ ${t('correct')}` : `✗ ${t('wrong')} — ${t('correctAnswer')}: ${item.q.answer}`}
-              </div>
-            )}
-          </div>
-        )}
-      </div>
-
-      {/* bottom controls */}
-      <footer className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-card/95 backdrop-blur safe-bottom">
-        <div className="mx-auto max-w-xl px-3 pt-3">
-          <div dir="ltr" className="flex justify-between gap-2">
-            {LETTERS.map((L) => {
-              let cls = 'bg-card2 text-ink'
-              if (revealed && item) {
-                if (L === item.q.answer) cls = 'bg-ok text-white'
-                else if (L === chosen) cls = 'bg-bad text-white'
-                else cls = 'bg-card2 text-muted opacity-60'
-              } else if (chosen === L) cls = 'bg-primary text-white ring-4 ring-primary/30'
-              return (
-                <button
-                  key={L}
-                  onClick={() => choose(L)}
-                  className={`aspect-square flex-1 rounded-2xl text-xl font-bold transition active:scale-95 ${cls}`}
-                >
-                  {L}
-                </button>
-              )
-            })}
-          </div>
-          <div className="flex items-center gap-2 py-3">
-            <button onClick={() => go(i - 1)} disabled={i === 0} className="btn btn-ghost px-3" aria-label={t('prev')}>
-              <IconChevron className="size-5 rotate-180 rtl:rotate-0" />
-            </button>
-            <button
-              onClick={() => toggleBookmark(k)}
-              className={`btn btn-ghost px-3 ${bookmarks[k] ? 'text-accent' : ''}`}
-              aria-label={t('bookmark')}
-            >
-              <IconBookmark filled={!!bookmarks[k]} />
-            </button>
-            <button onClick={() => setTextOpen(true)} className="btn btn-ghost px-3" aria-label={t('textAndTranslate')}>
-              <IconTranslate />
-            </button>
-            {REPORT_URL && item && (
-              <a
-                className="btn btn-ghost px-3"
-                aria-label={t('report')}
-                target="_blank"
-                rel="noreferrer"
-                href={`${REPORT_URL}?title=${encodeURIComponent(`[${item.exam.id}] ${item.section.code} ${item.q.n}`)}`}
-              >
-                <IconFlag />
-              </a>
-            )}
-            <div className="flex-1" />
-            {i === attempt.items.length - 1 ? (
-              <button onClick={confirmFinish} className="btn btn-accent">
+              <button onClick={confirmFinish} className="btn btn-tinted mt-3 w-full">
                 {t('finish')}
               </button>
-            ) : (
-              <button onClick={() => go(i + 1)} className="btn btn-primary">
-                {t('next')}
-                <IconChevron className="size-5 rtl:rotate-180" />
-              </button>
-            )}
+            </div>
+          )}
+          <p className="t-cap mt-3 text-center text-secondary">{t('keyboardHint')}</p>
+        </aside>
+      </div>
+
+      {/* phone bottom bar */}
+      <footer className="material fixed inset-x-0 bottom-0 z-20 border-t border-separator safe-bottom lg:hidden">
+        <div className="mx-auto max-w-2xl px-3 pt-3">
+          <Choices item={item} chosen={chosen} revealed={revealed} onChoose={choose} />
+          <div className="flex items-center gap-2 py-3">
+            {tools}
+            <div className="flex flex-1 gap-2">{navButtons}</div>
           </div>
         </div>
       </footer>
 
       {sheet && items && (
-        <AnswerSheet
-          items={items}
-          answers={attempt.answers}
-          current={i}
-          practice={isPractice}
-          bookmarks={bookmarks}
-          onPick={(n) => {
-            go(n)
-            setSheet(false)
-          }}
+        <Sheet
+          title={t('answerSheet')}
           onClose={() => setSheet(false)}
-          onFinish={confirmFinish}
-        />
+          footer={
+            <button onClick={confirmFinish} className="btn btn-filled w-full">
+              {t('finish')}
+            </button>
+          }
+        >
+          <AnswerGrid
+            items={items}
+            answers={attempt.answers}
+            current={i}
+            practice={isPractice}
+            bookmarks={bookmarks}
+            onPick={(n) => {
+              go(n)
+              setSheet(false)
+            }}
+          />
+        </Sheet>
       )}
       {textOpen && item && <TextSheet item={item} onClose={() => setTextOpen(false)} />}
       {zoom && <Zoom src={zoom} onClose={() => setZoom(null)} />}
@@ -278,17 +314,74 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   )
 }
 
-function AnswerSheet(props: {
+function Feedback({ ok, answer }: { ok: boolean; answer: Letter | null }) {
+  const t = useT()
+  return (
+    <div
+      role="status"
+      className={`anim-pop t-headline rounded-[14px] px-4 py-3 text-center ${ok ? 'bg-green/15 text-green-text' : 'bg-red/12 text-red-text'}`}
+    >
+      {ok ? `✓ ${t('correct')}` : `✗ ${t('wrong')} — ${t('correctAnswer')}: ${answer}`}
+    </div>
+  )
+}
+
+function Choices({
+  item,
+  chosen,
+  revealed,
+  onChoose,
+  vertical,
+}: {
+  item?: ResolvedItem
+  chosen?: Letter
+  revealed: boolean
+  onChoose: (l: Letter) => void
+  vertical?: boolean
+}) {
+  return (
+    <div dir="ltr" className={vertical ? 'grid gap-2' : 'flex gap-2'}>
+      {LETTERS.map((L) => {
+        let cls = 'bg-fill text-label'
+        let mark = ''
+        if (revealed && item) {
+          if (L === item.q.answer) (cls = 'bg-green text-white'), (mark = '✓')
+          else if (L === chosen) (cls = 'bg-red text-white'), (mark = '✗')
+          else cls = 'bg-fill text-secondary opacity-60'
+        } else if (chosen === L) cls = 'bg-tint text-white shadow-[0_4px_14px_color-mix(in_srgb,var(--tint)_40%,transparent)]'
+        return (
+          <button
+            key={L}
+            onClick={() => onChoose(L)}
+            aria-pressed={chosen === L}
+            aria-label={`${L}${mark ? ' ' + mark : ''}`}
+            className={`relative flex items-center justify-center rounded-[14px] text-[20px] font-semibold transition-all duration-200 ease-[var(--ease-ios)] active:scale-95 ${
+              vertical ? 'h-12 justify-start gap-3 px-4 text-[17px]' : 'aspect-square max-h-16 flex-1'
+            } ${cls}`}
+          >
+            {vertical ? (
+              <>
+                <span className="grid size-7 place-items-center rounded-full bg-black/5 text-[15px] dark:bg-white/10">{L}</span>
+                <span className="text-[15px] font-medium opacity-80">{mark}</span>
+              </>
+            ) : (
+              L
+            )}
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+function AnswerGrid(props: {
   items: ResolvedItem[]
   answers: Record<string, Letter>
   current: number
   practice: boolean
   bookmarks: Record<string, number>
   onPick: (i: number) => void
-  onClose: () => void
-  onFinish: () => void
 }) {
-  const t = useT()
   const lang = useStore((s) => s.settings.lang)
   const groups: { key: string; title: string; list: { it: ResolvedItem; idx: number }[] }[] = []
   props.items.forEach((it, idx) => {
@@ -298,47 +391,33 @@ function AnswerSheet(props: {
     else groups.push({ key, title: sectionName(it.section.code, it.section.title, lang), list: [{ it, idx }] })
   })
   return (
-    <div className="fixed inset-0 z-40 flex items-end bg-black/50" onClick={props.onClose}>
-      <div
-        className="sheet mx-auto max-h-[85vh] w-full max-w-xl overflow-y-auto rounded-t-3xl bg-card p-4 safe-bottom"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <div className="mb-3 flex items-center justify-between">
-          <h2 className="text-lg font-bold">{t('answerSheet')}</h2>
-          <button onClick={props.onClose} className="btn btn-ghost p-2">
-            <IconX />
-          </button>
-        </div>
-        {groups.map((g, gi) => (
-          <div key={gi} className="mb-4">
-            <h3 className="mb-2 text-sm font-semibold text-muted">{g.title}</h3>
-            <div className="grid grid-cols-6 gap-2" dir="ltr">
-              {g.list.map(({ it, idx }) => {
-                const a = props.answers[it.k]
-                let cls = 'bg-card2'
-                if (a && props.practice) cls = a === it.q.answer ? 'bg-ok text-white' : 'bg-bad text-white'
-                else if (a) cls = 'bg-primary text-white'
-                return (
-                  <button
-                    key={it.k}
-                    onClick={() => props.onPick(idx)}
-                    className={`relative rounded-xl py-2 text-sm font-semibold ${cls} ${
-                      idx === props.current ? 'ring-2 ring-accent' : ''
-                    }`}
-                  >
-                    {it.q.n}
-                    {a && <span className="ms-0.5 text-[10px] opacity-80">{a}</span>}
-                    {props.bookmarks[it.k] && <span className="absolute -top-1 -end-1 size-2.5 rounded-full bg-accent" />}
-                  </button>
-                )
-              })}
-            </div>
+    <div className="max-h-[46vh] space-y-4 overflow-y-auto lg:max-h-[38vh]">
+      {groups.map((g) => (
+        <div key={g.key}>
+          <h3 className="t-foot mb-2 font-semibold text-secondary">{g.title}</h3>
+          <div className="grid grid-cols-8 gap-1.5 lg:grid-cols-8" dir="ltr">
+            {g.list.map(({ it, idx }) => {
+              const a = props.answers[it.k]
+              let cls = 'bg-fill'
+              if (a && props.practice) cls = a === it.q.answer ? 'bg-green text-white' : 'bg-red text-white'
+              else if (a) cls = 'bg-tint text-white'
+              return (
+                <button
+                  key={it.k}
+                  onClick={() => props.onPick(idx)}
+                  aria-current={idx === props.current}
+                  className={`relative min-h-9 rounded-[8px] text-[13px] font-semibold tabular transition-colors ${cls} ${
+                    idx === props.current ? 'ring-2 ring-tint ring-offset-2 ring-offset-[var(--surface)]' : ''
+                  }`}
+                >
+                  {it.q.n}
+                  {props.bookmarks[it.k] && <span className="absolute -end-0.5 -top-0.5 size-2 rounded-full bg-orange" />}
+                </button>
+              )
+            })}
           </div>
-        ))}
-        <button onClick={props.onFinish} className="btn btn-accent mt-2 w-full">
-          {t('finish')}
-        </button>
-      </div>
+        </div>
+      ))}
     </div>
   )
 }
@@ -352,67 +431,54 @@ function TextSheet({ item, onClose }: { item: ResolvedItem; onClose: () => void 
     [item],
   )
   const open = (s: string) =>
-    window.open(
-      `https://translate.google.com/?sl=tr&tl=${target}&op=translate&text=${encodeURIComponent(s.slice(0, 4000))}`,
-      '_blank',
-      'noopener',
-    )
-  const translateSelection = () => {
-    const sel = window.getSelection()?.toString().trim()
-    open(sel || text)
-  }
+    window.open(`https://translate.google.com/?sl=tr&tl=${target}&op=translate&text=${encodeURIComponent(s.slice(0, 4000))}`, '_blank', 'noopener')
   return (
-    <div className="fixed inset-0 z-40 flex items-end bg-black/50" onClick={onClose}>
-      <div
-        className="sheet mx-auto flex max-h-[85vh] w-full max-w-xl flex-col rounded-t-3xl bg-card p-4 safe-bottom"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <div className="mb-2 flex items-center justify-between">
-          <h2 className="text-lg font-bold">{t('textAndTranslate')}</h2>
-          <button onClick={onClose} className="btn btn-ghost p-2">
-            <IconX />
+    <Sheet
+      title={t('textAndTranslate')}
+      onClose={onClose}
+      footer={
+        <div className="grid grid-cols-2 gap-2">
+          <button onClick={() => open(window.getSelection()?.toString().trim() || text)} className="btn btn-filled">
+            <IconTranslate className="size-[18px]" /> {t('translate')}
           </button>
-        </div>
-        <p className="mb-2 text-xs text-muted">{t('translateHint')}</p>
-        <div
-          dir="ltr"
-          lang="tr"
-          className="flex-1 select-text overflow-y-auto whitespace-pre-wrap rounded-2xl bg-card2 p-3 text-start text-[15px] leading-relaxed"
-        >
-          {text || '—'}
-        </div>
-        <p className="mt-2 text-[11px] text-muted">{t('textWarning')}</p>
-        <div className="mt-3 grid grid-cols-2 gap-2">
-          <button onClick={translateSelection} className="btn btn-primary">
-            <IconTranslate /> {t('translate')}
-          </button>
-          <button onClick={() => open(text)} className="btn btn-ghost">
+          <button onClick={() => open(text)} className="btn btn-gray">
             {t('translateAll')}
           </button>
         </div>
+      }
+    >
+      <p className="t-foot mb-2 text-secondary">{t('translateHint')}</p>
+      <div dir="ltr" lang="tr" className="select-text whitespace-pre-wrap rounded-[12px] bg-surface2 p-4 text-start text-[16px] leading-relaxed">
+        {text || '—'}
       </div>
-    </div>
+      <p className="t-cap mt-2 text-secondary">{t('textWarning')}</p>
+    </Sheet>
   )
 }
 
 function Zoom({ src, onClose }: { src: string; onClose: () => void }) {
   const [big, setBig] = useState(false)
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    window.addEventListener('keydown', k)
+    return () => window.removeEventListener('keydown', k)
+  }, [onClose])
   return (
-    <div className="fixed inset-0 z-50 overflow-auto bg-black/90" onClick={onClose}>
-      <button className="fixed end-3 top-3 z-10 rounded-full bg-white/15 p-2 text-white safe-top" onClick={onClose}>
+    <div className="anim-fade fixed inset-0 z-50 overflow-auto bg-black/90" onClick={onClose} role="dialog" aria-modal="true">
+      <button className="btn btn-icon fixed end-3 top-3 z-10 bg-white/15 text-white safe-top" onClick={onClose} aria-label="Close">
         <IconX />
       </button>
-      <div className="flex min-h-full items-center justify-center p-2" style={{ touchAction: 'pinch-zoom pan-x pan-y' }}>
-        <img
-          src={src}
+      <div className="flex min-h-full items-center justify-center p-3" style={{ touchAction: 'pinch-zoom pan-x pan-y' }}>
+        <div
+          className="paper anim-pop transition-[width] duration-300 ease-[var(--ease-ios)]"
+          style={{ width: big ? 'min(200%, 1800px)' : 'min(100%, 900px)', maxWidth: big ? 'none' : '100%' }}
           onClick={(e) => {
             e.stopPropagation()
             setBig((b) => !b)
           }}
-          className="rounded-xl bg-white transition-all"
-          style={{ width: big ? '200%' : '100%', maxWidth: big ? 'none' : '100%' }}
-          alt=""
-        />
+        >
+          <img src={src} alt="" className={big ? 'cursor-zoom-out' : 'cursor-zoom-in'} />
+        </div>
       </div>
     </div>
   )

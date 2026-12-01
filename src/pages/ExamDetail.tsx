@@ -1,10 +1,12 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { IconClock, IconDownload, IconPin } from '../components/Icons'
+import { IconCheck, IconChevron, IconClock, IconDownload, IconPin } from '../components/Icons'
+import { Group, PageHeader, Segmented } from '../components/ui'
 import { cacheExamOffline, examTitle, useExam } from '../data'
 import { sectionName, useT } from '../i18n'
 import { examItems } from '../scoring'
 import { useStore, type Mode } from '../store'
+import { TypeTile } from './Home'
 
 export default function ExamDetail() {
   const { id } = useParams()
@@ -17,13 +19,14 @@ export default function ExamDetail() {
   const [mode, setMode] = useState<Mode>('exam')
   const [dl, setDl] = useState<number | null>(null)
 
-  if (loading) return <p className="text-muted">{t('loading')}</p>
-  if (error || !exam) return <p className="text-bad">{t('loadError')}</p>
+  if (loading) return <PageHeader back title={t('loading')} />
+  if (error || !exam) return <PageHeader back title={t('loadError')} />
 
   const total = exam.sections.reduce((s, x) => s + x.questions.length, 0)
   const codes = choice === 'ALL' ? exam.sections.map((s) => s.code) : [choice]
   const count = exam.sections.filter((s) => codes.includes(s.code)).reduce((s, x) => s + x.questions.length, 0)
   const minutes = Math.round((exam.durationMin * count) / total)
+  const pinned = pins.includes(exam.id)
   const history = Object.values(attempts)
     .filter((a) => a.examId === exam.id)
     .sort((a, b) => b.startedAt - a.startedAt)
@@ -33,13 +36,7 @@ export default function ExamDetail() {
       choice === 'ALL'
         ? examTitle(exam)
         : `${examTitle(exam)} · ${sectionName(choice, exam.sections.find((s) => s.code === choice)!.title, lang)}`
-    const aid = startAttempt({
-      examId: exam.id,
-      label,
-      mode,
-      items: examItems(exam, codes),
-      limitSec: mode === 'exam' ? minutes * 60 : 0,
-    })
+    const aid = startAttempt({ examId: exam.id, label, mode, items: examItems(exam, codes), limitSec: mode === 'exam' ? minutes * 60 : 0 })
     nav(`/play/${aid}`)
   }
 
@@ -51,106 +48,109 @@ export default function ExamDetail() {
   }
 
   return (
-    <div className="space-y-5">
-      <header className="flex items-start justify-between gap-3">
+    <>
+      <PageHeader
+        back
+        title={examTitle(exam)}
+        subtitle={`${exam.source} · ${total} ${t('questions')} · ${exam.durationMin} ${t('minutes')}`}
+        trailing={
+          <button
+            onClick={() => togglePin(exam.id)}
+            aria-pressed={pinned}
+            aria-label={pinned ? t('unpin') : t('pin')}
+            className={`btn btn-gray btn-icon ${pinned ? '!text-orange' : ''}`}
+          >
+            <IconPin filled={pinned} />
+          </button>
+        }
+      />
+
+      <div className="grid grid-cols-1 gap-x-8 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
-          <div className="chip mb-2">{exam.source}</div>
-          <h1 className="text-3xl font-extrabold">{examTitle(exam)}</h1>
-          <p className="text-sm text-muted">
-            {total} {t('questions')} · {exam.durationMin} {t('minutes')}
-          </p>
+          <Group header={t('sections')}>
+            <Choice selected={choice === 'ALL'} onClick={() => setChoice('ALL')}>
+              <TypeTile type={exam.type} size="size-8" />
+              <span className="flex-1">
+                {t('fullExam')}
+                <span className="t-foot block text-secondary">
+                  {total} {t('questions')}
+                </span>
+              </span>
+            </Choice>
+            {exam.sections.map((s) => (
+              <Choice key={s.code} selected={choice === s.code} onClick={() => setChoice(s.code)}>
+                <span className="size-8" />
+                <span className="flex-1">
+                  {sectionName(s.code, s.title, lang)}
+                  <span className="t-foot block text-secondary">
+                    {s.questions.length} {t('questions')}
+                  </span>
+                </span>
+              </Choice>
+            ))}
+          </Group>
         </div>
-        <button
-          onClick={() => togglePin(exam.id)}
-          className={`btn btn-ghost px-3 ${pins.includes(exam.id) ? 'text-accent' : ''}`}
-          aria-label={t('pin')}
-        >
-          <IconPin filled={pins.includes(exam.id)} />
-        </button>
-      </header>
 
-      {/* What to solve */}
-      <section className="space-y-2">
-        <Option selected={choice === 'ALL'} onClick={() => setChoice('ALL')}>
-          <div className="font-semibold">{t('fullExam')}</div>
-          <div className="text-xs text-muted">
-            {total} {t('questions')}
-          </div>
-        </Option>
-        <p className="px-1 pt-1 text-xs text-muted">{t('chooseSection')}</p>
-        <div className="grid grid-cols-2 gap-2">
-          {exam.sections.map((s) => (
-            <Option key={s.code} selected={choice === s.code} onClick={() => setChoice(s.code)}>
-              <div className="font-semibold">{sectionName(s.code, s.title, lang)}</div>
-              <div className="text-xs text-muted">
-                {s.questions.length} {t('questions')}
-              </div>
-            </Option>
-          ))}
+        <div className="lg:sticky lg:top-10 lg:self-start">
+          <Group header={t('mode')} footer={mode === 'exam' ? t('examModeDesc') : t('practiceModeDesc')}>
+            <div className="p-3">
+              <Segmented
+                label={t('mode')}
+                value={mode}
+                onChange={setMode}
+                options={[
+                  { value: 'exam', label: t('examMode') },
+                  { value: 'practice', label: t('practiceMode') },
+                ]}
+              />
+            </div>
+          </Group>
+
+          <button onClick={start} className="btn btn-filled mb-3 w-full !min-h-[52px] text-[17px]">
+            {t('start')}
+            {mode === 'exam' && (
+              <span className="flex items-center gap-1 text-[15px] font-normal opacity-85">
+                · <IconClock className="size-4" /> {minutes} {t('min')}
+              </span>
+            )}
+          </button>
+          <button onClick={download} disabled={dl !== null || offline[exam.id]} className="btn btn-tinted mb-7 w-full">
+            <IconDownload className="size-[18px]" />
+            {offline[exam.id] ? t('savedOffline') : dl !== null ? `${dl}%` : t('saveOffline')}
+          </button>
         </div>
-      </section>
-
-      {/* Mode */}
-      <section className="space-y-2">
-        <h2 className="px-1 text-sm font-semibold text-muted">{t('mode')}</h2>
-        <div className="grid grid-cols-2 gap-2">
-          <Option selected={mode === 'exam'} onClick={() => setMode('exam')}>
-            <div className="font-semibold">{t('examMode')}</div>
-            <div className="text-xs text-muted">{t('examModeDesc')}</div>
-          </Option>
-          <Option selected={mode === 'practice'} onClick={() => setMode('practice')}>
-            <div className="font-semibold">{t('practiceMode')}</div>
-            <div className="text-xs text-muted">{t('practiceModeDesc')}</div>
-          </Option>
-        </div>
-      </section>
-
-      <button onClick={start} className="btn btn-primary w-full py-4 text-lg">
-        {t('start')}
-        {mode === 'exam' && (
-          <span className="flex items-center gap-1 text-sm font-medium opacity-80">
-            <IconClock className="size-4" /> {minutes} {t('minutes')}
-          </span>
-        )}
-      </button>
-
-      <button onClick={download} disabled={dl !== null || offline[exam.id]} className="btn btn-ghost w-full text-sm">
-        <IconDownload className="size-4" />
-        {offline[exam.id] ? t('savedOffline') : dl !== null ? `${dl}%` : t('saveOffline')}
-      </button>
+      </div>
 
       {history.length > 0 && (
-        <section className="space-y-2">
-          <h2 className="px-1 text-sm font-semibold text-muted">{t('attempts')}</h2>
+        <Group header={t('attempts')}>
           {history.map((a) => (
-            <div key={a.id} className="card flex items-center gap-3 p-3">
-              <Link to={a.status === 'done' ? `/result/${a.id}` : `/play/${a.id}`} className="flex-1">
-                <div className="text-sm font-semibold">{a.label}</div>
-                <div className="text-xs text-muted">
+            <div key={a.id} className="row">
+              <Link to={a.status === 'done' ? `/result/${a.id}` : `/play/${a.id}`} className="min-w-0 flex-1">
+                <span className="block truncate">{a.label}</span>
+                <span className="t-foot text-secondary">
                   {new Date(a.startedAt).toLocaleDateString()} ·{' '}
-                  {a.status === 'done' ? `${t('net')}: ${a.totalNet}` : t('inProgress')}
-                </div>
+                  {a.status === 'done' ? `${t('net')} ${a.totalNet}` : t('inProgress')}
+                </span>
               </Link>
-              <button onClick={() => deleteAttempt(a.id)} className="text-xs text-muted underline">
+              <button onClick={() => deleteAttempt(a.id)} className="btn btn-plain !text-red-text t-sub">
                 {t('delete')}
               </button>
+              <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
             </div>
           ))}
-        </section>
+        </Group>
       )}
 
-      <p className="text-center text-xs text-muted">{t('copyright')}</p>
-    </div>
+      <p className="t-foot px-4 text-center text-secondary">{t('copyright')}</p>
+    </>
   )
 }
 
-function Option({ selected, onClick, children }: { selected: boolean; onClick: () => void; children: React.ReactNode }) {
+function Choice({ selected, onClick, children }: { selected: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
-    <button
-      onClick={onClick}
-      className={`card w-full p-4 text-start transition ${selected ? 'border-primary ring-2 ring-primary/40' : ''}`}
-    >
+    <button onClick={onClick} role="radio" aria-checked={selected} className="row">
       {children}
+      <IconCheck className={`size-5 text-tint transition-opacity duration-200 ${selected ? 'opacity-100' : 'opacity-0'}`} />
     </button>
   )
 }

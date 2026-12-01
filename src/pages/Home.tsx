@@ -1,117 +1,179 @@
-import { Link } from 'react-router-dom'
-import { IconChevron, IconFire, IconPin } from '../components/Icons'
+import { Link, useNavigate } from 'react-router-dom'
+import { IconCalc, IconChevron, IconFlame, IconMistakes, IconMoon, IconPin, IconPlay, IconSun } from '../components/Icons'
+import { CountUp, Group, PageHeader, Rings, useIsDark } from '../components/ui'
 import { examTitle, useIndex } from '../data'
 import { useT } from '../i18n'
 import { streakDays, today, useStore } from '../store'
 
 export default function Home() {
   const t = useT()
-  const { settings, attempts, pins, activity } = useStore()
+  const nav = useNavigate()
+  const { settings, attempts, pins, activity, days, wrongs, setSettings, startAttempt } = useStore()
+  const isDark = useIsDark()
   const index = useIndex()
+
+  const d = days[today()] ?? { c: 0, w: 0, sec: 0 }
+  const solved = activity[today()] ?? 0
+  const accuracy = d.c + d.w ? Math.round((d.c / (d.c + d.w)) * 100) : 0
+  const minutes = Math.floor(d.sec / 60)
+  const streak = streakDays(activity)
   const daysLeft = Math.max(0, Math.ceil((new Date(settings.examDate).getTime() - Date.now()) / 86400000))
   const active = Object.values(attempts)
     .filter((a) => a.status === 'active')
     .sort((a, b) => b.startedAt - a.startedAt)
-  const total = Object.values(activity).reduce((s, n) => s + n, 0)
-  const pinned = pins.map((id) => index.data?.find((e) => e.id === id)).filter(Boolean)
+  const pinned = pins.map((id) => index.data?.find((e) => e.id === id)).filter((e) => !!e)
+  const newest = index.data?.[0]
+  const wrongKeys = Object.keys(wrongs)
+  const locale = settings.lang === 'ar' ? 'ar' : settings.lang
+
+  const rings = [
+    { label: t('ringQuestions'), value: solved, max: settings.dailyGoal, color: 'var(--ring-q)', text: `${solved}/${settings.dailyGoal}` },
+    { label: t('ringAccuracy'), value: accuracy, max: 100, color: 'var(--ring-a)', text: `${accuracy}%` },
+    { label: t('ringMinutes'), value: minutes, max: 60, color: 'var(--ring-t)', text: `${minutes} ${t('min')}` },
+  ]
 
   return (
-    <div className="space-y-5">
-      <header className="flex items-center justify-between">
-        <div>
-          <h1 className="text-2xl font-bold">{t('hello')}</h1>
-          <p className="text-sm text-muted">{t('homeSub')}</p>
-        </div>
-        <img src="./icons/icon-192.png" alt="" className="size-11 rounded-2xl" />
-      </header>
+    <>
+      <PageHeader
+        title={t('today')}
+        subtitle={new Date().toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' })}
+        trailing={
+          <button
+            onClick={() => setSettings({ theme: isDark ? 'light' : 'dark' })}
+            className="btn btn-gray btn-icon lg:hidden"
+            aria-label={isDark ? t('light') : t('dark')}
+          >
+            {isDark ? <IconSun /> : <IconMoon />}
+          </button>
+        }
+      />
 
-      {/* Countdown */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#2a2f6b] via-[#3b3f9a] to-[#6f7dff] p-5 text-white shadow-lg">
-        <div className="absolute -end-10 -top-10 size-40 rounded-full border-[18px] border-accent/40" />
-        <div className="relative">
-          <div className="text-5xl font-extrabold tracking-tight tabular-nums">{daysLeft}</div>
-          <div className="mt-1 text-lg font-semibold">{t('daysLeft')}</div>
-          <div className="mt-2 text-xs text-white/70">
-            {new Date(settings.examDate).toLocaleDateString(settings.lang === 'ar' ? 'ar' : settings.lang, {
-              day: 'numeric',
-              month: 'long',
-              year: 'numeric',
-            })}{' '}
-            · {t('estimated')}
-          </div>
-        </div>
-      </section>
-
-      {/* Quick stats */}
-      <section className="grid grid-cols-3 gap-3">
-        <Stat value={streakDays(activity)} label={t('streak')} icon={<IconFire className="size-4 text-accent" />} />
-        <Stat value={activity[today()] ?? 0} label={t('solvedToday')} />
-        <Stat value={total} label={t('totalSolved')} />
-      </section>
-
-      {/* Continue */}
-      {active.length > 0 && (
-        <section className="space-y-2">
-          <h2 className="font-semibold">{t('continue')}</h2>
-          {active.slice(0, 3).map((a) => {
-            const done = Object.keys(a.answers).length
-            const pct = Math.round((done / a.items.length) * 100)
-            return (
-              <Link key={a.id} to={`/play/${a.id}`} className="card flex items-center gap-3 p-4 active:opacity-80">
-                <div className="flex-1">
-                  <div className="font-semibold">{a.label}</div>
-                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-card2">
-                    <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
-                  </div>
-                  <div className="mt-1 text-xs text-muted">
-                    {done}/{a.items.length} {t('answered')} · {a.mode === 'exam' ? t('examMode') : t('practiceMode')}
+      <div className="stagger grid grid-cols-1 gap-x-6 lg:grid-cols-2">
+        {/* Signature: Today rings */}
+        <section className="group mb-7 p-5 lg:col-span-2">
+          <div className="flex items-center gap-6">
+            <Rings rings={rings} size={136} stroke={15} />
+            <div className="flex-1 space-y-2.5">
+              {rings.map((r) => (
+                <div key={r.label}>
+                  <div className="t-foot text-secondary">{r.label}</div>
+                  <div className="t-title3 tabular" style={{ color: r.color }}>
+                    {r.text}
                   </div>
                 </div>
-                <span className="btn btn-primary px-4 py-2 text-sm">{t('resume')}</span>
-              </Link>
-            )
-          })}
+              ))}
+            </div>
+          </div>
+          <div className="mt-4 flex items-center gap-4 border-t border-separator pt-3">
+            <span className="t-sub flex items-center gap-1.5">
+              <IconFlame className="size-[18px] text-orange" />
+              <b className="tabular">{streak}</b>
+              <span className="text-secondary">{t('streak')}</span>
+            </span>
+            <span className="t-sub ms-auto text-secondary">
+              <b className="tabular text-label">
+                <CountUp value={daysLeft} />
+              </b>{' '}
+              {t('daysLeft')}
+            </span>
+          </div>
         </section>
-      )}
 
-      {/* Pinned */}
-      <section className="space-y-2">
-        <h2 className="flex items-center gap-2 font-semibold">
-          <IconPin className="size-4 text-accent" filled /> {t('pinned')}
-        </h2>
-        {pinned.length === 0 ? (
-          <div className="card p-4 text-sm text-muted">{t('noPinned')}</div>
-        ) : (
-          <div className="grid grid-cols-2 gap-3">
-            {pinned.map((e) => (
-              <Link key={e!.id} to={`/exam/${e!.id}`} className="card p-4 active:opacity-80">
-                <div className="chip mb-2">{e!.source}</div>
-                <div className="text-lg font-bold">{examTitle(e!)}</div>
-                <div className="text-xs text-muted">
-                  {e!.questionCount} {t('questions')}
-                </div>
-              </Link>
-            ))}
-          </div>
+        {active.length > 0 && (
+          <Group header={t('continue')}>
+            {active.slice(0, 3).map((a) => {
+              const done = Object.keys(a.answers).length
+              const pct = Math.round((done / a.items.length) * 100)
+              return (
+                <Link key={a.id} to={`/play/${a.id}`} className="row">
+                  <div className="min-w-0 flex-1">
+                    <div className="t-headline truncate">{a.label}</div>
+                    <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-fill">
+                      <div className="h-full rounded-full bg-tint transition-[width] duration-500" style={{ width: `${pct}%` }} />
+                    </div>
+                    <div className="t-foot mt-1 text-secondary">
+                      {done}/{a.items.length} · {a.mode === 'exam' ? t('examMode') : t('practiceMode')}
+                    </div>
+                  </div>
+                  <IconPlay className="size-5 text-tint" />
+                </Link>
+              )
+            })}
+          </Group>
         )}
-      </section>
 
-      <Link to="/tests" className="btn btn-accent w-full justify-between">
-        {t('browseTests')}
-        <IconChevron className="size-5 rtl:rotate-180" />
-      </Link>
-    </div>
+        <Group header={t('quickActions')}>
+          {newest && (
+            <button
+              className="row row-inset"
+              onClick={() => nav(`/exam/${newest.id}`)}
+            >
+              <span className="grid size-8 place-items-center rounded-[8px] bg-tint text-white">
+                <IconPlay className="size-4" />
+              </span>
+              <span className="flex-1">
+                {t('newest')}
+                <span className="t-foot block text-secondary">{examTitle(newest)}</span>
+              </span>
+              <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
+            </button>
+          )}
+          <button
+            className="row row-inset"
+            disabled={wrongKeys.length === 0}
+            onClick={() => {
+              const id = startAttempt({ examId: null, label: t('mistakes'), mode: 'practice', items: wrongKeys, limitSec: 0 })
+              nav(`/play/${id}`)
+            }}
+          >
+            <span className="grid size-8 place-items-center rounded-[8px] bg-red text-white">
+              <IconMistakes className="size-[18px]" filled />
+            </span>
+            <span className={`flex-1 ${wrongKeys.length ? '' : 'text-secondary'}`}>{t('solveAgain')}</span>
+            <span className="t-sub tabular text-secondary">{wrongKeys.length}</span>
+            <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
+          </button>
+          <Link to="/calc" className="row row-inset">
+            <span className="grid size-8 place-items-center rounded-[8px] bg-orange text-white">
+              <IconCalc className="size-[18px]" />
+            </span>
+            <span className="flex-1">{t('netCalc')}</span>
+            <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
+          </Link>
+        </Group>
+
+        <Group header={t('pinned')} footer={pinned.length === 0 ? t('noPinned') : undefined}>
+          {pinned.length === 0 ? (
+            <Link to="/tests" className="row text-tint">
+              <IconPin className="size-5" />
+              <span className="flex-1">{t('browseTests')}</span>
+              <IconChevron className="size-4 rtl:rotate-180" />
+            </Link>
+          ) : (
+            pinned.map((e) => (
+              <Link key={e.id} to={`/exam/${e.id}`} className="row">
+                <TypeTile type={e.type} />
+                <span className="flex-1">
+                  <span className="t-headline block">{examTitle(e)}</span>
+                  <span className="t-foot text-secondary">
+                    {e.questionCount} {t('questions')}
+                  </span>
+                </span>
+                <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
+              </Link>
+            ))
+          )}
+        </Group>
+      </div>
+    </>
   )
 }
 
-function Stat({ value, label, icon }: { value: number; label: string; icon?: React.ReactNode }) {
+export function TypeTile({ type, size = 'size-10' }: { type: string; size?: string }) {
+  const bg = type === 'AYT' ? 'bg-[#5e5ce6]' : 'bg-tint'
   return (
-    <div className="card p-3 text-center">
-      <div className="flex items-center justify-center gap-1 text-2xl font-bold tabular-nums">
-        {icon}
-        {value}
-      </div>
-      <div className="text-[11px] leading-tight text-muted">{label}</div>
-    </div>
+    <span className={`${size} ${bg} grid shrink-0 place-items-center rounded-[10px] text-[12px] font-bold tracking-wide text-white`}>
+      {type}
+    </span>
   )
 }

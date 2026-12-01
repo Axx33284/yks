@@ -1,9 +1,270 @@
 {
  "exams": [
   {
+   "id": "2026-ayt",
+   "type": "AYT",
+   "year": 2026,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
    "id": "2026-tyt",
    "type": "TYT",
    "year": 2026,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2025-ayt",
+   "type": "AYT",
+   "year": 2025,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2025-tyt",
+   "type": "TYT",
+   "year": 2025,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2024-ayt",
+   "type": "AYT",
+   "year": 2024,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2024-tyt",
+   "type": "TYT",
+   "year": 2024,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2023-ayt",
+   "type": "AYT",
+   "year": 2023,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2023-tyt",
+   "type": "TYT",
+   "year": 2023,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2022-ayt",
+   "type": "AYT",
+   "year": 2022,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2022-tyt",
+   "type": "TYT",
+   "year": 2022,
    "source": "ÖSYM",
    "questionCount": 125,
    "sections": [

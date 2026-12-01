@@ -44,6 +44,13 @@ export interface Settings {
   lang: Lang
   theme: 'dark' | 'light' | 'system'
   examDate: string
+  dailyGoal: number
+}
+
+export interface DayStat {
+  c: number // correct
+  w: number // wrong
+  sec: number // seconds studied
 }
 
 interface State {
@@ -54,6 +61,7 @@ interface State {
   wrongs: Record<string, number>
   activity: Record<string, number> // yyyy-mm-dd -> questions answered
   offline: Record<string, boolean>
+  days: Record<string, DayStat>
 
   setSettings: (p: Partial<Settings>) => void
   togglePin: (examId: string) => void
@@ -71,16 +79,20 @@ interface State {
   resetAll: () => void
 }
 
-export const today = () => new Date().toISOString().slice(0, 10)
+/** Local calendar day as yyyy-mm-dd (not UTC, so midnight in Türkiye starts a new day). */
+export const dayKey = (d: Date) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+export const today = () => dayKey(new Date())
 
-type Data = Pick<State, 'settings' | 'attempts' | 'pins' | 'bookmarks' | 'wrongs' | 'activity' | 'offline'>
+type Data = Pick<State, 'settings' | 'attempts' | 'pins' | 'bookmarks' | 'wrongs' | 'activity' | 'offline' | 'days'>
 
 const initial: Data = {
   settings: {
     lang: 'ar', // Arabic first; students can switch in Settings
-    theme: 'dark',
+    theme: 'system', // follow the device (HIG › Dark Mode)
     // ÖSYM announces the official date each year; mid/late June is typical.
     examDate: '2027-06-19',
+    dailyGoal: 40,
   },
   attempts: {},
   pins: [],
@@ -88,6 +100,7 @@ const initial: Data = {
   wrongs: {},
   activity: {},
   offline: {},
+  days: {},
 }
 
 export const useStore = create<State>()(
@@ -139,19 +152,30 @@ export const useStore = create<State>()(
         set((s) => {
           const a = s.attempts[id]
           if (!a || a.status !== 'active') return {}
-          return { attempts: { ...s.attempts, [id]: { ...a, elapsedSec: a.elapsedSec + sec } } }
+          return {
+            attempts: { ...s.attempts, [id]: { ...a, elapsedSec: a.elapsedSec + sec } },
+            days: bumpDay(s.days, { sec }),
+          }
         }),
       finishAttempt: (id, graded, scores, totalNet) =>
         set((s) => {
           const a = s.attempts[id]
           if (!a) return {}
           const wrongs = { ...s.wrongs }
+          const days =
+            a.mode === 'exam'
+              ? bumpDay(s.days, {
+                  c: graded.filter((g) => g.r === 'c').length,
+                  w: graded.filter((g) => g.r === 'w').length,
+                })
+              : s.days
           for (const g of graded) {
             if (g.r === 'w') wrongs[g.k] = Date.now()
             if (g.r === 'c') delete wrongs[g.k]
           }
           return {
             wrongs,
+            days,
             attempts: {
               ...s.attempts,
               [id]: { ...a, status: 'done', finishedAt: Date.now(), graded, scores, totalNet },
@@ -169,7 +193,7 @@ export const useStore = create<State>()(
           const wrongs = { ...s.wrongs }
           if (ok) delete wrongs[k]
           else wrongs[k] = Date.now()
-          return { wrongs }
+          return { wrongs, days: bumpDay(s.days, ok ? { c: 1 } : { w: 1 }) }
         }),
       setOffline: (examId) => set((s) => ({ offline: { ...s.offline, [examId]: true } })),
       importState: (p) =>
@@ -180,19 +204,37 @@ export const useStore = create<State>()(
           bookmarks: p.bookmarks ?? {},
           wrongs: p.wrongs ?? {},
           activity: p.activity ?? {},
+          days: p.days ?? {},
         })),
       resetAll: () => set({ ...initial, settings: get().settings }),
     }),
-    { name: 'yks-progress-v1', version: 1 },
+    {
+      name: 'yks-progress-v1',
+      version: 2,
+      migrate: (old, v) => {
+        const o = old as Partial<Data>
+        if (v < 2) {
+          o.days = {}
+          o.settings = { ...initial.settings, ...o.settings, theme: 'system' }
+        }
+        return o as State
+      },
+    },
   ),
 )
+
+function bumpDay(days: Record<string, DayStat>, d: Partial<DayStat>) {
+  const k = today()
+  const cur = days[k] ?? { c: 0, w: 0, sec: 0 }
+  return { ...days, [k]: { c: cur.c + (d.c ?? 0), w: cur.w + (d.w ?? 0), sec: cur.sec + (d.sec ?? 0) } }
+}
 
 export function streakDays(activity: Record<string, number>) {
   let n = 0
   const d = new Date()
   // today not yet active doesn't break the streak
-  if (!activity[d.toISOString().slice(0, 10)]) d.setDate(d.getDate() - 1)
-  while (activity[d.toISOString().slice(0, 10)]) {
+  if (!activity[dayKey(d)]) d.setDate(d.getDate() - 1)
+  while (activity[dayKey(d)]) {
     n++
     d.setDate(d.getDate() - 1)
   }
