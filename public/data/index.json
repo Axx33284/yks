@@ -1,0 +1,33 @@
+{
+ "exams": [
+  {
+   "id": "2026-tyt",
+   "type": "TYT",
+   "year": 2026,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  }
+ ]
+}
