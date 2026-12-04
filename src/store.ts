@@ -38,6 +38,8 @@ export interface Attempt {
   graded?: GradedItem[]
   scores?: SectionScore[]
   totalNet?: number
+  flags?: Record<string, true> // "come back later"
+  times?: Record<string, number> // seconds spent per qKey
 }
 
 export interface Settings {
@@ -70,7 +72,8 @@ interface State {
   startAttempt: (a: Omit<Attempt, 'id' | 'answers' | 'current' | 'startedAt' | 'elapsedSec' | 'status'>) => string
   answer: (attemptId: string, k: string, letter: Letter | null) => void
   setCurrent: (attemptId: string, i: number) => void
-  tick: (attemptId: string, sec: number) => void
+  tick: (attemptId: string, sec: number, k?: string) => void
+  toggleFlag: (attemptId: string, k: string) => void
   finishAttempt: (attemptId: string, graded: GradedItem[], scores: SectionScore[], totalNet: number) => void
   deleteAttempt: (attemptId: string) => void
   markPracticeResult: (k: string, ok: boolean) => void
@@ -148,14 +151,24 @@ export const useStore = create<State>()(
         }),
       setCurrent: (id, i) =>
         set((s) => (s.attempts[id] ? { attempts: { ...s.attempts, [id]: { ...s.attempts[id], current: i } } } : {})),
-      tick: (id, sec) =>
+      tick: (id, sec, k) =>
         set((s) => {
           const a = s.attempts[id]
           if (!a || a.status !== 'active') return {}
+          const times = k ? { ...a.times, [k]: (a.times?.[k] ?? 0) + sec } : a.times
           return {
-            attempts: { ...s.attempts, [id]: { ...a, elapsedSec: a.elapsedSec + sec } },
+            attempts: { ...s.attempts, [id]: { ...a, elapsedSec: a.elapsedSec + sec, times } },
             days: bumpDay(s.days, { sec }),
           }
+        }),
+      toggleFlag: (id, k) =>
+        set((s) => {
+          const a = s.attempts[id]
+          if (!a) return {}
+          const flags = { ...a.flags }
+          if (flags[k]) delete flags[k]
+          else flags[k] = true
+          return { attempts: { ...s.attempts, [id]: { ...a, flags } } }
         }),
       finishAttempt: (id, graded, scores, totalNet) =>
         set((s) => {

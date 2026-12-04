@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
-import { IconBookmark, IconChevron, IconClock, IconFlag, IconGrid, IconTranslate, IconX } from '../components/Icons'
+import { IconBookmark, IconChevron, IconClock, IconFlag, IconGrid, IconReport, IconTranslate, IconVideo, IconX } from '../components/Icons'
 import { Badge, Sheet } from '../components/ui'
 import { REPORT_URL } from '../config'
 import { LETTERS, imgUrl, type Letter } from '../data'
-import { sectionName, subjectName, useT } from '../i18n'
-import { fmtTime, grade, resolveItems, type ResolvedItem } from '../scoring'
+import { sectionName, subjectName, topicName, useT } from '../i18n'
+import { fmtTime, grade, resolveItems, topicOf, videoUrl, type ResolvedItem } from '../scoring'
 import { useStore } from '../store'
 
 export default function Player() {
@@ -22,7 +22,7 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   const lang = useStore((s) => s.settings.lang)
   const attempt = useStore((s) => s.attempts[attemptId])
   const bookmarks = useStore((s) => s.bookmarks)
-  const { answer, setCurrent, tick, finishAttempt, toggleBookmark, markPracticeResult } = useStore.getState()
+  const { answer, setCurrent, tick, finishAttempt, toggleBookmark, markPracticeResult, toggleFlag } = useStore.getState()
 
   const [items, setItems] = useState<ResolvedItem[] | null>(null)
   const [loadErr, setLoadErr] = useState(false)
@@ -45,13 +45,26 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   const remaining = attempt.limitSec ? attempt.limitSec - attempt.elapsedSec : 0
   const answeredCount = Object.keys(attempt.answers).length
   const last = i === attempt.items.length - 1
+  const flags = attempt.flags ?? {}
+  const flagged = !!flags[k]
+  const currentKey = useRef(k)
+  currentKey.current = k
+
+  // load the next two questions in the background so "Next" feels instant
+  useEffect(() => {
+    if (!items) return
+    for (const it of items.slice(i + 1, i + 3)) {
+      new Image().src = imgUrl(it.exam.id, it.q.img)
+      if (it.group) new Image().src = imgUrl(it.exam.id, it.group.img)
+    }
+  }, [items, i])
 
   const finish = useCallback(async () => {
     if (finishing.current) return
     finishing.current = true
     const resolved = items ?? (await resolveItems(attempt.items))
     const a = useStore.getState().attempts[attemptId]
-    const { graded, scores, totalNet } = grade(resolved, a.answers)
+    const { graded, scores, totalNet } = grade(resolved, a.answers, a.examId == null)
     finishAttempt(attemptId, graded, scores, totalNet)
     nav(`/result/${attemptId}`, { replace: true })
   }, [items, attempt.items, attemptId, finishAttempt, nav])
@@ -59,7 +72,7 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   // timer — pauses while the page is hidden
   useEffect(() => {
     const id = setInterval(() => {
-      if (document.visibilityState === 'visible') tick(attemptId, 1)
+      if (document.visibilityState === 'visible') tick(attemptId, 1, currentKey.current)
     }, 1000)
     return () => clearInterval(id)
   }, [attemptId, tick])
@@ -86,7 +99,7 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
       if (isPractice) {
         if (chosen) return // locked once answered in practice mode
         answer(attemptId, k, L)
-        markPracticeResult(k, L === item.q.answer)
+        if (item.q.answer) markPracticeResult(k, L === item.q.answer)
         return
       }
       answer(attemptId, k, chosen === L ? null : L)
@@ -95,8 +108,10 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   )
 
   const confirmFinish = useCallback(() => {
-    const blank = attempt.items.length - Object.keys(useStore.getState().attempts[attemptId].answers).length
-    if (confirm(`${t('finishConfirm')} ${blank}`)) finish()
+    const a = useStore.getState().attempts[attemptId]
+    const blank = attempt.items.length - Object.keys(a.answers).length
+    const nFlag = Object.keys(a.flags ?? {}).length
+    if (confirm(`${t('finishConfirm')} ${blank}${nFlag ? `\n${t('flaggedLeft')} ${nFlag}` : ''}`)) finish()
   }, [attempt.items.length, attemptId, finish, t])
 
   // keyboard: A–E answer, arrows move (mirrored in RTL), B bookmark, Esc closes overlays
@@ -108,12 +123,13 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
       else if (e.key === 'ArrowRight') go(lang === 'ar' ? i - 1 : i + 1)
       else if (e.key === 'ArrowLeft') go(lang === 'ar' ? i + 1 : i - 1)
       else if (e.key === 'Enter') (last ? confirmFinish() : go(i + 1))
+      else if (key === 'F') toggleFlag(attemptId, k)
       else return
       e.preventDefault()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [choose, go, i, lang, last, confirmFinish, sheet, textOpen, zoom])
+  }, [choose, go, i, lang, last, confirmFinish, sheet, textOpen, zoom, toggleFlag, attemptId, k])
 
   // swipe between questions on touch screens
   const touch = useRef<{ x: number; y: number } | null>(null)
@@ -134,6 +150,15 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   const tools = (
     <>
       <button
+        onClick={() => toggleFlag(attemptId, k)}
+        aria-pressed={flagged}
+        className={`btn btn-gray btn-icon ${flagged ? '!bg-orange/20 !text-orange-text' : ''}`}
+        aria-label={t('flag')}
+        title={t('flag')}
+      >
+        <IconFlag filled={flagged} />
+      </button>
+      <button
         onClick={() => toggleBookmark(k)}
         aria-pressed={!!bookmarks[k]}
         className={`btn btn-gray btn-icon ${bookmarks[k] ? '!text-orange' : ''}`}
@@ -147,14 +172,14 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
       </button>
       {REPORT_URL && item && (
         <a
-          className="btn btn-gray btn-icon"
+          className="btn btn-gray btn-icon hidden lg:inline-flex"
           aria-label={t('report')}
           title={t('report')}
           target="_blank"
           rel="noreferrer"
           href={`${REPORT_URL}?title=${encodeURIComponent(`[${item.exam.id}] ${item.section.code} ${item.q.n}`)}`}
         >
-          <IconFlag />
+          <IconReport />
         </a>
       )}
     </>
@@ -226,10 +251,12 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
                 <Badge>
                   {t('question')} {item.q.n}
                 </Badge>
+                {attempt.examId == null && <Badge>{`${item.exam.year} ${item.exam.type}`}</Badge>}
+                {flagged && <Badge tone="orange">{t('flagged')}</Badge>}
               </div>
               {item.group && (
                 <button className="paper block w-full cursor-zoom-in" onClick={() => setZoom(imgUrl(item.exam.id, item.group!.img))}>
-                  <img src={imgUrl(item.exam.id, item.group.img)} width={item.group.w} height={item.group.h} alt="" />
+                  <img src={imgUrl(item.exam.id, item.group.img)} width={item.group.w} height={item.group.h} alt={item.group.text ?? ''} lang="tr" />
                 </button>
               )}
               <button className="paper block w-full cursor-zoom-in" onClick={() => setZoom(imgUrl(item.exam.id, item.q.img))}>
@@ -237,11 +264,12 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
                   src={imgUrl(item.exam.id, item.q.img)}
                   width={item.q.w}
                   height={item.q.h}
-                  alt={`${t('question')} ${item.q.n}`}
+                  alt={item.q.text ? `${item.q.n}. ${item.q.text}` : `${t('question')} ${item.q.n}`}
+                  lang="tr"
                 />
               </button>
               <p className="t-cap text-center text-secondary">{t('tapToZoom')}</p>
-              {revealed && <Feedback ok={chosen === item.q.answer} answer={item.q.answer} />}
+              {revealed && <Feedback ok={chosen === item.q.answer} answer={item.q.answer} video={videoUrl(item)} />}
             </div>
           )}
         </div>
@@ -263,6 +291,8 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
                 current={i}
                 practice={isPractice}
                 bookmarks={bookmarks}
+                flags={flags}
+                mixed={attempt.examId == null}
                 onPick={go}
               />
               <button onClick={confirmFinish} className="btn btn-tinted mt-3 w-full">
@@ -301,6 +331,8 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
             current={i}
             practice={isPractice}
             bookmarks={bookmarks}
+            flags={flags}
+            mixed={attempt.examId == null}
             onPick={(n) => {
               go(n)
               setSheet(false)
@@ -314,15 +346,30 @@ function PlayerInner({ attemptId }: { attemptId: string }) {
   )
 }
 
-function Feedback({ ok, answer }: { ok: boolean; answer: Letter | null }) {
+function Feedback({ ok, answer, video }: { ok: boolean; answer: Letter | null; video: string }) {
   const t = useT()
   return (
-    <div
-      role="status"
-      className={`anim-pop t-headline rounded-[14px] px-4 py-3 text-center ${ok ? 'bg-green/15 text-green-text' : 'bg-red/12 text-red-text'}`}
-    >
-      {ok ? `✓ ${t('correct')}` : `✗ ${t('wrong')} — ${t('correctAnswer')}: ${answer}`}
+    <div className="anim-pop space-y-2">
+      <div
+        role="status"
+        className={`t-headline rounded-[14px] px-4 py-3 text-center ${
+          !answer ? 'bg-fill text-secondary' : ok ? 'bg-green/15 text-green-text' : 'bg-red/12 text-red-text'
+        }`}
+      >
+        {!answer ? t('cancelled') : ok ? `✓ ${t('correct')}` : `✗ ${t('wrong')} — ${t('correctAnswer')}: ${answer}`}
+      </div>
+      <VideoLink href={video} />
     </div>
+  )
+}
+
+export function VideoLink({ href }: { href: string }) {
+  const t = useT()
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className="btn btn-gray w-full !text-[#ff0033] dark:!text-[#ff4d6d]">
+      <IconVideo className="size-5" />
+      {t('videoSolution')}
+    </a>
   )
 }
 
@@ -344,7 +391,9 @@ function Choices({
       {LETTERS.map((L) => {
         let cls = 'bg-fill text-label'
         let mark = ''
-        if (revealed && item) {
+        if (revealed && item && !item.q.answer) {
+          cls = L === chosen ? 'bg-tertiary text-white' : 'bg-fill text-secondary opacity-60' // cancelled by ÖSYM
+        } else if (revealed && item) {
           if (L === item.q.answer) (cls = 'bg-green text-white'), (mark = '✓')
           else if (L === chosen) (cls = 'bg-red text-white'), (mark = '✗')
           else cls = 'bg-fill text-secondary opacity-60'
@@ -380,15 +429,23 @@ function AnswerGrid(props: {
   current: number
   practice: boolean
   bookmarks: Record<string, number>
+  flags: Record<string, true>
+  mixed: boolean // custom or mistakes test: group by subject and number 1…N
   onPick: (i: number) => void
 }) {
+  const t = useT()
   const lang = useStore((s) => s.settings.lang)
   const groups: { key: string; title: string; list: { it: ResolvedItem; idx: number }[] }[] = []
   props.items.forEach((it, idx) => {
-    const key = `${it.exam.id}|${it.section.code}`
-    const last = groups[groups.length - 1]
-    if (last?.key === key) last.list.push({ it, idx })
-    else groups.push({ key, title: sectionName(it.section.code, it.section.title, lang), list: [{ it, idx }] })
+    const key = props.mixed ? topicOf(it) : `${it.exam.id}|${it.section.code}`
+    const g = props.mixed ? groups.find((x) => x.key === key) : groups[groups.length - 1]
+    if (g?.key === key) g.list.push({ it, idx })
+    else
+      groups.push({
+        key,
+        title: props.mixed ? topicName(key, lang) : sectionName(it.section.code, it.section.title, lang),
+        list: [{ it, idx }],
+      })
   })
   return (
     <div className="max-h-[46vh] space-y-4 overflow-y-auto lg:max-h-[38vh]">
@@ -399,7 +456,8 @@ function AnswerGrid(props: {
             {g.list.map(({ it, idx }) => {
               const a = props.answers[it.k]
               let cls = 'bg-fill'
-              if (a && props.practice) cls = a === it.q.answer ? 'bg-green text-white' : 'bg-red text-white'
+              if (a && props.practice && !it.q.answer) cls = 'bg-tertiary text-white'
+              else if (a && props.practice) cls = a === it.q.answer ? 'bg-green text-white' : 'bg-red text-white'
               else if (a) cls = 'bg-tint text-white'
               return (
                 <button
@@ -407,10 +465,12 @@ function AnswerGrid(props: {
                   onClick={() => props.onPick(idx)}
                   aria-current={idx === props.current}
                   className={`relative min-h-9 rounded-[8px] text-[13px] font-semibold tabular transition-colors ${cls} ${
+                    props.flags[it.k] ? 'shadow-[inset_0_0_0_2.5px_var(--orange)]' : ''
+                  } ${
                     idx === props.current ? 'ring-2 ring-tint ring-offset-2 ring-offset-[var(--surface)]' : ''
                   }`}
                 >
-                  {it.q.n}
+                  {props.mixed ? idx + 1 : it.q.n}
                   {props.bookmarks[it.k] && <span className="absolute -end-0.5 -top-0.5 size-2 rounded-full bg-orange" />}
                 </button>
               )
@@ -418,6 +478,17 @@ function AnswerGrid(props: {
           </div>
         </div>
       ))}
+      <div className="t-cap flex flex-wrap gap-x-4 gap-y-1 text-secondary">
+        <span className="flex items-center gap-1.5">
+          <span className="size-3 rounded-[4px] bg-tint" /> {t('legendAnswered')}
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="size-3 rounded-[4px] shadow-[inset_0_0_0_2px_var(--orange)]" /> {t('flagged')}
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="size-2 rounded-full bg-orange" /> {t('bookmark')}
+        </span>
+      </div>
     </div>
   )
 }
@@ -452,6 +523,16 @@ function TextSheet({ item, onClose }: { item: ResolvedItem; onClose: () => void 
         {text || '—'}
       </div>
       <p className="t-cap mt-2 text-secondary">{t('textWarning')}</p>
+      {REPORT_URL && (
+        <a
+          className="btn btn-plain mt-2 !px-0 lg:hidden"
+          target="_blank"
+          rel="noreferrer"
+          href={`${REPORT_URL}?title=${encodeURIComponent(`[${item.exam.id}] ${item.section.code} ${item.q.n}`)}`}
+        >
+          <IconReport /> {t('report')}
+        </a>
+      )}
     </Sheet>
   )
 }

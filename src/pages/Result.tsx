@@ -2,8 +2,10 @@ import { useEffect, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { CountUp, Group, PageHeader, Segmented } from '../components/ui'
 import { imgUrl } from '../data'
-import { sectionName, subjectName, useT } from '../i18n'
-import { fmtTime, resolveItems, type ResolvedItem } from '../scoring'
+import { sectionName, subjectName, topicName, useT } from '../i18n'
+import { fmtTime, resolveItems, videoUrl, type ResolvedItem } from '../scoring'
+import { VideoLink } from './Player'
+import { IconClock, IconFlag } from '../components/Icons'
 import { useStore } from '../store'
 
 export default function Result() {
@@ -14,7 +16,7 @@ export default function Result() {
   const attempt = useStore((s) => s.attempts[attemptId])
   const { startAttempt, wrongs } = useStore()
   const [items, setItems] = useState<ResolvedItem[] | null>(null)
-  const [filter, setFilter] = useState<'wrong' | 'all'>('wrong')
+  const [filter, setFilter] = useState<'wrong' | 'flagged' | 'all'>('wrong')
   const [open, setOpen] = useState<string | null>(null)
 
   useEffect(() => {
@@ -30,7 +32,14 @@ export default function Result() {
   const totals = scores.reduce((s, x) => ({ c: s.c + x.correct, w: s.w + x.wrong, b: s.b + x.blank }), { c: 0, w: 0, b: 0 })
   const hasAlt = items?.some((it) => it.section.groups.filter((g) => g.kind === 'note').length === 2)
   const wrongKeys = attempt.items.filter((k) => graded.get(k)?.r === 'w' && wrongs[k])
-  const list = (items ?? []).filter((it) => filter === 'all' || graded.get(it.k)?.r !== 'c')
+  const flags = attempt.flags ?? {}
+  const times = attempt.times ?? {}
+  const timed = attempt.items.filter((k) => times[k])
+  const avg = timed.length ? timed.reduce((s, k) => s + times[k], 0) / timed.length : 0
+  const list = (items ?? []).filter((it) =>
+    filter === 'all' ? true : filter === 'flagged' ? flags[it.k] : graded.get(it.k)?.r !== 'c',
+  )
+  const custom = attempt.examId == null
 
   const resolve = () => {
     const id = startAttempt({ examId: null, label: `${attempt.label} · ${t('wrongOnes')}`, mode: 'practice', items: wrongKeys, limitSec: 0 })
@@ -45,7 +54,7 @@ export default function Result() {
         <div>
           <section className="group mb-7 p-6 text-center">
             <div className="t-foot text-secondary">{t('totalNet')}</div>
-            <div className="t-large tabular !text-[64px] !leading-[72px] text-tint">
+            <div className="t-large tabular !text-[64px] !leading-[72px] text-tint" dir="ltr">
               <CountUp value={attempt.totalNet ?? 0} decimals={2} />
             </div>
             <div className="mt-3 flex justify-center gap-5 t-sub tabular">
@@ -56,6 +65,11 @@ export default function Result() {
             <div className="t-cap mt-3 text-secondary">
               {t('netRule')} · {t('timeSpent')} {fmtTime(attempt.elapsedSec)}
             </div>
+            {avg > 0 && (
+              <div className="t-cap mt-1 text-secondary">
+                {t('avgTime')}: <span className="tabular font-semibold text-label">{fmtTime(avg)}</span>
+              </div>
+            )}
           </section>
 
           <div className="mb-7 grid grid-cols-2 gap-2">
@@ -78,10 +92,12 @@ export default function Result() {
             </div>
             {scores.map((s) => (
               <div key={s.code} className="row">
-                <span className="flex-1">{sectionName(s.code, s.title, lang)}</span>
+                <span className="flex-1">{custom ? topicName(s.code, lang) : sectionName(s.code, s.title, lang)}</span>
                 <span className="tabular w-10 text-center text-green-text">{s.correct}</span>
                 <span className="tabular w-10 text-center text-red-text">{s.wrong}</span>
-                <span className="tabular w-12 text-center font-semibold">{s.net}</span>
+                <span className="tabular w-12 text-center font-semibold" dir="ltr">
+                  {s.net}
+                </span>
               </div>
             ))}
           </Group>
@@ -90,12 +106,13 @@ export default function Result() {
 
       <div className="mb-3 flex items-center justify-between gap-3">
         <h2 className="t-title3">{t('review')}</h2>
-        <div className="w-56">
+        <div className="w-72 max-w-[62%]">
           <Segmented
             value={filter}
             onChange={setFilter}
             options={[
               { value: 'wrong', label: t('onlyWrong') },
+              { value: 'flagged', label: t('flagged') },
               { value: 'all', label: t('all') },
             ]}
           />
@@ -104,6 +121,7 @@ export default function Result() {
       {!items && <p className="t-sub text-secondary">{t('loading')}</p>}
       <div className="group">
         {list.map((it) => {
+          const pos = attempt.items.indexOf(it.k) + 1
           const g = graded.get(it.k)
           const your = attempt.answers[it.k]
           const isOpen = open === it.k
@@ -115,7 +133,7 @@ export default function Result() {
                     g?.r === 'c' ? 'bg-green' : g?.r === 'w' ? 'bg-red' : 'bg-tertiary'
                   }`}
                 >
-                  {it.q.n}
+                  {custom ? pos : it.q.n}
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate">
@@ -124,8 +142,21 @@ export default function Result() {
                   </span>
                   <span className="t-foot text-secondary">
                     {t('yourAnswer')} <b className="text-label">{your ?? '—'}</b> · {t('correctAnswer')}{' '}
-                    <b className="text-green-text">{it.q.answer}</b>
+                    <b className="text-green-text">{it.q.answer ?? t('cancelledShort')}</b>
+                    {custom && <> · {it.exam.year} {it.exam.type}</>}
                   </span>
+                </span>
+                <span className="flex shrink-0 flex-col items-end gap-0.5">
+                  {times[it.k] != null && (
+                    <span
+                      className={`t-cap tabular flex items-center gap-1 ${times[it.k] > avg * 2 && times[it.k] > 90 ? 'font-semibold text-orange-text' : 'text-secondary'}`}
+                      title={times[it.k] > avg * 2 && times[it.k] > 90 ? t('slow') : undefined}
+                    >
+                      <IconClock className="size-3.5" />
+                      {fmtTime(times[it.k])}
+                    </span>
+                  )}
+                  {flags[it.k] && <IconFlag className="size-3.5 text-orange" filled />}
                 </span>
               </button>
               {isOpen && (
@@ -136,8 +167,9 @@ export default function Result() {
                     </div>
                   )}
                   <div className="paper">
-                    <img src={imgUrl(it.exam.id, it.q.img)} alt="" />
+                    <img src={imgUrl(it.exam.id, it.q.img)} alt={it.q.text ?? ''} lang="tr" />
                   </div>
+                  <VideoLink href={videoUrl(it)} />
                 </div>
               )}
             </div>

@@ -1,5 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { IconCalc, IconChevron, IconFlame, IconMistakes, IconMoon, IconPin, IconPlay, IconSun } from '../components/Icons'
+import { IconBank, IconCalc, IconChevron, IconFlame, IconMistakes, IconMoon, IconPin, IconPlay, IconSettings, IconSun } from '../components/Icons'
 import { CountUp, Group, PageHeader, Rings, useIsDark } from '../components/ui'
 import { examTitle, useIndex } from '../data'
 import { useT } from '../i18n'
@@ -38,13 +38,18 @@ export default function Home() {
         title={t('today')}
         subtitle={new Date().toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' })}
         trailing={
-          <button
-            onClick={() => setSettings({ theme: isDark ? 'light' : 'dark' })}
-            className="btn btn-gray btn-icon lg:hidden"
-            aria-label={isDark ? t('light') : t('dark')}
-          >
-            {isDark ? <IconSun /> : <IconMoon />}
-          </button>
+          <div className="flex gap-2 lg:hidden">
+            <button
+              onClick={() => setSettings({ theme: isDark ? 'light' : 'dark' })}
+              className="btn btn-gray btn-icon"
+              aria-label={isDark ? t('light') : t('dark')}
+            >
+              {isDark ? <IconSun /> : <IconMoon />}
+            </button>
+            <Link to="/settings" className="btn btn-gray btn-icon" aria-label={t('settings')}>
+              <IconSettings className="size-[22px]" />
+            </Link>
+          </div>
         }
       />
 
@@ -118,6 +123,16 @@ export default function Home() {
               <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
             </button>
           )}
+          <Link to="/build" className="row row-inset">
+            <span className="grid size-8 place-items-center rounded-[8px] bg-[#5e5ce6] text-white">
+              <IconBank className="size-[18px]" filled />
+            </span>
+            <span className="flex-1">
+              {t('buildTest')}
+              <span className="t-foot block text-secondary">{t('buildTestDesc')}</span>
+            </span>
+            <IconChevron className="size-4 text-tertiary rtl:rotate-180" />
+          </Link>
           <button
             className="row row-inset"
             disabled={wrongKeys.length === 0}

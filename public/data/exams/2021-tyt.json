@@ -1,0 +1,1270 @@
+{
+ "id": "2021-tyt",
+ "type": "TYT",
+ "year": 2021,
+ "source": "ÖSYM",
+ "durationMin": 165,
+ "sections": [
+  {
+   "code": "TÜR",
+   "title": "TÜRKÇE TESTİ",
+   "groups": [
+    {
+     "from": 35,
+     "to": 36,
+     "img": "tur-g35-36.webp",
+     "w": 718,
+     "h": 636,
+     "kind": "passage",
+     "text": "35-36. soruları aşağıdaki parçaya göre cevaplayınız.\nBencillik sanıldığının aksine kişinin dilediği gibi yaşaması değil, başkalarından kendi istediği gibi yaşamalarını talep etmektir. Bencil insanlar, bıkmadan usanmadan kendi yaşam alanı içinde mutlak bir tip monotonluğu yaratmayı hedefler. Onlar aslında sürekli kendi doğruları, kabulleriyle kendileri için makul olan çıkarımlarla inşa ettikleri bir zindanda yaşarlar ve sizi de bir şekilde orada yaşamaya mecbur bırakmak isterler. Üstelik buna direnç gösterenleri yargılar, ötekileştirir ve onlara karşı olumsuz tutum geliştirirler. Daha da önemlisi bencil insanlar var olabilmek ve benliklerini tamamlamak için diğer insanların benliklerini tüketmeyi maharet sayarlar. Bu yüzden bencilliğin en önemli aracı sürekli başka insanların hayatlarına ilişmek, her fırsatta onlara müdahale etmektir; doğrusu senin bildiğin gibi değil, benim istediğim gibi olmalı diyebilmek için."
+    },
+    {
+     "from": 37,
+     "to": 38,
+     "img": "tur-g37-38.webp",
+     "w": 718,
+     "h": 692,
+     "kind": "passage",
+     "text": "37-38. soruları aşağıdaki parçaya göre cevaplayınız.\nİnsan, duygusal bir varlıktır ama duygularını ifade edebilme konusunda yeterince başarılı değildir. Özellikle toplum içinde duygularını dile getirmenin bir zayıflık göstergesi olarak algılanması, bu durumun önemli bir nedenidir. Bu tür toplumsal kabullerden dolayı ne duygularımıza kulak vermeyi öğrenebiliriz ne de onları nasıl ifade edebileceğimizi. Üstelik duygularımızın sesini duymak yerine onları inkâr edip bastırmayı maharet olarak görürüz. Sevdiğimiz insanlara sevgimizi ifade edemeyişimizin nedeni de budur. En son ne zaman bir sevdiğinize olan duygularınızı dile getirdiniz? Şurası bir gerçek ki çoğumuz yaşadığımız olayların bizde bıraktığı duygusal izleri yok sayıp bildiğimiz, tamamen irademizden bağımsız olarak çocukluktan beri öğrendiğimiz belirli kalıplara göre tepkiler veririz. Oysa duyguları bastırmak onları yok etmez, onları yok saymak da sizi daha güçlü kılmaz. Geç kalmış sayılmazsınız, duygularınızı inkâr etmeyin, ifade edin. Onlar sizin duygularınız, bırakın konuşsunlar."
+    },
+    {
+     "from": 39,
+     "to": 40,
+     "img": "tur-g39-40.webp",
+     "w": 718,
+     "h": 607,
+     "kind": "passage",
+     "text": "39-40. soruları aşağıdaki parçaya göre cevaplayınız.\nEvrenin doğasıyla ilgili konuşmak, başlangıcı ve sonunun olup olmadığını tartışabilmek için kuramlara ihtiyacımız vardır. Kuramlar, evrenin sınırlı bir bölümünden hareketle gözlemlerimize dayanarak oluşturduğumuz kurallar dizisidir. Bana göre kuramlar birer varsayım olmaları bakımından değişkenlik gösterir, tamamen doğru olduklarını asla kanıtlayamazsınız. Kanıtlama amacıyla yaptığınız deneylerin sonuçları kuramla ne kadar uyumlu çıkarsa çıksın bir sonraki sonucun kuramla çelişmeyeceğinden emin olamazsınız. Ayrıca kuramın kestirimleriyle çelişen tek gözlemle bile kuramı çürütebilirsiniz. Yeni deneylerin tahminlerle uyuştuğu gözlemlendikçe kuram ayakta kaldığı için ona olan güvenimiz artar ancak kuramla çelişen yeni bir gözlem, o kuramı bir kenara atmamızı veya değiştirmemizi gerektirir."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "img": "tur-01.webp",
+     "w": 718,
+     "h": 513,
+     "page": 3,
+     "text": "Bu roman, okuruna ilk bakışta çok keyfî, çok dağınık görünebilir. Yazar ---- yazmış gibi. Oysa bu dağınık görünüşlü malzeme ---- bir şekilde toplanmış ve yapısal bir bütün meydana getirecek şekilde örülmüş.\nBu parçada boş bırakılan yerlere aşağıdakilerden hangisi sırasıyla getirilmelidir?\nA) talep edileni - bilinçli\nB) aklına geleni - titiz\nC) akışın getirdiğini - ahenkli\nD) kendinden bekleneni - tutarlı\nE) uygun düşeni - aleni",
+     "answer": "B"
+    },
+    {
+     "n": 2,
+     "img": "tur-02.webp",
+     "w": 718,
+     "h": 646,
+     "page": 3,
+     "text": "Benim bu konudaki bilgilerim oldukça yalın kat; bir uzmanın sahip olduğu bilgi ve görgü derinliğinden gayet uzak.\nBu cümledeki altı çizili sözü anlamca karşılayabilecek bir kullanım aşağıdakilerin hangisinde vardır?\nA) Kendine yapılan bu haksızlığa oldukça ölçülü bir tavır ve olgunlukla karşılık verdi.\nB) Bu şaşaalı davete, gösterişsiz bir kıyafetle katılarak herkese üstü kapalı bir mesaj vermişti.\nC) Onun edebî yazıları, sığ konularda üstünkörü yazılmış karalamalar olarak eleştiriliyordu.\nD) Evin dekorundaki ayrıntılar, dikkatini toplamasına engel olacak kadar abartılıydı.\nE) Eserlerindeki sanatsal derinlik, sergiye gelen herkesi kendine hayran bırakıyordu.",
+     "answer": "C"
+    },
+    {
+     "n": 3,
+     "img": "tur-03.webp",
+     "w": 743,
+     "h": 564,
+     "page": 3,
+     "text": "Yorgunluk ve uykusuzluktan bitap hâlde göz kapaklarını kısarak saate baktı. Gün ağarmak üzereydi. Aklındakiler dağılır diye korktuğundan olsa gerek radyonun sesini kıstı. Başka şeyler düşünmeli dedi, kendi kendine. Mesela bu ay; lambayı idareli kullanmalı, yakacaktan da biraz kısmalıydı. Ne yapsa olmuyordu, en sonunda bıraktı kendini. Dünyanın yükünü sırtlanmış omuzlarını biraz kısarak eğreti oturduğu sandalyeden kalkıp pencereye doğru yöneldi.\nBu parçada “kısmak” sözcüğü aşağıdaki anlamlardan hangisine karşılık gelecek şekilde kullanılmamıştır?\nA) Biraz kapamak B) Azaltmak, alçaltmak\nC) Büzmek, daraltmak D) Yatıştırmak\nE) Eksiltmek, sınırlandırmak",
+     "answer": "D"
+    },
+    {
+     "n": 4,
+     "img": "tur-04.webp",
+     "w": 743,
+     "h": 769,
+     "page": 3,
+     "text": "arka: Zaman veya düşünce bakımından geçmiş. başlamak: Oluşmak, ortaya çıkmak, doğmak. dert: Kaygı.\nAşağıdaki cümlelerin hangisinde “arka, başlamak, dert” sözcükleri belirtilen anlamlarını karşılayacak şekilde kullanılmıştır?\nA) Uyandığımız an, üçte birini arkada bırakmışızdır başlayan günün ve bundan sonraki derdimiz, önümüzdeki zaman dilimini nasıl geçireceğimizdir.\nB) Güne mutlu başlamak ve yeni anılar biriktirmek gibi büyük bir derdi vardı, bu nedenle iyi hissedeceğini düşündüğü anların arkasına düşerdi.\nC) Türlü dertlerle uğraştığı hastane günlerinde arkasında desteğini hissettiği ailesini yanına alıp yeni bir hayata başlamak için çabalıyordu.\nD) Arkası bir türlü gelmeyen çelişkilerle yaşamak istemiyordu, yaz başlarken balkonda misafir ağırlayıp kâh gülmek kâh dertlerini paylaşmak istiyordu.\nE) Evin arkasındaki bahçede kurulan sofrada dertlerden uzak, herkesin mutlu olduğu bir yaşama dair kurulan hayaller konuşulmaya başlandı.",
+     "answer": "A"
+    },
+    {
+     "n": 5,
+     "img": "tur-05.webp",
+     "w": 718,
+     "h": 898,
+     "page": 4,
+     "text": "(I) Avustralya’da yaşayan Tetragonula carbonaria türü arılar, balı üzüm tanesine benzeyen çanaklarda depoluyor; yavrularını ise sarmal şekilli kuluçka peteklerinde yetiştiriyor. (II) Bir mühendislik harikası olan bu kuluçka petekleri, birbirine bağlı yüzlerce gözden oluşan bir merdiveni andırıyor. (III) Zaman içinde gözlere, dışa ve yukarıya doğru sarmal yapı oluşturacak şekilde yenileri ekleniyor. (IV) Arıların petekleri oluştururken kullandıkları ana malzeme, bitki reçineleri ve bal mumu karışımından oluşuyor. (V) Kraliçe arı gözlere birer yumurta bırakıyor, işçi arılar da hemen gelip bu gözlerin üzerini kapatıyor.\nBu parçada yer alan numaralanmış cümlelerde Tetragonula carbonarialar hakkında aşağıdakilerden hangisi söylenemez?\nA) I. cümlede, yaşadıkları yer ve üretim biçimlerinden söz edilmiştir.\nB) II. cümlede, ürettikleri kuluçka peteklerine ilişkin öznel yargı kullanılmıştır.\nC) III. cümlede, kuluçka peteklerine nasıl şekil verdiklerinden bahsedilmiştir.\nD) IV. cümlede, kuluçka peteklerini hangi maddeden ürettiklerine işaret edilmiştir.\nE) V. cümlede, aralarındaki iş bölümünün bal üretimi üzerindeki olumlu etkisine değinilmiştir.",
+     "answer": "E"
+    },
+    {
+     "n": 6,
+     "img": "tur-06.webp",
+     "w": 743,
+     "h": 723,
+     "page": 4,
+     "text": "I. Türkiye’de Türkçe müzik daha fazla dinleniyor ve reklam verenler daha çok Türkçe müzik yayını yapan radyoları tercih ediyor.\nII. Türkiye’de yayın yapan radyo kanallarının çoğu yerli müzik yayını yaparken yabancı müzik yayını yapan kanal sayısı iki elin parmaklarını geçmiyor.\nNumaralanmış I. cümle ile ilgili aşağıdakilerden hangisi söylenebilir?\nA) II. cümlede belirtilen durumun gerekçesini açıklamaktadır.\nB) II. cümlede ortaya konulan durumun koşulunu belirtmektedir.\nC) II. cümledeki bilgileri farklı örnekler üzerinden değerlendirmektedir.\nD) II. cümledeki açıklamayı çürütmek için yeni bir bilgi sunmaktadır.\nE) II. cümlede yer alan açıklamayı karşılaştırmalı ele almaktadır.",
+     "answer": "A"
+    },
+    {
+     "n": 7,
+     "img": "tur-07.webp",
+     "w": 743,
+     "h": 612,
+     "page": 4,
+     "text": "Başarılı olmak için çıktığın yolda bir gözün başkalarının ne yaptığıyla ilgilenirse hedefine ulaşmak için kullanabileceğin tek gözün kalır.\nBu cümlede anlatılmak istenen aşağıdakilerden hangisidir?\nA) Kişilerin kendilerini başkalarıyla kıyaslamaları, kendilerini tanımalarını engeller.\nB) Kendi çaba ve çalışmalarına odaklanan kişiler, başarıya daha kolay ulaşır.\nC) İnsanlar kendi yeteneklerini keşfettikleri ve geliştirdikleri ölçüde başarılı olur.\nD) Başarılı olmak isteyen kişiler başkalarının ne düşündüğünü ön plana koymalıdır.\nE) Başkalarından takdir görmek için sergilenen gayretler, gelecek başarıyı geciktirir.",
+     "answer": "B"
+    },
+    {
+     "n": 8,
+     "img": "tur-08.webp",
+     "w": 718,
+     "h": 570,
+     "page": 5,
+     "text": "İşte ben hep böyle garip mahzun, Bir şey beklermişçesine yaşıyorum. Bazen öyle günlerim oluyor ki Elâgözlüm, Ne oldu, nasıl bitti şaşıyorum. Bazı bilmem, gün nasıl başladığında, Kayıp kayıp gidiyor dünya bıkkın bakışlarımdan. Yaşıyorum, yaşıyorum da bitmiyor, Bir tutam sakız oluyor ağzımda zaman.\nBu dizelerde aşağıdaki ses olaylarından hangisi yoktur?\nA) Ünsüz yumuşaması B) Ünlü düşmesi\nC) Ünsüz düşmesi D) Ünsüz benzeşmesi\nE) Ünlü daralması",
+     "answer": "C"
+    },
+    {
+     "n": 9,
+     "img": "tur-09.webp",
+     "w": 718,
+     "h": 459,
+     "page": 5,
+     "text": "İnsan; daha güçlü canlılara karşı tek başına kendini koruyamaz, tek başına ihtiyaçlarını karşılayamaz dolayısıyla bir arada yaşamak tabii ve zaruridir.\nBu cümlede aşağıdakilerden hangisi yoktur?\nA) Niteleme sıfatını niteleyen zarf\nB) Yönelme durumuyla kullanılan edat\nC) Yeterlilik bildiren olumsuz fiil\nD) Üçüncü çoğul iyelik eki almış isim\nE) Belirtme durumu eki almış zamir",
+     "answer": "D"
+    },
+    {
+     "n": 10,
+     "img": "tur-10.webp",
+     "w": 743,
+     "h": 711,
+     "page": 5,
+     "text": "(I) Süper kahramanların çizgi romanlarda güçlerine kavuşmaları, genellikle belli başlı şekillerde olmaktadır. (II) Bilinmeyen bir dünyadan ya da doğrudan uzaydan gelen insanüstü güçlere sahip süper kahramanlar, en yaygın bilinen örneklerdendir. (III) İkinci sıradakiler radyoaktif etki sonucu güçlerine kavuşan süper kahramanlardır. (IV) Radyoaktif bir hayvan tarafından ısırılan karakter, bir süper kahramana dönüşüp onu ısıran hayvanın özelliklerine sahip olur. (V) Başvurulan yöntemlerden bir diğeri de deney kazaları sonucu ortaya çıkan kahramanlardır.\nBu parçada numaralanmış cümlelerle ilgili aşağıdakilerden hangisi yanlıştır?\nA) I. cümlenin öznesi, belirtili isim tamlamasıdır.\nB) II. cümlenin öznesi, sıfat tamlamasıdır.\nC) III. cümlenin yüklemi, sıfat tamlamasıdır.\nD) IV. cümlenin öznesi, belirtisiz isim tamlamasıdır.\nE) V. cümlenin yüklemi, sıfat tamlamasıdır.",
+     "answer": "D"
+    },
+    {
+     "n": 11,
+     "img": "tur-11.webp",
+     "w": 743,
+     "h": 467,
+     "page": 5,
+     "text": "(I) Halil İnalcık’ı diğer tarihçilerden ayıran önemli hususlardan biri, araştırmalarında tarih dışındaki beşerî bilimlerden de yararlanmasıydı. (II) Edebiyat, hukuk, sosyoloji, sosyal antropoloji, iktisat, İslamiyet ve siyaset bilimi; onun araştırmalarındaki temel alanlardandı. (III) İnalcık, hukuk ve sosyolojiyle çok genç yaşlarda tanıştı. (IV) Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi bünyesinde yapılan sınavı kazanarak bu kurumun öğrencisi oldu. (V) Daha sonra Ankara Üniversitesi Hukuk Fakültesi’ne de kayıt yaptırarak eğitim hayatı yoğun bir tempoda devam etti.\nBu parçada numaralanmış cümlelerin hangisinde bir noktalama yanlışı yapılmıştır?\nA) I B) II C) III D) IV E) V",
+     "answer": "E"
+    },
+    {
+     "n": 12,
+     "img": "tur-12.webp",
+     "w": 718,
+     "h": 727,
+     "page": 6,
+     "text": "Dünya’nın merkezine ulaşmak için binlerce kilometre içeri doğru yol almak gerekir. Merkeze doğru ilerlerken sıcaklık dayanamayacağımız kadar, yaklaşık altı bin derece, yükselir. Bu sebeple Dünya’nın merkezine gidip, orada araştırmalar yapıp dönmemiz kesinlikle mümkün değildir. Hatta bir makine, bir robot göndermemiz bile imkânsızdır. Çünkü göndereceğimiz robot basınç sebebiyle parçalanır, sıcaklıktan dolayı yanar.\nBu parçada virgülün aşağıdaki işlevlerinden hangisinin kullanımı yoktur?\nA) Birbiri ardınca sıralanan eş görevli kelime gruplarının arasına konur.\nB) Cümle içindeki ara sözleri ayırmak için ara sözlerin başına ve sonuna konur.\nC) Metin içinde art arda gelen zarf-fiil eki almış kelimelerden sonra konur.\nD) Uzun cümlelerde yüklemden uzak düşmüş olan özneyi belirtmek için konur.\nE) Sıralı cümleleri birbirinden ayırmak için konur.",
+     "answer": "D"
+    },
+    {
+     "n": 13,
+     "img": "tur-13.webp",
+     "w": 718,
+     "h": 583,
+     "page": 6,
+     "text": "Tramvay, Galata Köprüsü üzerinden tarihî yarımadaya I geçerek Sultanahmet’e vardığında sırasıyla iki farklı\nşehrin çehresine şahit olan yolcu, burada bir müddet\nbeklemek zorunda kalacak. Roma hipodromu olan II At Meydanı çevresindeki yapıların ışıltısı karşısında III büyülenecek; üç devrin mabedi bin beş yüz yıllık\nAyasofya Camisi, etrafı süsleyen Alman çeşmesi gibi IV V anıtlar geçidinin ortasında başı dönecektir.\nBu parçada numaralanmış sözlerin hangisinin yazımı yanlıştır?\nA) I B) II C) III D) IV E) V",
+     "answer": "E"
+    },
+    {
+     "n": 14,
+     "img": "tur-14.webp",
+     "w": 743,
+     "h": 617,
+     "page": 6,
+     "text": "Aşağıdaki cümlelerde yer alan birleşik sözcüklerden hangisinin yazımı yanlıştır?\nA) Gezdiğimiz yerlerdeki nesnelerin üzerine, onların hakettiği heyecanı duymamızı sağlayacak sorular iliştirilmemişti.\nB) Bütün bu güzellikler, onları göreceğim için kendimi ayrıcalıklı addetmeme rağmen bende kayıtsızlık uyandırıyordu.\nC) Nehri ve vadiyi seyreden iki kişi o anda yalnızca doğayla değil, birbirleriyle kurdukları dostluğu da dönüştürmekteydi.\nD) Bize hükmeden mutluluk arayışı ise bu arayışın dinamiklerini açığa çıkaran etkinliklerden biri seyahatlerimizdir.\nE) Merak bazen uzun mesafeleri birleştiren küçük halkaların oluşturduğu, insanı cezbeden bir zincir gibidir.",
+     "answer": "A"
+    },
+    {
+     "n": 15,
+     "img": "tur-15.webp",
+     "w": 743,
+     "h": 529,
+     "page": 6,
+     "text": "(I) Uygar kayıtsızlık, kişinin diğeriyle göz göze gelmekten kaçınması veya onu hiç fark etmemiş gibi davranmasıdır. (II) Kişi; bakmadığı, işitmediği ve hepsinden önce çevredekilerin yaptıklarıyla ilgilenmediği havasını verecek bir tavır takınır. (III) Gözlemlemekten kendini alıkoyamayan bakışların karşılaşması ise iletişim kurmaya davettir, insanların gözünde görünmez kalma kararlılığından feragat etmeyi gerektirir. (IV) Çoğu zaman kalabalık olan sokaklarda sırf bir yerden başka bir yere gitmek bile her şeye dikkatle bakmayı, gözlemlemeyi gerektirir. (V) Bu nedenle göz teması kurulan insanları rahatsız ve tedirgin etmeden gözlemlemek gerekir, uygar kayıtsızlığın özü de budur.\nBu parçada numaralanmış cümlelerin hangisi düşüncenin akışını bozmaktadır?\nA) I B) II C) III D) IV E) V",
+     "answer": "D"
+    },
+    {
+     "n": 16,
+     "img": "tur-16.webp",
+     "w": 718,
+     "h": 617,
+     "page": 7,
+     "text": "(I) Fotoğraf makinesi 1839'da Fox Talbot tarafından icat edildi. (II) Başlangıçta seçkinlerin kullanımına açık olan cihaz; 30 yıl gibi kısa bir süre sonra polis dosya kayıtları, savaş muhabirliği, aile albümleri ve kartpostallar için kullanılmaya başlandı. (III) Kullanım alanı hızla artan fotoğraf makinesinin halk için ucuz maliyetli üretilen ilk örneği, pazara 1888'de sürüldü. (IV) Kullanım olanaklarının böylesine artması, fotoğraf makinesinin toplumu çok derinden ve can alıcı bir biçimde etkileyeceğinin göstergesiydi. (V) Fotoğrafın, görünümlere gönderme yapmada en baskın ve en doğal yol olması, sanayileşmenin sonuçlarının alınmaya başlandığı dönemde gerçekleşti. (VI) Fotoğraf, her şeyi yakından gören tanık olarak dünyanın yerine o zaman geçti.\nBu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?\nA) II B) III C) IV D) V E) VI",
+     "answer": "D"
+    },
+    {
+     "n": 17,
+     "img": "tur-17.webp",
+     "w": 718,
+     "h": 595,
+     "page": 7,
+     "text": "Richard Strauss, bugünün orkestra repertuvarının demirbaşları arasında sayılan bir dizi senfonik şiirle ve opera alanındaki kalıcı eserle tanınan en önemli bestecilerdendir. Özellikle Salome adlı operası sansasyon yaratmış, sayısı yüz elliyi aşan lietleri ile bir şarkı ustası olarak müzik tarihindeki özgün yerini almıştır. Günümüz operaları hâlen onun zengin sahne çalışmalarından yararlanır. Gerek lietlerinde gerek görkemli orkestral eserlerinde lirik gücünü kuvvetle hissettiren Strauss, bugün de dünyanın önde gelen solistlerini mıknatıs gibi kendine çekmektedir.\nBu parçanın anlatımında aşağıdakilerden hangisi yoktur?\nA) Benzetme B) Öznellik\nC) Tartışma D) Örnekleme\nE) Karşılaştırma",
+     "answer": "C"
+    },
+    {
+     "n": 18,
+     "img": "tur-18.webp",
+     "w": 743,
+     "h": 878,
+     "page": 7,
+     "text": "İlk Çağ’dan beri bilimi, bilimsel bilgiyi tek ve hakiki bilgi kaynağı olarak görenlerin yanı sıra bilimden kuşku duyma, onu özellikle yaşam pratiği açısından değersiz hatta zararlı sayma eğilimi de var olmuştur. ----. Yakın zamanlar göz önüne alındığında bunların genelde modern bilim ve teknolojinin neden olduğu çevre kirliliği, işsizlik gibi etkenlerle ortaya çıkan hoşnutsuzluklardan, kimi kültür ve uygarlıkların alternatif bilim anlayışından ve nihayet eleştirel teoriden kaynaklandığı söylenebilir.\nBu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?\nA) Her ne kadar bilimsel bilgiyi üreten, insanın kendisi de olsa o, üreticisinden bağımsız bir niteliğe sahiptir\nB) Bilime karşı takınılan bu tavır boşuna değildir, arkasında toplum ve şartlara göre farklılaşan nedenler bulunmaktadır\nC) Dikkatli bakıldığında burada birbirinden ayrı iki düşünce tarzının birleştiği ortak bir nokta görülebilmektedir\nD) Bunun için gerçek bilimle sözde bilimi birbirinden ayırabilme; bilimsel yöntem ve bilginin kullanımına bağlıdır\nE) Bilim felsefecileri bu noktada, bilimin yerini ve bilim ile insan ilişkisi içindeki işlevini doğru belirlemek zorundadır",
+     "answer": "B"
+    },
+    {
+     "n": 19,
+     "img": "tur-19.webp",
+     "w": 718,
+     "h": 886,
+     "page": 8,
+     "text": "Tiyatro ve sinemada, izleyicinin bütün dikkatinin sahneye ve perdeye yönelmesini sağlayacak bir yerleşim ve ışık düzeni vardır. Dikkatin dağılmaması için, geç gelenler salona alınmaz. Buna rağmen, en iyi koşullarda bile, bir filmin ancak %60’ının görülebildiği, %40 ayrıntının dikkatten kaçtığı saptanmıştır. Bu oranın, radyo ve televizyon yayınlarında daha da düştüğü kabul edilebilir. Çünkü radyo ve televizyon, genel olarak, günlük hayatın akışı içinde takip edildiği için kişi yayından zaman zaman kopar. ---- .\nBu parçanın sonuna düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?\nA) Yetişkinlerin düz bir konuşmayı dikkatle dinleme süresinin, genel olarak radyoda beş dakika, televizyonda on dakika olduğu saptanmıştır\nB) Ancak bunda senaryonun özgün veya çeviri olmasının yanında ses ve görüntü efektlerinin de etkisi vardır\nC) Radyo ve televizyon dizilerinde bir sinema tekniği olan geriye dönüşlerle ayrıntıların pekiştirilmesindeki ana neden budur\nD) Uzun süreli bir programı, oyunu veya filmi dikkatle izleme süresi yaş ve ilgiyle ilişkilendirilebilir\nE) Kimi zaman çizgi filmler ve radyo oyunları gibi çocuklar için hazırlanmış programları yetişkinler de aynı ilgi ve dikkatle izleyebilir",
+     "answer": "C"
+    },
+    {
+     "n": 20,
+     "img": "tur-20.webp",
+     "w": 743,
+     "h": 756,
+     "page": 8,
+     "text": "Eleştirel düşüncenin bireyde oluşma ve gelişme aşamaları vardır. Sanatçının doğayı yansıtması, ideal güzellik anlayışını benimsemesi gibi sanat hakkındaki genel kabuller, eleştirel bakış için olgunluğa ulaşmada önemli bir basamaktır. Eleştirel düşüncenin ilk aşamalarını oluşturan bu yargıların ötesine geçemeyenler, çoğu zaman büyük sanatçıları ne beğenir ne de onların derinliklerine nüfuz edebilir.\nBu sözler aşağıdaki soruların hangisine karşılık söylenmiş olabilir?\nA) Sanata yönelik farklı bakış açıları, eleştirel düşünmenin gelişmesine nasıl bir katkı sağlıyor?\nB) Eleştirel bakışın oluşması için hangi yeterliklere sahip olunması gerekiyor?\nC) Eleştirel düşüncenin oluşmasında ilk aşamadan sonra kişi hangi değerleri benimsiyor?\nD) Bazı eleştirmenler önemli sanatçıların eserlerini anlamakta neden zorlanıyor?\nE) Sanat eserlerinin kalıcı hâle gelmesinde eleştirmenler nasıl bir rol oynuyor?",
+     "answer": "D"
+    },
+    {
+     "n": 21,
+     "img": "tur-21.webp",
+     "w": 718,
+     "h": 1021,
+     "page": 9,
+     "text": "Besin neofobisi -yeni besinleri denemeye karşı duyulan isteksizlik ve korku- hakkında yapılan bir araştırmada yaşları 4 ila 7 arasında değişen ikizlerin %72’sinin yeni besinleri denemekle ilgili isteksizliğinin genlerinden kaynaklandığı tespit edildi. Bu konuda yapılan önceki çalışmalarda da çocukların %78’inin, yetişkinlerin ise %69’unun genlerinin etkisiyle yeni besin denemekten kaçındığı görüldü. Araştırmaya katılan çocukların çevresel etkenler bağlamında yeni besinlere duydukları korkuyu azaltabilecekleri belirlendi. Bu konuda yetişkinlerin çocuklara örnek olması gerektiğini belirten uzmanlar; ebeveynlere evde yeni besinler denemeyi ve çocuklara farklı besin seçenekleri sunmayı öneriyor.\nBu parçadan hareketle aşağıdakilerin hangisine ulaşılabilir?\nA) Ebeveynlerinin yeterli besin çeşitliliği sağladığı ve örnek olduğu çocuklar, yeni besinleri deneme eğilimindedir.\nB) Yeni besinleri denemeyi reddeden çocukların tutumunu uygun çevresel koşulları sağlayarak değiştirmek mümkündür.\nC) Çocukluk çağında başlayan yeni besinleri denemeyi reddetme, hayat kalitesini düşüren bir davranış bozukluğudur.\nD) Yeni besinleri denemeyi reddetmeye yönelik çalışmalar, genetiğin etkisinin yaş ilerledikçe azaldığını göstermektedir.\nE) Yeni besin denemeye yönelik ilgiyi artırmak isteyen ebeveynin, çocuğun kişilik özelliklerini dikkate alması gerekir.",
+     "answer": "B"
+    },
+    {
+     "n": 22,
+     "img": "tur-22.webp",
+     "w": 743,
+     "h": 841,
+     "page": 9,
+     "text": "Bir yayınevi tarafından yayımlanan kitap dizisinde, metinlerin kitap hâline dönüştürülmesine okurların da katılması istenir. Bu dizideki kitapların ön kapakları, okurlar tarafından tasarlanması için boş bırakılarak satışa sunulur. Kitap ile okur arasında kurulan bu yeni etkileşim alanı hızla kabul görmüş olacak ki okurlar tarafından yayınevine yüzlerce kapak tasarımı iletilir. Gönderilen kapak tasarımlarının seçilmiş örnekleri, yayınevinin İnternet sitesinde sergilenir. Böylece okurlar, eserlere kattıkları yorumu diğer okurlarla paylaşma fırsatı yakalar.\nBu parçada söz edilen yayınevi ile ilgili aşağıdakilerden hangisi söylenemez?\nA) Okurların kendi arasında etkileşimde bulunmalarına ortam sağladığına\nB) Kitap üretim sürecine okuru dâhil eden bir uygulama gerçekleştirdiğine\nC) Başlatmış olduğu uygulamanın okurlar tarafından ilgiyle karşılandığına\nD) Okurların ortaya koyduğu fikirleri dikkate alıp değerlendirdiğine\nE) Kullandığı yöntemin okur sayısını artırmada etkili sonuçlar verdiğine",
+     "answer": "E"
+    },
+    {
+     "n": 23,
+     "img": "tur-23.webp",
+     "w": 718,
+     "h": 968,
+     "page": 10,
+     "text": "Çoğu zaman, edebiyat yapıtlarındaki bireyselliğin yazardan kaynaklanan, yazarın bireyselliğinden yansıyan bir nitelik olduğunu öne sürenlere rastlarız. Öylesine köklü bir inanıştır ki bu, kesin doğruymuş gibi benimsenir. Derler ki edebiyat yapıtı, bir birey olan yazarın damgasını taşıdığı için bireyseldir; yazar biricik olduğu için yapıtı da biriciktir. İlk anda doğruymuş gibi görünen bu yargının, kesin olmak şöyle dursun, birçok edebiyat yapıtı için düpedüz yanlış olduğunu söyleyeceğim. Edebiyatta yapıtın bireyselliği ve biricikliği, yazarın bireyselliğine geri götürülebilen bir özellik değildir. Tersini savunmak, anonim halk edebiyatı ürünlerinin, ortaklaşa hazırlanmış yapıtların biricik olmadığı gülünçlüğüne düşmektir.\nAşağıdakilerden hangisi bu parçada savunulanları destekler niteliktedir?\nA) Unutulmaması gereken bir şey var ki bireysellik, özerklikle bağlantılı olmasının yanında göreli bir kavramdır.\nB) Sanatçının kendi yaratıcılığıyla şekillendirdiği sözcüklerden oluşmuş bir yapıt, topluma mal edilemez.\nC) Tarihsel, toplumsal ve dilsel açıklamalar edebî bir yapıt ortaya koyan kişinin biricikliğini zedelemez.\nD) İster kimliği belli bir kişi isterse pek çok kişi tarafından üretilmiş olsun, biriciklik ancak yapıtın kendisindedir.\nE) Biricikliğin ne anlama geldiğini öğrenmek için bireysel yapıtlarla anonim yapıtları karşılaştırmak gerekir.",
+     "answer": "D"
+    },
+    {
+     "n": 24,
+     "img": "tur-24.webp",
+     "w": 743,
+     "h": 632,
+     "page": 10,
+     "text": "Tüm zamanların en iyi bilim kurgu kitaplarından biri olarak kabul edilen ve başka dillerin yanı sıra Türkçeye de aktarılan Zaman Yolculuğu adlı roman, geçmişe yolculuk yapan bir zaman makinesine odaklanıyor. Eser; bir hayalin edebiyattan fiziğe, sinemadan gündelik hayatımıza uzanan olgunlaşma yolculuğunun öyküsünü anlatıyor. Ayrıca zamanın anlamına, bilince, belleğe, yaşama ve ölüme dair yepyeni bir dil yaratıyor.\nBu parçadan hareketle Zaman Yolculuğu romanı ile ilgili aşağıdakilerin hangisi söylenemez?\nA) Konusunu yansıtan bir isim taşıdığına\nB) Farklı dillerde çevirisinin bulunduğuna\nC) Kapsamlı bir içeriğe sahip olduğuna\nD) Kendi türü içinde önemli bir yer edindiğine\nE) Anlatımında nesnelliği ön planda tuttuğuna",
+     "answer": "E"
+    },
+    {
+     "n": 25,
+     "img": "tur-25.webp",
+     "w": 743,
+     "h": 711,
+     "page": 10,
+     "text": "“Mini beyin” olarak adlandırılan bir proje kapsamında pek çok ülkede farklı laboratuvarlarda tasarlanan insan beyinleri inceleniyor. Beyin organoidleri olarak adlandırılan bu yapılar, insan beyninin boyutlarından oldukça farklı. Kalem ucundaki silgi büyüklüğünde olan mini beyinler, kan damarları gibi kilit yapılar içermediği için büyüyemiyor. Araştırmacılar bu organoidlerin beyin gelişimi ve kusurlarıyla ilgili en karanlık sırları bile su yüzüne çıkarabileceğine inanıyor. Bu mini beyinler, sebebi bulunamayan çeşitli hastalıklara tedavi yöntemleri geliştirmek adına umut vadediyor.\nBu parçada “mini beyin” ile ilgili aşağıdakilerden hangisine değinilmemiştir?\nA) Hakkındaki çalışmaların nerelerde sürdürüldüğüne\nB) İnsan beyninden hangi özellikleriyle ayrıldığına\nC) Boyutunun aynı kalma gerekçesinin ne olduğuna\nD) Araştırma sonuçlarının nasıl fayda sağlayabileceğine\nE) Yapılan araştırmanın ne kadar süredir devam ettiğine",
+     "answer": "E"
+    },
+    {
+     "n": 26,
+     "img": "tur-26.webp",
+     "w": 718,
+     "h": 671,
+     "page": 11,
+     "text": "“İnsan kalbi, başkalarının duygularına ancak kendi tecrübeleri nispetinde açıktır.” der yazar. Peki, insan kendi tecrübelerine yani onlardan bir şeyler öğrenmeye ne kadar açıktır? Kendinin farkında olduğu, kendisi üzerine düşünmeye katlandığı kadar...\nAşağıdakilerden hangisi bu parçadaki düşünceyi destekler niteliktedir?\nA) İnsanı anlamak; kendini tanımak, duyumsamak ve yorumlamaktan geçer.\nB) İnsan toplumla etkileşim kurduğu ölçüde kendine yönelik farkındalık geliştirir.\nC) Tecrübeleriyle arasına mesafe koyan insan, yeni deneyimlere açık olur.\nD) İnsanın başkalarıyla özdeşim kurması, aynı deneyime ortak olmasına bağlıdır.\nE) Topluma duyarlı insan, başkalarının düşüncelerine göre davranmaya meyillidir.",
+     "answer": "A"
+    },
+    {
+     "n": 27,
+     "img": "tur-27.webp",
+     "w": 718,
+     "h": 756,
+     "page": 11,
+     "text": "Orhan Veli’nin “Kitabe-i Seng-i Mezar”ını sevmemiz, onun, Süleyman Efendi’de, gelmiş geçmiş sayısız silik insanı, basit fakat ezelî dertleri içinde duymuş olmasındandır. Şiir, ister Sultan Süleyman’a ister Süleyman Efendi’ye yazılmış olsun sanat bakımından birdir. Şiirde asıl olan, şairin duyuşunun başka türlü söylenmesine imkân olmayacak tarzda kelimelerle kurulması ve benzersiz bir şiir iklimi yaratmasıdır.\nBu parçada şiirle ilgili anlatılmak istenen aşağıdakilerin hangisidir?\nA) Kendinden önceki fikirlerin üzerine inşa edilebildiği ölçüde beğeni kazanır.\nB) İnsanların paylaşmış olduğu duygu ve düşünceleri evrensel bir dille yansıtır.\nC) Toplumun farklı kesimlerinin hislerini duyurabildiği takdirde geleceğe seslenir.\nD) Konu ve üslup açısından yakaladığı başarı ölçüsünde şairini ölümsüz kılar.\nE) İçerikten ziyade barındırdığı yeni ifade biçimleriyle bir özgünlük kazanır.",
+     "answer": "E"
+    },
+    {
+     "n": 28,
+     "img": "tur-28.webp",
+     "w": 743,
+     "h": 906,
+     "page": 11,
+     "text": "Ahmet Hamdi Tanpınar, Beş Şehir adlı eserine yeni bir şehir eklese bu kuşkusuz Paris olurdu. Tanpınar; Yahya Kemal’den, Proust’tan okuduğu bu şehre ancak İkinci Dünya Savaşı sonrasında gidebildi. Yazar için gecikmiş bu ziyaret, hayalindeki Paris ile karşılaştığı şehir arasında çatışmalara neden oldu. Tanpınar için düş kırıklıklarıyla dolu bu seyahatin izlerine, bazı deneme ve mektuplarında rastlanır. Yazarın İstanbul’u, kişisel tarihine dönerek arşınlamasına benzer biçimde Paris’i de kendi soyut tasarımlarındaki hâliyle görmeye çalıştığı ama gerçekte gördükleri karşısında şehre dair bu zihinsel kabulleri terk ederek yepyeni bir çatı, daha derin bir temel arayışına girdiği anlaşılıyor.\nBu parçadan hareketle Ahmet Hamdi Tanpınar ile ilgili aşağıdakilerin hangisi söylenemez?\nA) Hayalindeki Paris’i, başkalarının anıları ile edebî eserlerinden hareketle biçimlendirdiği\nB) İstanbul’u, edebiyatla iç içe oluşan hayallerden çok somut deneyimleriyle yorumladığı\nC) Paris’e dair izlenimlerinin zaman zaman çeşitli türlerdeki eserlerinde yer aldığı\nD) İstanbul ve Paris’in, edebî yaşamında belirli bir yer edinen şehirler arasında olduğu\nE) Paris değerlendirmelerinde başlangıçtaki beklentilerin zamanla değişim gösterdiği",
+     "answer": "B"
+    },
+    {
+     "n": 29,
+     "img": "tur-29.webp",
+     "w": 718,
+     "h": 779,
+     "page": 12,
+     "text": "Neil Postman, Televizyon: Öldüren Eğlence adlı kitabında televizyonun eğlenceyi amaç edinmesini eleştirir ve bu eleştirisini temellendirmek adına o ünlü “Biçim, içeriği dışlar.” ifadesini kullanır. Postman’a göre televizyon, sürekli eğlenen bir toplum inşa eder ve toplum içerisinde sorun olabilecek her şeyi eğlenceye indirger. Böylelikle televizyon, karşısında kendimizi ölesiye eğlendirmek dışında bir şey yapmadığımız bir kutuya dönüşür.\nBu parçaya göre Neil Postman’ın televizyona yönelik eleştirisi aşağıdakilerden hangisidir?\nA) Toplumsal değerlerin reddedilmesine yönelik içerikler üretmesi\nB) Bireylerin kendisi ve dış dünya arasında ayrım yapmasını engellemesi\nC) İçerikte ele alınan konuları, bireyleri eğlendirme amacı güderek sunması\nD) Toplumda huzuru sağlamak için bireyleri eğlendirmeyi amaç edinmesi\nE) Toplumu yansıtmayan içeriklerinin bireyi kendine yabancılaştırması",
+     "answer": "C"
+    },
+    {
+     "n": 30,
+     "img": "tur-30.webp",
+     "w": 743,
+     "h": 957,
+     "page": 12,
+     "text": "Aşağıdaki parçalardan hangisi “İyi bir yazar şüphesiz, insan psikolojisini çok iyi bilmeli, karakterlerini önce kendisi anlamalıdır.” düşüncesine uzak düşmektedir?\nA) Ed Catmull’un Yaratıcılık’ına biyografimsi denmesinin sebebi, kendi çocukluğunu anlatıyor gibi görünse de aslında herkesin çocukluğundan bahsetmesidir. Karakterlerini o kadar içten tanıtıyor ki onlarla bir arada yaşıyor gibi hissediyoruz.\nB) Şanzelize Düğün Salonu adlı eserinde Tarık Tufan, bir karakterine isim vermeyerek onun hayatındaki bocalamalara dikkat çekmek istiyor. Okurlardan kendi içsel dünyalarına göre karaktere isim koymalarını bekliyor.\nC) Olasılıksız ve Empati’nin yazarı Fawer, son kitabıyla da başarıyı yakalamış görünüyor. Kahramanının zihnini ve duygularını ters yüz ederek çıktığı maceranın masalsı bir zeminden yükselmesi ağızda güzel bir tat bırakıyor.\nD) Nobel ödüllü yazar Saramago’nun eseri Körlük, umutsuz ama insana cesaret aşılayan romanlardan biri. Kitabın başarısı, bir döneme bağlı kalmadan insanı hem tarihsel derinlikte hem de kendi psikolojisinin diplerine inerek analiz etmesinde yatıyor.\nE) Nahid Sıtkı Örik’in Kıskanmak’la yakaladığı başarı, insan ruhunun derinliklerinde gördüklerini gün yüzüne çıkarabilmesinde yatar. Çünkü yazar, kahramanını önce bağrına basmış, ondan sonra okurun karşısına çıkarmıştır.",
+     "answer": "B"
+    },
+    {
+     "n": 31,
+     "img": "tur-31.webp",
+     "w": 718,
+     "h": 983,
+     "page": 13,
+     "text": "Çocuk genellikle yaptığı işin engellenmesi veya sevdiği oyuncağın elinden alınması gibi somut, yetişkin ise daha çok toplumsal veya mesleki haksızlıklar gibi soyut nedenlerle öfkelenir. Çocukla yetişkin arasında bulunan ergen için hem somut hem soyut her türlü kışkırtma öfkeye yol açabilir. Öfkenin dış görünümü çocuksu (bağırma, ayaklarını yere vurma, şiddetli ağlama) ve yetişkince (kaba sözler, ince alaylar) olabilir. Ergenlerin zekâ düzeyi ile heyecanı ifade biçimleri üzerine yapılan bir araştırmada doğrudan doğruya öfkeye yol açan nedene karşı tepki göstermenin zekâ göstergesi olduğu bulunmuştur. Görece düşük zekâya sahip olanlar, öfkeyi sorumlu olmayan dış etkenlere aktarma eğilimindedir. Öfkeden doğan engellenme tepkisinin konuyla ilgisiz kişilere yansıtılması ergenlikte sürüyorsa belirli bir zihinsel olgunlaşma gecikmesi akla gelir.\nBu parçadan hareketle aşağıdakilerin hangisine ulaşılamaz?\nA) Ergenin zekâ seviyesi arttıkça öfke duygusunun dışa vurumunda azalma gözlemlenir.\nB) Ergenlikte öfke duygusunun ifadesi, konuşma veya beden aracılığıyla gerçekleşebilir.\nC) Engellenme tepkisini sorumlu olmayan kişilere yöneltme, çocuklardan beklenen bir harekettir.\nD) Ergenler çocukluk ruh hâlini tamamen bırakmamış olsa da belirli bir olgunluğa sahiptir.\nE) Ergenlik, çocukluğun ve yetişkinliğin öfke nedenlerinin bir arada bulunduğu bir dönemdir.",
+     "answer": "A"
+    },
+    {
+     "n": 32,
+     "img": "tur-32.webp",
+     "w": 743,
+     "h": 1005,
+     "page": 13,
+     "text": "Aşağıdaki parçalardan hangisi “Bir insan, doğuştan yeteneği düşük olduğu bir alanda başarılı olabilir mi?” sorusuna cevap vermektedir?\nA) Zekâ, sahibini şımartan hoş bir aroma gibidir. Zekâsına güvenerek çalışmaya gerek duymadan ömrünü geçiren insanlar tanıyorum. Bu kişiler, kalıtsal özellikleri sayesinde bir alanda başarılı olmakla yetinirken çok daha başarılı olabilecekleri alanları gözden kaçırıyor.\nB) Beynin kendini değiştirebilmesiyle ilgili çalışmalar, onun bir alana yoğunlaştığında başarılı olmasını sağlayan beceriler kazanabildiğini gösteriyor. Sporcuların zamanla kaslarını güçlendirmesi gibi beyin de yeni nöral bağlantılar kurarak kendini geliştirebiliyor.\nC) Zekâ testleri aklın sihirli bir göstergesi olmaktan ziyade belli bir tür testi çözme becerisini ölçen araçlardır. Testte başarılı olan kişilerin yeteneklerinin yüksek olduğu değil, sorulara cevap verme konusunda diğerlerinden daha iyi eğitim aldığı söylenebilir.\nD) Bireysel farklılıklar üzerine yapılan çalışmalar, daha önce göz önüne alınmamış olguların araştırılmasına öncülük ediyor. Hepimizin günlük hayatta “Babası ve annesi yetenekli, elbette yetenekli olacak çocuk!” demesi, bu araştırmalarla bilimsel olarak kanıtlanıyor.\nE) Herkes kendi belleğini geliştirmeyi öğrenebilir ama her şeyi hatırlar diye bir kural yok. İnsan beyni kendinden beklenen davranışları yerine getirmeye odaklanır ama tersi de olabilir. Örneğin hatırlamak istediği bir olayı unuturken unutmak istediklerini hatırlayabilir.",
+     "answer": "B"
+    },
+    {
+     "n": 33,
+     "img": "tur-33.webp",
+     "w": 718,
+     "h": 973,
+     "page": 14,
+     "text": "Gazeteci: Denizin renginin mavi olduğunu söyleyen genç dostunuza niçin şiir yazmayı bırakmasını salık verdiniz?\nŞair: Deniz mavi olduğu için.\nGazeteci: Aynı sözleri söyleyen bir ressam olsaydı yanıtınız yine aynı mı olacaktı?\nŞair: Bir ressama denizin rengini sormazdım ki. Olsa olsa dalgaların sesini betimlemesini isterdim ondan.\nAşağıdaki yargılardan hangisinin bu diyalogdaki şairin sanat anlayışıyla örtüştüğü söylenebilir?\nA) Bir eserin sanatsal bir nitelik taşıdığını anlamanın en kolay yolu, onun gerçekliği olduğu gibi yansıtabilmesinden geçer.\nB) Bence sanatın amacı, sözcükler veya görsel tablolar aracılığıyla karşısındaki kişiyi duygusal bir ruh hâline taşıyabilmektir.\nC) Sanatın işlevinin, ele aldığı gerçekliği bir başka düzleme taşıyarak onu dönüştürebilmesinde saklı olduğunu düşünüyorum.\nD) Sanatın; işlediği herhangi bir gerçeklik veya nesneyi, onları kuşatan sınırlar içinde resmedebildiği ölçüde başarılı olacağına inanıyorum.\nE) Şiir, resim veya sanatın diğer alanları, insani gerçeklik karşısında bir ayna olmayı başarabilirse asıl hedefine ulaşmış sayılır.",
+     "answer": "C"
+    },
+    {
+     "n": 34,
+     "img": "tur-34.webp",
+     "w": 743,
+     "h": 723,
+     "page": 14,
+     "text": "Sanatın önemli bir dalı olan sinema, kitle iletişim aracı olarak kültürün gelişmesine katkıda bulunurken insanları bilgilendirir, eğlendirir ve onların bakış açılarını geliştirir. Sinema; kendisinden önce var olan edebiyat, resim, müzik, tiyatro, heykel, dans gibi sanat dallarının hepsiyle iç içedir. Ancak sinema, en güçlü bağını edebiyatla kurar ve ortaya çıktığı andan beri edebiyattan beslenir.\nBu parçadan hareketle aşağıdakilerin hangisi söylenebilir?\nA) Sinema, insanı eğlendirmede diğer sanat dallarından daha başarılı olmuştur.\nB) Edebiyat, sinemaya diğer sanat dallarından daha fazla katkıda bulunmuştur.\nC) Bireylerin bilgi edinmesinde sinema ve edebiyat temel iletişim aracı olmuştur.\nD) Resim, heykel, tiyatro, dans gibi sanat dalları sinemanın temelini oluşturmuştur.\nE) Edebî eser uyarlamaları, sinema kültürünün yaygınlaşmasını sağlamıştır.",
+     "answer": "B"
+    },
+    {
+     "n": 35,
+     "img": "tur-35.webp",
+     "w": 718,
+     "h": 372,
+     "page": 15,
+     "text": "Bu parçada “zindanda yaşamak” sözüyle anlatılmak istenen aşağıdakilerden hangisidir?\nA) Kendi iç dünyasının sınırlarının farkında olmak\nB) İnsanların kişisel alanlarını önemsemeden yaşamak\nC) Kendini var ettiği dar alanda yaptırımlar uygulamak\nD) Aşina veya yatkın olduğu sınırlar içinde kalmak\nE) Kendine sunulan zorunlu alanda hayatını sürdürmek",
+     "answer": "D",
+     "group": "tur-g35-36.webp"
+    },
+    {
+     "n": 36,
+     "img": "tur-36.webp",
+     "w": 743,
+     "h": 519,
+     "page": 15,
+     "text": "Bu parçadan hareketle bencil insanlarla ilgili aşağıdakilerin hangisine ulaşılabilir?\nA) İlişkilerinde diğer insanları gerçek kimliklerinden uzaklaştırarak onların kendilerine yaklaşmasını sağlarlar.\nB) Tüm insanların aslında özünde bencil olduğu ve değişime direnç gösterebileceği fikrini savunurlar.\nC) Kendi çıkarlarını gerçekleştirmeye odaklandıklarından toplumun beklentilerini karşılamakta zorlanırlar.\nD) Hayata kendi pencerelerinden baktıklarından başkalarının dünyasında olup bitenleri fark etmezler.\nE) Mutlak doğrunun varlığına inanmadıklarından kendi fikirlerinin doğruluğu konusunda ısrar etmezler.",
+     "answer": "A",
+     "group": "tur-g35-36.webp"
+    },
+    {
+     "n": 37,
+     "img": "tur-37.webp",
+     "w": 718,
+     "h": 493,
+     "page": 16,
+     "text": "Bu parçadan hareketle aşağıdakilerin hangisine ulaşılabilir?\nA) Duyguları yadsımak, insanın kendi varlık amacını reddetmesi sonucunu doğurur.\nB) Duygu dilinin öznelliği, duyguların toplumsal hayatın temeli olmasını engeller.\nC) İnsanın duygusallık derecesi, yaşadığı toplumun kabullerinden bağımsızdır.\nD) Duyguları gizleme eğilimi, farkında olmadan geliştirilen bir davranış biçimidir.\nE) İnsan, hislerini içinde yaşayarak çevresindeki kişilerin dayatmalarından kurtulur.",
+     "answer": "D",
+     "group": "tur-g37-38.webp"
+    },
+    {
+     "n": 38,
+     "img": "tur-38.webp",
+     "w": 743,
+     "h": 525,
+     "page": 16,
+     "text": "Bu parçadan hareketle aşağıdakilerden hangisi duygularımızı inkâr etmemizin nedenlerinden biri değildir?\nA) Akılcı davranış biçimlerinin daha doğru olduğuna dair inancımız\nB) Karşımızdakine duygularımızı dile getirme konusundaki yetersizliğimiz\nC) Alışık olduğumuz toplumsal değerlere göre hareket etme eğilimimiz\nD) Duygularımıza göre hareket etmenin güçsüzlük olduğuna dair düşüncemiz\nE) Kodlanmış davranış biçimlerinin dışına çıkmamaya yönelik tercihimiz",
+     "answer": "A",
+     "group": "tur-g37-38.webp"
+    },
+    {
+     "n": 39,
+     "img": "tur-39.webp",
+     "w": 718,
+     "h": 371,
+     "page": 17,
+     "text": "Bu parçada kuramla ilgili aşağıdakilerin hangisine değinilmemiştir?\nA) Hangi durumlarda gereksinim duyulduğuna\nB) Gündelik yaşama nasıl yön verdiğine\nC) Nasıl bir süreç sonunda ortaya çıktığına\nD) Neden bir varsayım olarak görüldüğüne\nE) Değiştirilmesini gerektirecek durumlara",
+     "answer": "B",
+     "group": "tur-g39-40.webp"
+    },
+    {
+     "n": 40,
+     "img": "tur-40.webp",
+     "w": 743,
+     "h": 710,
+     "page": 17,
+     "text": "Aşağıdaki örneklerden hangisinin bu parçada anlatılanlara göre geçerliğini yitirmesi beklenir?\nA) Tüm evrenin dört ana unsur olan toprak, hava, ateş ve sudan oluştuğunu ileri süren Empedokles’in fikrinin geleceğe dair bir tahmin yapmak için kullanılamaması\nB) Newton’ın cisimlerin kütlesel nicelikleriyle ilişkili kütle çekim yasasının karmaşık bir modele dayanması sebebiyle sınırlı sayıda çalışmada uygulanabilmesi\nC) Aristoteles’in ağır bir cismin hafif olan cisimden daha hızlı düşmesi gerektiği fikrine karşın yapılan deneylerde farklı ağırlıktaki cisimlerin aynı hızda düştüğünün tespit edilmesi\nD) Dünya’nın, Jüpiter’in yörüngesine yaklaştığı ve ondan uzaklaştığı zamanları gözlemleyerek kaydeden Roemer’in ışığın sonlu bir hızla gittiğini bilimsel bir dille kaydetmemesi\nE) Boş uzayda uçsuz bucaksız pek çok galaksinin olduğunu keşfeden Hubble’ın gözlemlerini gerçekleştirirken dolaylı ölçüm yöntemlerini kullanmak zorunda kalması",
+     "answer": "C",
+     "group": "tur-g39-40.webp"
+    }
+   ]
+  },
+  {
+   "code": "SOS",
+   "title": "SOSYAL BİLİMLER TESTİ",
+   "groups": [
+    {
+     "from": 16,
+     "to": 20,
+     "img": "sos-g16-20.webp",
+     "w": 743,
+     "h": 123,
+     "kind": "note",
+     "text": "16-20. soruları Din Kültürü ve Ahlak Bilgisi dersini yasal olarak almak zorunda olanlar ve İmam Hatip Okulları öğrencileri/mezunları cevaplayacaktır."
+    },
+    {
+     "from": 21,
+     "to": 25,
+     "img": "sos-g21-25.webp",
+     "w": 718,
+     "h": 123,
+     "kind": "note",
+     "text": "21-25. soruları Din Kültürü ve Ahlak Bilgisi dersini yasal olarak almak zorunda olmayan veya farklı müfredat ile alanlar cevaplayacaktır."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "img": "sos-01.webp",
+     "w": 718,
+     "h": 874,
+     "page": 18,
+     "text": "Doğu Roma İmparatorluğu’yla Avrupa Hunları arasında 434 yılında yapılan Margos Antlaşması’nın,\n Doğu Roma bundan sonra Hunlara bağlı kavimlerle antlaşmalar yapmayacak,  Doğu Roma, Hunlardan kaçanlara sığınma hakkı vermeyecek,  Ticari münasebetler yine belirli sınır kasabalarında devam edecek,  Doğu Roma’nın ödediği yıllık vergi iki katına çıkarılacak.\nmaddeleri dikkate alındığında aşağıdakilerden hangisine ulaşılamaz?\nA) Doğu Roma’nın, Avrupa Hunlarının siyasi üstünlüğünü kabul ettiğine\nB) İki devlet arasındaki ekonomik ilişkilerin sürdürüleceğine\nC) Avrupa Hunlarının kendilerine yönelik ittifakları engellemeye çalıştığına\nD) Doğu Roma’ya uygulanan maddi yaptırımın artırıldığına\nE) Akdeniz ticaretinin Avrupa Hunlarının kontrolüne girdiğine",
+     "answer": "E",
+     "subject": "Tarih"
+    },
+    {
+     "n": 2,
+     "img": "sos-02.webp",
+     "w": 743,
+     "h": 711,
+     "page": 18,
+     "text": "Malazgirt Zaferi öncesinde Alp Arslan, Bizans İmparatoru Diyojen’e elçi göndererek barış teklifinde bulunmuştur. Selçukluların savaşmaktan çekindiğini düşünen Diyojen: “Ben üstün ve kudretli durumuma çok para ve çaba harcayarak eriştim. Barış ancak Selçuklu başkenti Rey’de olur. ... Biz İsfahan’da kışlayacağız, atlarımız ise Hemedan’da.” demiştir. Buna karşılık Türk elçisi ise: “Hayvanlarınız Hemedan’da kışlayabilir fakat sizin nerede kışlayacağınızı bilemem.” şeklinde cevap vermiştir.\nBu parçadan hareketle aşağıdakilerden hangisine ulaşılamaz?\nA) Selçuklu Devleti’nin Anadolu’ya doğru genişlediğine\nB) Bizans’ın İslam şehirlerine sahip olmak istediğine\nC) İki devlet arasında diplomatik girişimlerin bulunduğuna\nD) Türklerin ilerleyişine karşı Haçlı Seferleri’nin başladığına\nE) Selçuklu Türklerinin Bizans ile savaşı göze aldığına",
+     "answer": "D",
+     "subject": "Tarih"
+    },
+    {
+     "n": 3,
+     "img": "sos-03.webp",
+     "w": 718,
+     "h": 741,
+     "page": 19,
+     "text": "Osmanlı Devleti’nde bir padişah tahta çıktığında beylerbeyleri, sancakbeyleri ve kadılara genellikle aşağıdaki ifadeleri içeren bir ferman gönderilirdi: “Allah’ın yardımıyla saltanat benim oldu. Bugün vezirler, ulema ve büyük küçük bütün makam sahiplerinin ittifakıyla bana atalarımdan kalan sultanlık tahtına oturdum. Adıma hutbe okunmuş ve sikke kesilmiştir. Bu fermanı alır almaz bütün kent ve kasabalarda halka cülusum bildirilsin...”\nBu fermandaki ifadelere göre Osmanlı Devlet yönetimiyle ilgili aşağıdakilerden hangisi söylenemez?\nA) Aristokratik bir yönetim biçimi söz konusudur.\nB) Egemenlikle ilgili birtakım semboller bulunmaktadır.\nC) Meşruiyet açısından ulemanın görüşüne dikkat edilmektedir.\nD) Hükümdar değişikliğini reayanın öğrenmesine önem verilmektedir.\nE) İlahi kaynaklı bir egemenlik anlayışı vardır.",
+     "answer": "A",
+     "subject": "Tarih"
+    },
+    {
+     "n": 4,
+     "img": "sos-04.webp",
+     "w": 718,
+     "h": 654,
+     "page": 19,
+     "text": "Mustafa Kemal, 1920 yılında TBMM’de yapmış olduğu bir konuşmada: “Efendiler! Dalgalı, düzensiz ve komutasız bazı savaşlardan sonra bildiğiniz üzere Gediz’de yenildik.” ifadesini kullanmıştır.\nMustafa Kemal’in bu sözü, TBMM’nin aşağıdakilerden hangisini gerçekleştirmesinde etkili olmuştur?\nA) İstanbul Hükûmetinin yaptığı işlemlerin geçersiz sayılması\nB) İstiklal Mahkemelerinin kurulmasıyla ilgili kanunun çıkarılması\nC) İtilaf Devletleri ile yapılacak barış görüşmelerine heyet gönderilmesi\nD) Hıyanet-i Vataniye Kanunu’nun kabul edilmesi\nE) Kuvayımilliye’den düzenli orduya geçilmesinin sağlanması",
+     "answer": "E",
+     "subject": "Tarih"
+    },
+    {
+     "n": 5,
+     "img": "sos-05.webp",
+     "w": 743,
+     "h": 576,
+     "page": 19,
+     "text": "Teşkilat-ı Esasiye Kanunu’nun 7. maddesi, “Dinî hükümlerin yerine getirilmesi, yasaların konulması, değiştirilmesi, kaldırılması, antlaşma ve barış yapılması, savaş kararı verilmesi gibi temel haklar Büyük Millet Meclisine aittir.” şeklindedir.\nBu bilgiler doğrultusunda Türkiye Büyük Millet Meclisi ile ilgili aşağıdakilerden hangisine ulaşılabilir?\nA) Laik bir yapıda olduğuna\nB) Yeni bir devlet teşkilatı oluşturduğuna\nC) Geçici olarak toplandığına\nD) Kabine sistemini uyguladığına\nE) Güçler ayrılığı ilkesini benimsediğine",
+     "answer": "B",
+     "subject": "Tarih"
+    },
+    {
+     "n": 6,
+     "img": "sos-06.webp",
+     "w": 743,
+     "h": 968,
+     "page": 19,
+     "text": "Aşağıdaki haritada beş yer numaralandırılarak gösterilmiştir.\nBu yerlerle ilgili olarak aşağıdakilerden hangisi söylenemez?\nA) I numaralı yerde 21 Haziran’da gece süresi gündüz süresinden daha kısadır.\nB) II numaralı yerde 21 Haziran’da gündüz süresi III numaralı yerden daha kısadır.\nC) III numaralı yerde yıl boyunca, gece ve gündüz arasındaki süre farkı diğerlerine göre daha azdır.\nD) IV numaralı yerde 21 Aralık’tan sonra gündüz süreleri uzamaya başlar.\nE) V numaralı yerde 21 Mart’ta gündüz süresi diğerlerinden daha uzundur.",
+     "answer": "E",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 7,
+     "img": "sos-07.webp",
+     "w": 718,
+     "h": 449,
+     "page": 20,
+     "text": "Türkiye’de yer alan göllerin özellikleri ile ilgili,\nI. Ülke genelinde dengeli bir dağılıma sahiptir.\nII. Yükseklikleri, batıdan doğuya doğru genellikle artmaktadır.\nIII. Bazıları taşımacılık yapmaya elverişlidir.\nIV. Tamamı tektonik aktivitelere bağlı olarak gelişmiştir.\nifadelerinden hangileri doğrudur?\nA) I ve II B) I ve III C) II ve III\nD) II ve IV E) III ve IV",
+     "answer": "C",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 8,
+     "img": "sos-08.webp",
+     "w": 718,
+     "h": 868,
+     "page": 20,
+     "text": "Aşağıdaki haritada Akdeniz İklimi’nin yeryüzündeki dağılışı kırmızı renkle gösterilmiştir.\nBu iklimin görüldüğü alanların aşağıdaki bölgelerden hangisi ile benzer dağılışa sahip olması beklenir?\nA) Yoğun nüfus bölgeleriyle\nB) Turunçgil üretim bölgeleriyle\nC) Sel ve taşkın bölgeleriyle\nD) Yüksek gelire sahip bölgelerle\nE) Yoğun sanayi bölgeleriyle",
+     "answer": "B",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 9,
+     "img": "sos-09.webp",
+     "w": 743,
+     "h": 1111,
+     "page": 20,
+     "text": "Aşağıdaki grafikte şehirsel ve kırsal nüfus oranlarının dünya geneli, K ve L ülkelerindeki ortalama durumu gösterilmiştir.\nYalnızca grafikteki bilgiler dikkate alındığında aşağıdakilerden hangisine ulaşılamaz?\nA) K ülkesinin şehirsel nüfus oranı, dünya geneli şehirsel nüfus oranından yüksektir.\nB) L ülkesinin kırsal nüfus oranı, dünya geneli kırsal nüfus oranından yüksektir.\nC) K ülkesinin kırsal nüfus oranı hem dünya geneli hem de L ülkesinin kırsal nüfus oranından düşüktür.\nD) Dünya geneli şehirsel nüfus oranı, L ülkesinin şehirsel nüfus oranından yüksektir.\nE) Dünya genelinde en az kırsal nüfus oranına sahip ülke K’dir.",
+     "answer": "E",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 10,
+     "img": "sos-10.webp",
+     "w": 743,
+     "h": 418,
+     "page": 20,
+     "text": "I. Deniz tabanında tortulanma oluşumu\nII. Volkanik aktivite sonucu gelişen sismik hareketlilik\nIII. İklim değişikliği sebebiyle artan kuraklık\nIV. Kar erimeleri sonucu toprağın suya doygun hâle gelmesi\nYukarıdakilerden hangileri kütle hareketlerine yol açan faktörler arasında gösterilebilir?\nA) I ve II B) I ve III C) II ve III\nD) II ve IV E) III ve IV",
+     "answer": "D",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 11,
+     "img": "sos-11.webp",
+     "w": 718,
+     "h": 865,
+     "page": 21,
+     "text": "Kimileri felsefenin geçmişe takılıp kaldığını ve binlerce yıldır aynı soruları sorduğunu, buna karşın bilimin, durmaksızın ilerlediğini ve insanların hayatında köklü değişikliklere neden olduğunu, teknolojik gelişmeler bir yana yeme içme alışkanlıklarını bile farklılaştırdığını düşünmekte. Oysa felsefe, bilimler gibi dinamik bir şekilde ilerlemez belki ama güncel olandan da bağını hiçbir zaman koparmaz. Çağdaş düşünürlerin “İyi nedir?” gibi geleneksel sorunlar üzerine düşünmeyi sürdürürken aynı zamanda bilimin uğraştığı yapay zekâ, insan klonlama, paralel evrenler gibi konuları da felsefi olarak ele almaları bunun en önemli kanıtıdır.\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?\nA) Felsefe bilimle karşılaştırıldığında tümüyle durağan bir yapıya sahiptir.\nB) Felsefe insana ve doğaya dair her konu ile ilgilenmektedir.\nC) Günümüzde felsefe de bilim kadar teknolojik gelişime katkı sağlamaktadır.\nD) Bilimsel bilgi tekrarlanabilen, sistemli ve düzenli bir bilgidir.\nE) Bilim daha çok cevaplarla uğraşırken felsefe sorulara odaklanır.",
+     "answer": "B",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 12,
+     "img": "sos-12.webp",
+     "w": 718,
+     "h": 655,
+     "page": 21,
+     "text": "Da Vinci’nin Mona Lisa adlı tablosunun ne ifade ettiğini anlayabilir veya anlayamayabiliriz. Oysa Ağrı Dağı’nı veya Abant Gölü’nü anlamak ya da anlamamak gibi bir durum söz konusu olamaz. Bu ve benzeri doğa varlıkları çirkin veya güzel bulunabilir ama bir sanat yapıtı gibi anlaşılıp yorumlanmaları düşünülemez. Bir dağ görüntüsünden farklı olarak bir dağ resmi için her zaman “Bu resim şunu ifade ediyor.” denilebilir. Çünkü sanat eserinin bir konusu vardır ve bir anlam içerir.\nBu parçaya göre bir nesneyi sanat eseri yapan özellik aşağıdakilerden hangisidir?\nA) Bir şeyin temsili olması\nB) Bir duygunun dışavurumu olması\nC) Sanat otoriteleri tarafından onaylanması\nD) İç dünya deneyimi yaşatması\nE) Belli bir biçime sahip olması",
+     "answer": "A",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 13,
+     "img": "sos-13.webp",
+     "w": 743,
+     "h": 826,
+     "page": 21,
+     "text": "Platon, Menon diyaloğunda Sokrates’in okuma yazma bilmeyen bir köleye bir geometri problemini nasıl çözdürdüğünü anlatır. Sokrates bilerek geometri sorusunu seçmiştir çünkü bu tür bir problem duyu bilgisi ile çözülemez. Sokrates için bu durumun açıklaması şöyledir: Köle daha önce bilmediği veya bilmediğini sandığı bir şeyi bilmektedir. Buna göre ruh bedene hapsolmadan önce idealar evrenindeyken idealarla tanışıklık içindedir ancak bedene hapsolduğunda ideaların bilgisini unutmuştur. Köle çevresindeki şeyleri görerek bir zamanlar sahip olduğu şimdi ise gizil olarak bulunan yetkin bilgiyi yeniden kazanmış ve problemi çözmüştür.\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?\nA) Bilmek, sadece bir anımsama sürecidir.\nB) Önce duyulardan geçmemiş hiçbir şey zihinde bulunmaz.\nC) Bilgi hem aklın hem de deneyimin ürünüdür.\nD) Zihin, üzerine hiçbir şey yazılmamış boş bir levhadır.\nE) Bilgi, duyu deneyiminden elde edildiği için aposterioridir.",
+     "answer": "A",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 14,
+     "img": "sos-14.webp",
+     "w": 743,
+     "h": 652,
+     "page": 21,
+     "text": "Siyaset felsefesinde Platon ve Aristoteles’ten itibaren devlet doğal bir kurum olarak kabul edildiğinden Antik Çağ ve Orta Çağ felsefelerinde “Devlet nasıl ve ne şekilde var olmuştur?” sorusu filozofları birinci dereceden ilgilendirmemiştir. Modern felsefenin şekillendiği 17. yüzyılda görülen dinî ve siyasî otoriteler arasındaki rekabetin ilerlemesi, Coğrafi Keşifler ve nüfus artışı, yeni toplumsal sınıfların ortaya çıkışı gibi etmenler neticesinde devletin kuruluşu ve mahiyeti problemi ortaya çıkmıştır. Bu yüzyılda özellikle T. Hobbes, J. Locke ve J. J. Rousseau gibi filozoflar devletin nasıl var olduğu problemi ile ilgili merkezî bir kavram üzerinde durmuşlardır.\nBu parçada sözü edilen kavram aşağıdakilerden hangisidir?\nA) Egemenlik B) Doğa Durumu\nC) Toplum Sözleşmesi D) İktidar\nE) Hak",
+     "answer": "C",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 15,
+     "img": "sos-15.webp",
+     "w": 718,
+     "h": 681,
+     "page": 22,
+     "text": "Herhangi bir şeyi üretirken önce onu zihnimizde tasarlar, sonra da bu tasarıyı hayata geçiririz. Mesela bir masa yapacaksak yapacağımız masanın biçimini kafamızda önceden oluştururuz. Nihayetinde o şey bir “masa” olacaktır, “sandalye” değil. Ama insanın varlığı söz konusu olduğunda durum değişir. O önceden belirlenmemiştir. Korkak bir insan, doğuştan korkak değildir; kendi yaşamındaki yapıp ettikleri ile korkak bir insan hâline gelmiştir.\nBu parça Sartre’ın varoluşçu düşüncesindeki hangi noktayı vurgulamaktadır?\nA) Kişi yaptığı şeyleri sorumluluk duygusuyla yapmalıdır.\nB) Seçimlerimiz ile özgürlüğümüz arasında bir bağlantı vardır.\nC) Varoluş bir iç sıkıntısı duygusunu beraberinde getirir.\nD) İnsan şöyle veya böyle var olur, sonra özünü kurar.\nE) Var olabilen tek varlık insandır.",
+     "answer": "D",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 16,
+     "img": "sos-16.webp",
+     "w": 743,
+     "h": 740,
+     "page": 22,
+     "text": "İbadet, insanın Allah’a bağlılığının bir göstergesidir. İbadetin, gösterişten uzak bir biçimde, yalnız Allah’ın emrini yerine getirmek ve O’nun rızasını kazanmak için yapılması gerekir. Böylece ibadet; insanın Allah’a olan inancını pekiştirir, O’na olan sevgisini arttırır, ahlakın olgunlaşmasına ve kötü huyların terk edilmesine yardımcı olur. İnsanın çeşitli sıkıntılarla karşılaşıp ümitsizliğe düştüğü durumlarda kişiye tahammül gücü kazandırır. Ayrıca ibadet eden kişi, ahirette hesaba çekileceğini bildiği için davranışlarını buna göre düzenler.\nBu parçaya göre ibadetlerle ilgili aşağıdakilerden hangisi söylenemez?\nA) İnsanda fıtri bir şekilde bulunur.\nB) Samimi olarak yerine getirilmesi gerekir.\nC) İnsana manevi yönden katkı sağlar.\nD) İnsanın sabır ve direnç kapasitesini arttırır.\nE) İnsanda sorumluluk bilincinin oluşumuna yardımcı olur.",
+     "answer": "A",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 17,
+     "img": "sos-17.webp",
+     "w": 743,
+     "h": 672,
+     "page": 22,
+     "text": " “Allah’ın göklerde ve yerdeki (nice varlık ve imkânları) sizin emrinize verdiğini, nimetlerini açık ve gizli olarak size bolca ihsan ettiğini görmediniz mi?” (Lokman, 31:20)  “Biz, hakikaten insanoğlunu şan ve şeref sahibi kıldık. Onları (çeşitli nakil vasıtaları ile) karada ve denizde taşıdık. Kendilerine güzel güzel rızıklar verdik. Yine onları, yarattıklarımızın birçoğundan üstün kıldık.” (İsra, 17:70)\nBu ayetlerde aşağıdakilerden hangisi vurgulanmaktadır?\nA) Varlıklar içerisinde insanın özel bir yeri olduğu\nB) Verilenlere karşı insanın şükretmesi gerektiği\nC) İnsanın Allah’a ibadet etmek amacıyla yaratıldığı\nD) İnsanın doğadaki imkânları dilediği gibi kullanabileceği\nE) Davranışlarından dolayı insanın hesaba çekileceği",
+     "answer": "A",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 18,
+     "img": "sos-18.webp",
+     "w": 718,
+     "h": 539,
+     "page": 23,
+     "text": "Türklerin İslam’ı benimsemesinde bazı şahsiyetlerin önemli katkıları olmuştur. Bunlardan biri Osmanlı Devleti Dönemi’nde esnaf arasında saygın bir yer edinerek esnafın piri olarak şöhret bulmuştur. Onun sayesinde demircilik, marangozluk ve deri işlemeciliği gibi meslekler gelişmiştir. Kuruluşunda öncülük ettiği teşkilat aracılığıyla ilim ve bilgiyi insanların hizmetine sunmuş, yetimlerin ve yoksulların sosyal ihtiyaçlarının karşılanmasını sağlamıştır.\nBu parçada sözü edilen şahsiyet aşağıdakilerden hangisidir?\nA) Hacı Bayram Veli B) Hacı Bektaş Veli\nC) Mevlana D) Yunus Emre\nE) Ahi Evran",
+     "answer": "E",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 19,
+     "img": "sos-19.webp",
+     "w": 718,
+     "h": 711,
+     "page": 23,
+     "text": "Dua, insanın Rabbi ile olan irtibatı anlamına gelmektedir. Allah Kur’an-ı Kerim’de “... Bana dua edin kabul edeyim ...” (Mümin, 40:60) buyurmak suretiyle bu irtibatın sürekli olarak canlı tutulmasını istemekte ve sadece kendisine dua edilmesi gerektiğini vurgulamaktadır. Adabına riayet edilerek ve gönülden yapılan dualar karşılıksız kalmayacaktır. Duanın sonucunu beklerken acele etmemek, sadece zor zamanlarda değil bir nimete ulaşıldığında da dua etmek ve yapılan duaların hayırlı işlere yönelik olmasına da dikkat etmek gerekmektedir.\nBu parçada dua adabına dair aşağıdakilerden hangisine değinilmemiştir?\nA) İhlas ve samimiyet ile dua etmeye\nB) Sabırla duaya devam etmeye\nC) İyi ve güzel şeyleri talep etmeye\nD) Belirli durumlarda dua etmeye\nE) Yalnızca Allah’tan istemeye",
+     "answer": "D",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 20,
+     "img": "sos-20.webp",
+     "w": 743,
+     "h": 620,
+     "page": 23,
+     "text": "“Ey iman edenler! Bir topluluk bir diğerini alaya almasın. Belki onlar kendilerinden daha iyidirler. ... Birbirinizi karalamayın, birbirinizi (kötü) lakaplarla çağırmayın. İmandan sonra fasıklık ne kötü bir namdır! Kim de tövbe etmezse işte onlar zalimlerin ta kendileridir. Ey iman edenler! Zannın birçoğundan sakının. Çünkü zannın bir kısmı günahtır. Birbirinizin ayıplarını ve mahremiyetlerini araştırmayın. Birbirinizin gıybetini yapmayın. Herhangi biriniz ölü kardeşinin etini yemekten hoşlanır mı? İşte bundan tiksindiniz! Allah’a karşı gelmekten sakının. Şüphesiz Allah tövbeyi çok kabul edendir, çok merhamet edendir.” (Hucurat, 49:11-12)\nBu ayetlerde aşağıdaki kötü davranışların hangisinden bahsedilmemiştir?\nA) Dedikodu yapmak B) Küçümsemek\nC) Kusur aramak D) İsyan etmek\nE) Hile yapmak",
+     "answer": "E",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 21,
+     "img": "sos-21.webp",
+     "w": 718,
+     "h": 742,
+     "page": 24,
+     "text": "Copernicus, modern bilimsel devrimin sembolü hâline gelmiş olan eserinin ön sözünde şu ifadelere yer verir: “İtinalı ve hünerli bir gözlemle göksel hareketlerin kaydını tutmak bir astronomun görevidir. Yine astronom, geometrinin prensiplerinden yararlanarak sadece geçmiştekiler için değil gelecekteki benzer hareketler için de doğru hesaplar yapar. Bu kitaptaki tezlerin imkân dâhilinde olması bile gerekmiyor, gözlemlere uyan bir hesap sunmaları ve bu hesapların isabetli çıkması kâfidir.” Bu ifadeler, modern bilimsel devrimin temelinde çok daha eski bir felsefi problemin bulunduğunun göstergesidir.\nBu parçada sözü edilen felsefi problem aşağıdakilerden hangisiyle ilgilidir?\nA) Bilen - bilinen ayrımı\nB) Doğruluk - gerçeklik ayrımı\nC) Varlık - varoluş ayrımı\nD) Gerçek varlık - ideal varlık ayrımı\nE) Madde - biçim ayrımı",
+     "answer": "B",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 22,
+     "img": "sos-22.webp",
+     "w": 743,
+     "h": 835,
+     "page": 24,
+     "text": "Bir şey iki yolla kavranabilir: İlki mahiyetin akılla kavranması, ikincisi ise ona uyan örneklerle hayal edilmesidir. İkna da iki şekilde olur: İspatlarla veya inandırma yoluyla. Felsefe, varlıkların anlamlarının akılla kavranıp ispatlarla doğrulanmasından edinilen bilgileri içerir. Din ise bu anlamların uygun örneklerle hayal edilmesinden ve hayal edilenlere dair doğrulamanın inandırma yoluyla yapılmasından edinilen bilgileri içerir. Yani her ikisinin ele aldığı konular birdir. Ancak felsefenin ispat sunduğu yerde din ikna edici şeyler ortaya koyar.\nFarabi’nin bu görüşlerinden aşağıdaki yargıların hangisine ulaşılabilir?\nA) Her iki alan, kendine özgü araştırma konusuna sahiptir.\nB) Din, inancı temellendirme; felsefe, varlığın bilgisine ulaşma amacındadır.\nC) Felsefe ve din, aynı hakikate farklı şekillerde ulaşan alanlardır.\nD) Felsefenin doğrularıyla dinin doğruları birbirinden bağımsızdır.\nE) Felsefenin akılla ulaşamadığı hakikate din inançla erişir.",
+     "answer": "C",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 23,
+     "img": "sos-23.webp",
+     "w": 743,
+     "h": 509,
+     "page": 24,
+     "text": "Aristoteles’e göre, kişinin erdemli bir yaşam sürebilmesi iki aşırı uçtan kaçınmasıyla mümkündür. Örneğin bir erdeme gönderme yapan “cesur” sıfatını her şeye düşüncesizce atılan bir kişiye yükleyebilir miyiz? Peki tam da yapılması gereken şeyi, yapılması gereken anda yapmaktan korkan bir kişiye cesur diyebilir miyiz? Aynı durum cömertlik için de söz konusudur: Cimri bir kişi kadar, savurgan bir kişi de cömert değildir.\nBu parçada Aristoteles’in erdem anlayışındaki hangi kavram üzerinde durulmaktadır?\nA) Vicdan B) Ahlaki sorumluluk\nC) Eylem özgürlüğü D) Altın orta\nE) Adaletli olma",
+     "answer": "D",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 24,
+     "img": "sos-24.webp",
+     "w": 718,
+     "h": 733,
+     "page": 25,
+     "text": "Tümeller problemi, Orta Çağ felsefesinin merkezî problemlerinden biri olmuştur. Augustinus, tümellerin ayrı birer varlık olarak Tanrı’nın zihninde olduğunu savunurken; Aquinalı Thomas, onların tek tek varlıkların içinde, varlıklarla beraber mevcut olduklarını öne sürmüştür. Ockhamlı William ise tümellerin kendi başlarına var olmadıklarını, soyutlama ve genellemelerden ibaret olduklarını iddia etmiştir.\nBuna göre Ockhamlı William’ın düşüncelerine aşağıdakilerden hangisi uygundur?\nA) Herhangi bir davranışın adil olup olmadığı “adalet” kavramına göre belirlenir.\nB) Adil bir davranış kendi içinde “adalet” kavramını içerir.\nC) “Adalet”, adil bulunan davranışlar arasındaki benzerliklere göre dilde tanımlanır.\nD) Hiç kimse adil davranmasa bile “adalet” diye bir şey vardır.\nE) “Adalet” kavramı, tek tek adil davranışlar hiç var olmasa da bilinebilir.",
+     "answer": "C",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 25,
+     "img": "sos-25.webp",
+     "w": 718,
+     "h": 826,
+     "page": 25,
+     "text": "Felsefe hep “hakikat”in peşinde olmuştur. Hakikat, kimi zaman dünyanın görünüşlerinin altında yatan düzen kimi zaman da bu görünüşlerin ötesinde, sadece rasyonel düşünce ile ulaşılabilecek olan ideal bir yapı olarak düşünülmüştür. Her iki durumda da hakikat orada durmakta ve özne tarafından keşfedilmeyi beklemektedir. Özne; gözlem veya uslamlama yoluyla hakikate ulaşabilir. Oysa Nietzsche’ye göre hakikat özne tarafından keşfedilen değil, icat edilen bir şeydir. Dolayısıyla öznenin konumuna göre farklı şekillerde ortaya çıkabilir. Özne, hakikate ulaşma çabası içinde fenomenleri yorumlar ve yorum tanımı gereği öznenin bulunduğu konumdan bağımsız değildir.\nBuna göre Nietzsche’nin “hakikat” anlayışıyla ilgili aşağıdaki yargılardan hangisine ulaşılabilir?\nA) Hakikate ancak rasyonel düşünceyle ulaşılabilir.\nB) Özneden bağımsız, mutlak bir hakikatin varlığından bahsedilemez.\nC) Hakikat görünüşlerin arkasındaki değişmez ilkedir.\nD) Mutlak hakikate ancak büyük çabalarla ulaşılabilir.\nE) Hakikat, gözlem ve uslamlama yapılmadan keşfedilemez.",
+     "answer": "B",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    }
+   ]
+  },
+  {
+   "code": "TEM",
+   "title": "TEMEL MATEMATİK TESTİ",
+   "groups": [],
+   "questions": [
+    {
+     "n": 1,
+     "img": "tem-01.webp",
+     "w": 718,
+     "h": 482,
+     "page": 26,
+     "text": "Beyza; mutfak tartısıyla bir su bardağını önce boş bir şekilde, ardından tamamen suyla dolu ve son olarak da içinde bir miktar suyla tartıyor. Aşağıda bu tartma işlemlerinin gram türünden sonuçları gösterilmiştir.\nBuna göre, son tartma işleminde bardağın kaçta kaçı doludur?\nA) B) C) D) E)",
+     "answer": "E"
+    },
+    {
+     "n": 2,
+     "img": "tem-02.webp",
+     "w": 718,
+     "h": 530,
+     "page": 26,
+     "text": "Bir markette seçtiği ürünleri satın almak için kasaya giden bir müşterinin tüm ürünlerinin adet ve birim fiyat bilgilerinin kasiyerin ekranındaki görünümü aşağıdaki gibidir:\nBu ürünler için kasiyere 10 TL veren bir müşterinin kasiyerden alacağı para üstü kaç TL’dir?\nA) 0,2 B) 0,4 C) 0,8 D) 1 E) 1,2",
+     "answer": "A"
+    },
+    {
+     "n": 3,
+     "img": "tem-03.webp",
+     "w": 743,
+     "h": 427,
+     "page": 26,
+     "text": "İki mercekle çalışan mikroskoplar; nesnelerin görüntüsünü, merceklerin büyütme oranlarının çarpımı kadar büyük gösterir. Örneğin merceklerinden birinin büyütme oranı 5 kat, diğerinin büyütme oranı ise 20 kat olan iki mercekle çalışan bir mikroskop, bakılan nesnenin görüntüsünü 100 kat büyük gösterir.\nBüyüklüğü mm olan bir nesnenin görüntüsü, büyütme oranları 4 kat ve 40 kat olan iki mercekli bir mikroskopta kaç mm görünür?\nA) 0,1 B) 0,2 C) 1 D) 2 E) 10",
+     "answer": "D"
+    },
+    {
+     "n": 4,
+     "img": "tem-04.webp",
+     "w": 743,
+     "h": 256,
+     "page": 26,
+     "text": "Köklü sayılarla işlem yapan Mert, sayısını eşleniği olan ile çarpmak yerine yanlışlıkla bölmüştür.\nBuna göre, Mert’in bulduğu sayı bulması gereken sayıdan kaç fazladır?\nA) B) C) D) E)",
+     "answer": "B"
+    },
+    {
+     "n": 5,
+     "img": "tem-05.webp",
+     "w": 718,
+     "h": 325,
+     "page": 27,
+     "text": "Kentlerdeki okul sayılarını artırmak için 11 kentte bir proje düzenlenmiştir. Bu 11 kentin her birinin 12 ilçesi projeye dâhil edilmiştir. Her bir ilçeye de her katında 7 derslik olan 2 katlı 13 okul yapılmıştır. Buna göre, bu proje kapsamında yapılan toplam derslik sayısı kaçtır?\nA) B) C) D) E)",
+     "answer": "C"
+    },
+    {
+     "n": 6,
+     "img": "tem-06.webp",
+     "w": 718,
+     "h": 574,
+     "page": 27,
+     "text": "Bilge, öğle yemeğinde birer porsiyon olarak verilen çorba, salata ve meyve seçeneklerinden iki tanesini alması gereken kalori miktarına göre seçecektir. Bilge, yapabileceği seçimlerle ilgili olarak alması gereken kalori miktarını çorba ve meyve seçtiğinde aştığını, meyve ve salata seçtiğinde aşmadığını, salata ve çorba seçtiğinde tam olarak aldığını hesaplamıştır. Birer porsiyon çorba, meyve ve salatanın kalorileri sırasıyla Ç, M ve S olduğuna göre, bu değerlerin doğru sıralanışı aşağıdakilerden hangisidir?\nA) B) C)\nD) E)",
+     "answer": "D"
+    },
+    {
+     "n": 7,
+     "img": "tem-07.webp",
+     "w": 743,
+     "h": 752,
+     "page": 27,
+     "text": "Bir apartmanın ardışık numaralı her iki katı arasında eşit sayıda merdiven basamağı bulunmaktadır. Bu apartmanın farklı katlarında oturan Arif, Berk ve Can’ın oturdukları katlarla ilgili aşağıdakiler bilinmektedir.  Arif’in oturduğu kat ile Berk’in oturduğu kat arasındaki toplam basamak sayısı tektir.  Berk’in oturduğu kat ile Can’ın oturduğu kat arasındaki toplam basamak sayısı çifttir. Buna göre Arif, Berk ve Can’ın oturdukları katların numaraları aşağıdakilerden hangisi olabilir?\nArif Berk Can\nA) 3 4 5\nB) 4 6 3\nC) 5 7 6\nD) 6 3 4\nE) 8 5 7",
+     "answer": "E"
+    },
+    {
+     "n": 8,
+     "img": "tem-08.webp",
+     "w": 743,
+     "h": 561,
+     "page": 27,
+     "text": "Bir paraşütle atlama kursundaki eğitmen, kursiyerlerine aşağıdaki açıklamayı yapmıştır: “Yerden 800 metre yükseklikteki bir uçaktan atlarken yere güvenli bir şekilde inebilmeniz için uçaktan atladıktan 400 ila 500 metre sonra paraşütünüzü açmanız gerekmektedir.” Buna göre, yere güvenli bir şekilde inebilmek için paraşüt açıldığı anda yerden yüksekliğin alabileceği değerleri ifade eden eşitsizlik aşağıdakilerden hangisidir?\nA) B)\nC) D)\nE)",
+     "answer": "A"
+    },
+    {
+     "n": 9,
+     "img": "tem-09.webp",
+     "w": 718,
+     "h": 891,
+     "page": 28,
+     "text": "a, b, c ve d birer gerçel sayı olmak üzere,\neşitsizlik sisteminin çözüm kümesi yeşile boyanarak aşağıdaki koordinat düzleminde gösterilmiştir.\nBuna göre a, b, c ve d sayılarının işaretleri sırasıyla aşağıdakilerden hangisidir?\nA) B) C)\nD) E)",
+     "answer": "A"
+    },
+    {
+     "n": 10,
+     "img": "tem-10.webp",
+     "w": 743,
+     "h": 1159,
+     "page": 28,
+     "text": "Bir kahve dükkânında; kahve, sıcak su ve süt bileşenlerinin kullanılmasıyla oluşturulan 400 mililitrelik içeceklerin fiyatları, 100 mililitrelik her bir bileşenin fiyatı ayrı ayrı toplanarak hesaplanmaktadır. Bu kahve dükkânındaki içeceklerden üçünün fiyatları ve bileşenleri yukarıdaki şekilde gösterilmiştir.\nBir müşterinin sipariş ettiği içecekteki bileşenlerin miktarı şekildeki gibi olduğuna göre, bu müşteri bu içecek için kaç TL ödemiştir?\nA) 11 B) 11,5 C) 12 D) 12,5 E) 13",
+     "answer": "E"
+    },
+    {
+     "n": 11,
+     "img": "tem-11.webp",
+     "w": 718,
+     "h": 503,
+     "page": 29,
+     "text": "Harflerden oluşan ve eleman sayıları 9 olan A ve B kümelerinin elemanları kullanılarak asker, ressam, akademisyen kelimelerinden ikisi kümesinin elemanlarıyla, diğeri ise kümesinin elemanlarıyla yazılabilmektedir. Buna göre, aşağıdakilerden hangisi A kümesindeki harflerle kesinlikle yazılamaz?\nA) şair B) hekim C) memur\nD) sanatçı E) sekreter",
+     "answer": "D"
+    },
+    {
+     "n": 12,
+     "img": "tem-12.webp",
+     "w": 718,
+     "h": 529,
+     "page": 29,
+     "text": "Dik koordinat düzleminde ve fonksiyonlarının grafikleri şekilde verilmiştir.\nolduğuna göre, b kaçtır?\nA) 3 B) 4 C) 5 D) 6 E) 7",
+     "answer": "D"
+    },
+    {
+     "n": 13,
+     "img": "tem-13.webp",
+     "w": 743,
+     "h": 1513,
+     "page": 29,
+     "text": "Bir ressam, yaptığı her bir tablonun sağ alt köşesine o tabloyu tamamladığı yılı yazmaktadır. 2021 yılında yaptığı üç tabloyu sergilemek isteyen bu ressamın, tablolarının sergi alanındaki duvarlara asılması ile ilgili\np : Duvardaki her tablo ters asılmıştır.\nq : Her tabloda en az bir kişi vardır.\nr : Her tablonun şekli dikdörtgendir.\nönermeleri veriliyor.\nönermesinin doğru olduğu bilindiğine göre, ressamın sergi alanında bulunan bu üç tablosunun duvara asılmış hâldeki görünümleri aşağıdakilerden hangisi olabilir?\nA)\nB)\nC)\nD)\nE)",
+     "answer": "A"
+    },
+    {
+     "n": 14,
+     "img": "tem-14.webp",
+     "w": 718,
+     "h": 693,
+     "page": 30,
+     "text": "Bir veri grubundaki sayılar küçükten büyüğe doğru sıralandığında gruptaki terim sayısı tek ise ortadaki sayıya, çift ise ortadaki iki sayının aritmetik ortalamasına o veri grubunun medyanı (ortanca) denir. 9 kişilik bir voleybol takımının oyuncularının yaşları ve boyları, ilk bileşen yaşlarını ikinci bileşen ise boylarını göstermek üzere boylarına göre sıralı veri grubu (18; 1,76), (17; 1,79), (18; 1,82), (19; 1,84), (20; 1,84), (21; 1,88), (17; 1,90), (20; 1,92), (19; 1,96) olarak verilmiştir. Bu 9 kişilik takımdan bir oyuncu ayrılmış ancak kalan oyuncuların hem yaşlarının hem de boylarının medyanı değişmemiştir. Buna göre, bu takımdan ayrılan oyuncunun yaşı ve boyu aşağıdakilerin hangisinde doğru olarak verilmiştir?\nA) (17; 1,79) B) (17; 1,90) C) (19; 1,84)\nD) (19; 1,96) E) (21; 1,88)",
+     "answer": "B"
+    },
+    {
+     "n": 15,
+     "img": "tem-15.webp",
+     "w": 718,
+     "h": 223,
+     "page": 30,
+     "text": "AAB ve ABA doğal sayıları 9’a tam bölünen üç basamaklı birer sayı olmak üzere, bu sayılardan biri 5’e diğeri ise 12’ye tam bölünmektedir.\nBuna göre, toplamı kaçtır?\nA) 7 B) 8 C) 9 D) 10 E) 11",
+     "answer": "A"
+    },
+    {
+     "n": 16,
+     "img": "tem-16.webp",
+     "w": 743,
+     "h": 906,
+     "page": 30,
+     "text": "ve olmak üzere polinomunu çarpanlarına ayırmak için , ve olacak biçimde sayıları aranır. Bu şartları sağlayan sayılar bulunabiliyorsa şeklinde çarpanlarına ayrılır.\nYukarıda anlatılan metodu kullanarak olmak üzere polinomunu çarpanlarına ayırmak isteyen Sude, verilen şartları sağlayan m, n, r ve s gerçel sayılarını bulduktan sonra bu sayıların birer tam sayı olduğunu fark etmiştir. Daha sonra, n ve s sayılarını yazacağı yerleri karıştırarak polinomu yerine yanlışlıkla şeklinde çarpanlarına ayırmış ve polinomunun çarpanlarını bulmuştur. Buna göre, b kaçtır?\nA) 11 B) 12 C) 13 D) 14 E) 15",
+     "answer": "A"
+    },
+    {
+     "n": 17,
+     "img": "tem-17.webp",
+     "w": 743,
+     "h": 294,
+     "page": 30,
+     "text": "n bir doğal sayı olmak üzere,\ndoğal sayısının rakamları toplamı 44’tür.\nBuna göre, n kaçtır?\nA) 13 B) 14 C) 15 D) 16 E) 17",
+     "answer": "B"
+    },
+    {
+     "n": 18,
+     "img": "tem-18.webp",
+     "w": 718,
+     "h": 1009,
+     "page": 31,
+     "text": "Ahmet, matematik dersi için hazırlanan kazanım kavrama test dosyalarını konularına göre ayırıp aşağıdaki gibi bilgisayarında dosyalamıştır.\nAhmet’in dosyalama işlemine göre, Matematik adlı ana klasörün içinde 5 klasör, her bir klasörün içinde n tane alt klasör, her bir alt klasörün içinde p tane test dosyası ve her bir testte 12 soru bulunmaktadır.\nAhmet, Olasılık adlı klasör içindeki alt klasörlerden birindeki testlerin tamamını çözdüğü için bu alt klasörü içindekilerle birlikte silmiştir.\nSon durumda, Matematik adlı ana klasörde toplam kaç soru vardır?\nA) B)\nC) D)\nE)",
+     "answer": "D"
+    },
+    {
+     "n": 19,
+     "img": "tem-19.webp",
+     "w": 743,
+     "h": 326,
+     "page": 31,
+     "text": "Faruk, 2020 yılında ziyaret ettiği bir müzede gördüğü bir vazoya ait bilgileri okurken vazonun bulunduğu yıl ile kendi doğduğu yılın aynı olduğunu ve vazonun, bulunduğunda 300 yaşında olduğunu öğrenmiştir. Ayrıca bu ziyareti sırasında kendi yaşının 39 katının vazonun yapıldığı yıla eşit olduğunu hesaplamıştır.\nBuna göre, 2020 yılında Faruk kaç yaşındadır?\nA) 41 B) 42 C) 43 D) 44 E) 45",
+     "answer": "C"
+    },
+    {
+     "n": 20,
+     "img": "tem-20.webp",
+     "w": 743,
+     "h": 254,
+     "page": 31,
+     "text": "1, 4 veya 7 rakamları kullanılarak yazılan iki basamaklı bir doğal sayının rakamlarının toplamından elde edilen sayı da 1, 4 veya 7 rakamlarından oluşuyorsa bu doğal sayıya dosdoğru sayı denir.\nBuna göre, kaç tane dosdoğru sayı vardır?\nA) 1 B) 2 C) 3 D) 4 E) 5",
+     "answer": "C"
+    },
+    {
+     "n": 21,
+     "img": "tem-21.webp",
+     "w": 718,
+     "h": 371,
+     "page": 32,
+     "text": "Dairesel bir parkurda hep aynı yönde sabit hızla hareket eden bir araç; A noktasından harekete başladıktan 3 dakika sonra B noktasından 3. kez, 8 dakika sonra B noktasından 7. kez geçiyor.\nBuna göre, bu araç A noktasından harekete başladıktan kaç saniye sonra B noktasından ilk kez geçmiştir?\nA) 30 B) 35 C) 40 D) 45 E) 50",
+     "answer": "A"
+    },
+    {
+     "n": 22,
+     "img": "tem-22.webp",
+     "w": 718,
+     "h": 773,
+     "page": 32,
+     "text": "Bir pizza dükkânının İnternet sitesinden seçtiği pizzaları sipariş etmek isteyen bir müşteri, ödeme ekranına geldiğinde aşağıdaki mesaj ile karşılaşır:\nBu mesajdan sonra aynı pizzalar için mobil uygulama üzerinden sipariş veren bu müşteri, İnternet sitesinden sipariş verdiğinde ödemesi gereken toplam tutara göre % 15 daha az ödeme yapmıştır.\nBuna göre, son durumda müşterinin pizzalar için ödediği toplam tutar kaç TL’dir?\nA) 47 B) 48 C) 49 D) 50 E) 51",
+     "answer": "E"
+    },
+    {
+     "n": 23,
+     "img": "tem-23.webp",
+     "w": 743,
+     "h": 1104,
+     "page": 32,
+     "text": "Birinin daireleri 01’den 72’ye, diğerinin daireleri 01’den 88’e kadar ardışık sayılarla numaralandırılmış iki apartmandan oluşan bir sitede oturan Onur, evine davet ettiği Engin’e sitenin adresi ile apartman ve daire numarasını mesaj atıyor. Engin siteye geldikten sonra aralarında telefonda şöyle bir mesajlaşma geçiyor.\nBuna göre, Onur’un daire numarasının rakamları toplamı kaçtır?\nA) 8 B) 10 C) 12 D) 14 E) 16",
+     "answer": "E"
+    },
+    {
+     "n": 24,
+     "img": "tem-24.webp",
+     "w": 718,
+     "h": 520,
+     "page": 33,
+     "text": "Doğum günü partisinde ikram edilecek soğuk ve sıcak içecekler için bir organizasyon firması ile anlaşan Seda, davetlilerin; % 52’si ile % 60’ı arasındaki bir kısmın soğuk, % 67’si ile % 72’si arasındaki bir kısmın sıcak içecek alacağını ve en fazla % 4’ünün hiçbir içecek almayacağını tahmin ettiğini belirterek firmaya gerekli hazırlıkları yapmalarını söyler.\nSeda’nın tahminine göre, hem soğuk bir içecek hem de sıcak bir içecek alacak olan davetlilerin sayısının toplam davetli sayısına oranı hangi iki yüzdelik değer arasındadır?\nA) % 15 – % 24 B) % 16 – % 33 C) % 19 – % 36\nD) % 22 – % 30 E) % 24 – % 29",
+     "answer": "C"
+    },
+    {
+     "n": 25,
+     "img": "tem-25.webp",
+     "w": 743,
+     "h": 1229,
+     "page": 33,
+     "text": "Cem, okula gittikleri beş gün boyunca her gün aynı saatte sınıfın sıcaklığını Celsius olarak ölçüp bu beş günün ortalama sıcaklığını Celsius türünden bulması için görevlendirilmiştir. Bu ölçme işlemi için o anki havanın sıcaklığını hem Fahrenheit hem de Celsius türünden gösteren şekildeki termometre kullanılmıştır. Cem bu beş günün birinde okula gitmemiş, o günün ölçümünü sınıf arkadaşı Deniz yapmıştır. Ancak Deniz, o günün sıcaklığı için C değeri yerine yanlışlıkla F değerini listeye kaydetmiştir. Cem, listedeki değerlere göre bu beş günün ortalama sıcaklığını 33,8 olarak hesaplamıştır.\nDeniz’in ölçüm yaptığı günün sıcaklık değeri Celsius’a çevrildikten sonra bu beş günlük ölçümün listedeki değerleri yukarıdaki gibi olduğuna göre, Cem hangi gün okula gitmemiştir?\nA) Pazartesi B) Salı C) Çarşamba\nD) Perşembe E) Cuma",
+     "answer": "D"
+    },
+    {
+     "n": 26,
+     "img": "tem-26.webp",
+     "w": 718,
+     "h": 348,
+     "page": 34,
+     "text": "Bir okuldaki 135 öğrenci, bir bayram tatilinde evlerine gidiş ve evlerinden dönüş için A veya B otobüs firmaları ile seyahat etmiştir. Öğrencilerin 75 tanesi gidişte A firmasını, 90 tanesi dönüşte B firmasını tercih ederken 86 öğrenci gidiş ve dönüşte farklı firmalar ile seyahat etmiştir.\nBuna göre, B firması ile gidip A firması ile dönen toplam öğrenci sayısı kaçtır?\nA) 22 B) 25 C) 28 D) 31 E) 34",
+     "answer": "C"
+    },
+    {
+     "n": 27,
+     "img": "tem-27.webp",
+     "w": 718,
+     "h": 379,
+     "page": 34,
+     "text": "Her gün mesainin olduğu bir iş yerinde esnek çalışma sistemine geçilmiştir. Bu iş yerinin sahibi, çalışanların bir kısmından iki günde bir, diğerlerinden ise üç günde bir iş yerine gelmelerini istemiştir. Bu sisteme geçildikten sonra ilk dört günde bu iş yerine gelen çalışan sayılarının sırasıyla 22, 19, 28 ve 26 olduğu görülmüştür.\nBuna göre, bu sisteme geçildikten sonra beşinci gün bu iş yerine kaç çalışan gelmiştir?\nA) 12 B) 15 C) 18 D) 21 E) 24",
+     "answer": "B"
+    },
+    {
+     "n": 28,
+     "img": "tem-28.webp",
+     "w": 743,
+     "h": 680,
+     "page": 34,
+     "text": "Fatih’in belirli bir günde evden çıkış saatine göre işe varış süresinin gösterildiği aşağıdaki grafikte, 07.00 - 08.00 ve 08.00 - 09.00 saatleri arasındaki grafik gösterimleri doğrusaldır.\n08.00 ile 09.00 arasında bir saatte evden çıkan Fatih, tam bir saat önce evden çıksaydı işe varma süresi yine aynı olacaktı.\nBuna göre, Fatih saat kaçta işe varmıştır?\nA) 09.12 B) 09.15 C) 09.18 D) 09.21 E) 09.24",
+     "answer": "A"
+    },
+    {
+     "n": 29,
+     "img": "tem-29.webp",
+     "w": 743,
+     "h": 379,
+     "page": 34,
+     "text": "Bir matematik dersinde öğretmen; sınıftaki öğrencilerden 3 öğrencinin kaç farklı şekilde seçilebileceğini Veli’den, 5 öğrencinin kaç farklı şekilde seçilebileceğini Yasin’den, 11 öğrencinin kaç farklı şekilde seçilebileceğini ise Zeynep’ten hesaplamasını istemiştir. Bu üç öğrenci de istenen sayıları doğru şekilde hesaplamıştır.\nYasin ve Zeynep’in buldukları sayılar aynı pozitif tam sayı olduğuna göre, Veli’nin bulduğu sayı kaçtır?\nA) 364 B) 560 C) 688 D) 816 E) 960",
+     "answer": "B"
+    },
+    {
+     "n": 30,
+     "img": "tem-30.webp",
+     "w": 718,
+     "h": 1064,
+     "page": 35,
+     "text": "Bir internet sitesine giriş yapabilmek için kullanıcıların aşağıdaki 9 birim kareye ayrılmış fotoğrafın içinden arabaya ait parçaların bulunduğu tüm birim kareleri seçerek onayla butonunu tıklaması gerekmektedir.\nBu siteye girmek isteyen Eda, bu fotoğraftan rastgele dört farklı birim kareyi seçip onayla butonunu tıklamıştır. Buna göre, Eda’nın bu siteye giriş yapabilme olasılığı kaçtır?\nA) B) C) D) E)",
+     "answer": "E"
+    },
+    {
+     "n": 31,
+     "img": "tem-31.webp",
+     "w": 718,
+     "h": 348,
+     "page": 35,
+     "text": "Ali düz bir zeminde bulunduğu noktadan yönünü kuzeye çevirip 5 metre ilerledikten sonra saat yönünde dönüp 5 metre daha ilerleyince Berk’in bulunduğu noktaya ulaşıyor.\nAli, başlangıçta bulunduğu noktadan yönünü kuzeye çevirip 10 metre ilerledikten sonra saat yönünde en az kaç derece dönüp yönünü değiştirmeden ilerlerse Berk’in bulunduğu noktaya ulaşır?\nA) 108 B) 117 C) 144 D) 153 E) 162",
+     "answer": "D"
+    },
+    {
+     "n": 32,
+     "img": "tem-32.webp",
+     "w": 743,
+     "h": 503,
+     "page": 35,
+     "text": "Kenarlarından birinin uzunluğu diğer iki kenar uzunluğunun aritmetik ortalamasına eşit olan üçgenlere ortalama üçgen denir.\nBuna göre,\nüçgenlerinden hangileri ortalama üçgen olabilir?\nA) Yalnız I B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "B"
+    },
+    {
+     "n": 33,
+     "img": "tem-33.webp",
+     "w": 743,
+     "h": 577,
+     "page": 35,
+     "text": "Doğrusal bir parça ve zemine dik olacak biçimde bu parçaya yerleştirilen bir desteğin oluşturduğu eşit kollu olmayan bir tahterevalli yapılmıştır. Düz bir zemine yerleştirilen bu tahterevallinin sol ucu Şekil 1’deki gibi yere değdiğinde sağ ucunun yerden yüksekliği 180 cm oluyor. Tahterevallinin sağ ucu Şekil 2’deki gibi yere değdiğinde ise sol ucunun yerden yüksekliği 90 cm oluyor.\nBuna göre, tahterevalliye yerleştirilen desteğin uzunluğu kaç cm’dir?\nA) 45 B) 54 C) 60 D) 75 E) 81",
+     "answer": "C"
+    },
+    {
+     "n": 34,
+     "img": "tem-34.webp",
+     "w": 718,
+     "h": 512,
+     "page": 36,
+     "text": "Bir ABC üçgeni ve bu üçgenin AB kenarı üzerinde alınan bir D noktası ile ilgili aşağıdaki dört ifadeden ikisinin doğru ikisinin yanlış olduğu biliniyor.\nI.\nII.\nIII.\nIV.\nBuna göre, bu üçgen için doğru olan ifadeler aşağıdakilerden hangisidir?\nA) I ve II B) I ve III C) I ve IV\nD) II ve III E) II ve IV",
+     "answer": "E"
+    },
+    {
+     "n": 35,
+     "img": "tem-35.webp",
+     "w": 718,
+     "h": 747,
+     "page": 36,
+     "text": "İki ucundan zemine sabitlenmiş olan bir lastik, tam ortasından tutulup zemine dik bir biçimde yukarı doğru çekilip uzatılıyor. Lastik zeminden x birim yukarı çekildiğinde oluşan açı , bu durumdan y birim daha yukarı çekildiğinde oluşan açı ve son olarak ikinci durumdan z birim daha yukarı çekildiğinde oluşan açı olmaktadır. Buna göre x, y ve z değerlerinin doğru sıralanışı aşağıdakilerden hangisidir?\nA) B) C)\nD) E)",
+     "answer": "B"
+    },
+    {
+     "n": 36,
+     "img": "tem-36.webp",
+     "w": 743,
+     "h": 632,
+     "page": 36,
+     "text": "n kenarlı bir düzgün çokgenin bir iç açısının ölçüsü\nolarak hesaplanır.\nYukarıdaki verilere göre, x açısının ölçüsü kaç derecedir?\nA) 40 B) 45 C) 50 D) 55 E) 60",
+     "answer": "C"
+    },
+    {
+     "n": 37,
+     "img": "tem-37.webp",
+     "w": 743,
+     "h": 624,
+     "page": 36,
+     "text": "Kenarları en az 4 metre olan dikdörtgen biçimindeki bir arsaya inşa edilecek olan bir yapı için arsanın her bir kenarından şekilde gösterildiği gibi ikişer metre mesafe bırakılarak gri renkle gösterilen alan imar alanı olarak belirlenmekte ve bu alan için imar izni verilmektedir.\nÇevresi 42 metre olan bu arsa için belirlenen imar alanı 24 m2 olduğuna göre, belirlenen imar alanının bir köşegeninin uzunluğu kaç metredir?\nA) 10 B) 11 C) 12 D) 13 E) 14",
+     "answer": "B"
+    },
+    {
+     "n": 38,
+     "img": "tem-38.webp",
+     "w": 718,
+     "h": 1011,
+     "page": 37,
+     "text": "Bir yüzünün alanı 48 birimkare olan deltoidden yukarıdaki tarife göre bir gemi yapan Burcu, gemisinde şekilde gösterilen iki uzunluğun eşit olduğunu buluyor.\nBuna göre, Burcu’nun gemisinin şekilde görünen yüzünün alanı kaç birimkaredir?\nA) 20 B) 24 C) 28 D) 32 E) 36",
+     "answer": "B"
+    },
+    {
+     "n": 39,
+     "img": "tem-39.webp",
+     "w": 743,
+     "h": 759,
+     "page": 37,
+     "text": "Ayrıt uzunlukları a, b ve c olan bir dikdörtgenler prizmasının yüzey alanı\nformülüyle hesaplanır.\nÖzdeş iki dikdörtgenler prizması birer yüzleri ortak olacak biçimde yukarıdaki gibi üç farklı şekilde yerleştiriliyor. Elde edilen Şekil 1, Şekil 2 ve Şekil 3’teki prizmaların yüzey alanları sırasıyla 18, 20 ve 22 birimkare olarak hesaplanıyor.\nBuna göre, özdeş prizmalardan birinin yüzey alanı kaç birimkaredir?\nA) 12 B) 13 C) 14 D) 15 E) 16",
+     "answer": "A"
+    },
+    {
+     "n": 40,
+     "img": "tem-40.webp",
+     "w": 743,
+     "h": 278,
+     "page": 37,
+     "text": "Kare dik prizma biçimindeki bir tahtanın üç yüzeyi beyaza, diğer üç yüzeyi ise kırmızıya boyanmıştır. Beyaza boyanan yüzeylerin alanları toplamı 76 birimkare, kırmızıya boyanan yüzeylerin alanları toplamı ise 12 birimkaredir.\nBuna göre, bu tahtanın hacmi kaç birimküptür?\nA) 18 B) 24 C) 27 D) 32 E) 36",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "code": "FEN",
+   "title": "FEN BİLİMLERİ TESTİ",
+   "groups": [],
+   "questions": [
+    {
+     "n": 1,
+     "img": "fen-01.webp",
+     "w": 718,
+     "h": 392,
+     "page": 38,
+     "text": "Günlük hayatta karşılaşılabilecek;\nI. yağmur damlasının küresel şekil alma eğilimi,\nII. bazı böceklerin göllerdeki suyun yüzeyinde rahatça yürüyebilmeleri,\nIII. bir yüzeye pipetle bırakılan farklı cins sıvı damlalarının farklı şekiller alması olaylarından hangileri yüzey geriliminin bir sonucudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) I, II ve III",
+     "answer": "E",
+     "subject": "Fizik"
+    },
+    {
+     "n": 2,
+     "img": "fen-02.webp",
+     "w": 718,
+     "h": 642,
+     "page": 38,
+     "text": "Hareket hâlindeki bir otomobil, tren ve uçağın sahip oldukları hızlar ve bu araçlara hareketleri süresince etki eden net kuvvetlerin büyüklükleri ile ilgili bilgiler aşağıda belirtildiği gibidir:  Sabit 100 km/h hız ile hareket eden otomobile etki eden net kuvvetin büyüklüğü F1 dir.  Hızı, durgun hâlden 200 km/h’e yükselen trene etki eden net kuvvetin büyüklüğü F2 dir.  Pist boyunca sabit 250 km/h hız ile hareket eden uçağa etki eden net kuvvetin büyüklüğü F3 tür. Buna göre F1, F2 ve F3 net kuvvetlerinin büyüklükleri arasındaki ilişki aşağıdakilerin hangisinde doğru olarak verilmiştir?\nA) F3 > F1 = F2 B) F3 > F2 > F 1\nC) F1 = F2 > F 3 D) F2 > F1 = F3\nE) F1 = F2 = F 3",
+     "answer": "D",
+     "subject": "Fizik"
+    },
+    {
+     "n": 3,
+     "img": "fen-03.webp",
+     "w": 743,
+     "h": 1386,
+     "page": 38,
+     "text": "Çiftçilikle uğraşan Veli; şekilde görüldüğü gibi yüklerini, traktörün arkasına bağladığı iki römork ile çamurlu yatay bir zemindeki bir bölgenin karşısına geçirmek istemektedir.\nFakat yüklü römorkların çamura saplanmasından endişe duyduğu için römorkların tekerlekleri ile yatay zemin arasındaki basıncı azaltmak istemektedir. Buna göre Veli, yükleri;\nI. römorkların yedek tekerleklerini de kullanarak şekildeki gibi karşıya geçirme,\nII. her bir römorkun yükünü yarıya indirip şekildeki gibi iki seferde karşıya geçirme,\nIII. römorkları traktöre ayrı ayrı bağlayıp sırayla şekildeki gibi karşıya geçirme\neylemlerinden hangilerini yaparsa römorkların tekerlekleri ile zemin arasındaki basınç, ilk duruma göre azalır?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) I, II ve III",
+     "answer": "D",
+     "subject": "Fizik"
+    },
+    {
+     "n": 4,
+     "img": "fen-04.webp",
+     "w": 718,
+     "h": 851,
+     "page": 39,
+     "text": "Aşağıdaki tabloda çeşitli maddelerin ısı iletim katsayıları verilmektedir. Madde Isı iletim katsayısı (W/mo C) Çelik 40 Tahta 0,1 Cam 0,8 Hava 0,023 Poliüretan 0,024\nMaddelerin ısı iletim katsayıları dikkate alınarak yapılan;\nI. elimizin yanmaması için bir tencere sapının çelik yerine poliüretan malzemeden yapılması,\nII. pencerelerin ısı yalıtımı için tek parça kalın bir cam yerine aynı kalınlıkta olacak şekilde arasında hava olan iki ince camdan imal edilmesi,\nIII. oturduğumuz yeri soğuk hissetmememiz için soğuk coğrafyada açık havada yer alan bir bankın tahta yerine çelikten yapılması seçimlerinin hangileri amacına uygun olarak yapılmıştır?\nA) Yalnız I B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "C",
+     "subject": "Fizik"
+    },
+    {
+     "n": 5,
+     "img": "fen-05.webp",
+     "w": 718,
+     "h": 647,
+     "page": 39,
+     "text": "Aşağıdaki tabloda şehir gerilimi ile çalışan K, L ve M elektrikli ev aletlerinin güçleri ve günlük ortalama çalıştırılma süreleri verilmiştir.\nGünlük ortalama Elektrikli Güç çalıştırılma süresi ev aleti (Watt) (Saat) K 1500 0,2 L 80 7 M 100 6\nBu ev aletleri, fişleri doğrudan şehir şebekesine bağlı olan prizlere takılarak kullanıldığında bir ayda harcadıkları ortalama elektrik enerjileri ( EK, EL ve EM ) arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?\nA) EK > EM > EL B) EM > EL > EK C) EM > EK > EL\nD) EK > EL > EM E) EK = EL = EM",
+     "answer": "B",
+     "subject": "Fizik"
+    },
+    {
+     "n": 6,
+     "img": "fen-06.webp",
+     "w": 743,
+     "h": 699,
+     "page": 39,
+     "text": "Bir ucu duvara sabitlenmiş bir ipin serbest ucu belirli bir kuvvetle gerilerek aşağı yukarı hareket ettirildiğinde ip üzerinde frekansı f1 ve hızı v1 olan Şekil 1’deki dalga oluşturulmuştur. İpin gerilimini değiştirmeden serbest uç daha hızlı hareket ettirildiğinde ise frekansı f2 ve hızı v2 olan Şekil 2’deki dalga oluşturulmuştur.\nHer iki şekildeki bölmeler eşit uzunlukta olduğuna göre aşağıdakilerin hangisinde f1 - f2 ve v1 - v2 arasındaki ilişkiler doğru olarak verilmiştir?\nA) v1 = v2 ; f1 < f2 B) v1 > v2 ; f1 < f2\nC) v1 > v2 ; f1 > f2 D) v1 < v2 ; f1= f2\nE) v1 = v2 ; f1 = f2",
+     "answer": "A",
+     "subject": "Fizik"
+    },
+    {
+     "n": 7,
+     "img": "fen-07.webp",
+     "w": 718,
+     "h": 1041,
+     "page": 40,
+     "text": "Penceresi açık olan odada bir merceğin odak noktasına beyaz düz bir kâğıt konulduğunda dışarıdaki bir ağacın net görüntüsü kâğıdın üzerinde şekildeki gibi oluşmaktadır. Kâğıt ile K noktası ve K, L, M, N noktaları arası uzaklıklar şekildeki gibi birbirlerine eşit ve merceğin odak uzaklığı (f) kadardır.\nŞekildeki mercekle özdeş olan II. bir merceği ve şekildeki beyaz kâğıdı K, L, M ve N noktalarından uygun olanlara yerleştirerek kâğıt üzerinde ağacın düz, önceki ile aynı büyüklükte ve net bir görüntüsünün elde edilmesi istenmektedir. Buna göre, şekildeki merceğin konumunun sabit kalması koşuluyla II. mercek ve kâğıt şekildeki noktalardan hangilerine yerleştirilmelidir?\nII. merceğin konumu Kâğıdın konumu\nA) K L\nB) K M\nC) L M\nD) L N\nE) M N",
+     "answer": "D",
+     "subject": "Fizik"
+    },
+    {
+     "n": 8,
+     "img": "fen-08.webp",
+     "w": 718,
+     "h": 189,
+     "page": 40,
+     "text": "Sistematik adı azot trihidrür olan bileşiğin yaygın adı aşağıdakilerden hangisidir?\nA) Amonyak B) Kezzap C) Tuz ruhu\nD) Potas kostik E) Sönmüş kireç",
+     "answer": "A",
+     "subject": "Kimya"
+    },
+    {
+     "n": 9,
+     "img": "fen-09.webp",
+     "w": 743,
+     "h": 591,
+     "page": 40,
+     "text": "He, N ve Mg elementlerinin periyodik sistemdeki yerleri aşağıda gösterilmiştir.\nTemel hâldeki bu atomların en dış katmanlarında bulunan elektron sayıları arasındaki ilişki aşağıdakilerden hangisidir?\nA) He = N > Mg B) Mg > N > He C) N > Mg = He\nD) N > Mg > He E) He > N > Mg",
+     "answer": "C",
+     "subject": "Kimya"
+    },
+    {
+     "n": 10,
+     "img": "fen-10.webp",
+     "w": 743,
+     "h": 432,
+     "page": 40,
+     "text": "Metalik bağın nasıl oluştuğuyla ilgili olarak ortaya atılan elektron denizi modeli, metallerin bazı özelliklerinin açıklanmasında kullanılabilir. Buna göre metallerin;\nI. elektriği iletmesi,\nII. tel ve levha hâline getirilebilmesi,\nIII. ametallerle tepkimeye girmesi özelliklerinden hangileri elektron denizi modeliyle açıklanabilir?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) II ve III",
+     "answer": "D",
+     "subject": "Kimya"
+    },
+    {
+     "n": 11,
+     "img": "fen-11.webp",
+     "w": 718,
+     "h": 630,
+     "page": 41,
+     "text": "Yapılan bir deneyde havası boşaltılmış ve manometre bağlanmış kapalı kaba bir miktar saf su konuluyor. Zamanla sıvı su miktarı azalırken manometre ile ölçülen basınç artıyor. Sabit sıcaklıkta yeterince beklendiğinde sıvı su miktarının ve manometre ile ölçülen basıncın değişmeden kaldığı görülüyor ve bu basınç değeri (P1) kaydediliyor. Daha sonra bu deney aynı sabit sıcaklıkta saf su miktarı iki katına çıkarılarak tekrarlanıyor ve basınç değeri (P2) kaydediliyor. Buna göre\nI. Su miktarı iki katına çıktığında buharlaşma hızı artar.\nII. P2 > P1 dir.\nIII. P1 ve P2 değerleri suyun denge buhar basıncıdır. ifadelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "B",
+     "subject": "Kimya"
+    },
+    {
+     "n": 12,
+     "img": "fen-12.webp",
+     "w": 718,
+     "h": 392,
+     "page": 41,
+     "text": "Fosfor triklorür, aşağıdaki tepkimeye göre beyaz fosfor ve klor gazından elde edilebilir.\nP4(k) + 6Cl2(g) → 4PCl3(g)\nBuna göre 12,4 g P4 katısı ve 21,3 g Cl2 gazının tepkimesinden en fazla kaç mol PCl3 elde edilir? (Cl2 = 71 g/mol, P4 = 124 g/mol)\nA) 0,05 B) 0,1 C) 0,2\nD) 0,3 E) 0,4",
+     "answer": "C",
+     "subject": "Kimya"
+    },
+    {
+     "n": 13,
+     "img": "fen-13.webp",
+     "w": 743,
+     "h": 859,
+     "page": 41,
+     "text": "Bir deneyde üç ayrı kaba 1000’er gram saf su konuluyor. Bu kaplardan birincisine 1 mol NaCl, ikincisine 1 mol sakkaroz ve üçüncüsüne 1 mol MgCl2 ilave edilip aşağıdaki gibi A, B ve C çözeltileri hazırlanıyor. Hazırlanan çözeltiler dış basıncın 1 atm olduğu ortamda ısıtılıyor ve çözeltilerin kaynamaya başladığı sıcaklıklar (TA, TB ve TC) ölçülüyor.\nBuna göre ölçülen TA, TB ve TC sıcaklıkları arasındaki ilişki aşağıdakilerin hangisinde doğru olarak verilmiştir? (NaCl ve MgCl2 tuzlarının suda tamamen iyonlarına ayrışarak çözündüğü, sakkarozun ise moleküler olarak çözündüğü varsayılacaktır.)\nA) TA = TB = TC B) TA > TB > TC C) TB > TC > TA\nD) TA = TC > TB E) TC > TA > TB",
+     "answer": "E",
+     "subject": "Kimya"
+    },
+    {
+     "n": 14,
+     "img": "fen-14.webp",
+     "w": 743,
+     "h": 680,
+     "page": 41,
+     "text": "X ve Y bileşiklerinin sulu çözeltileriyle ilgili aşağıdaki bilgiler verilmektedir:  X’in sulu çözeltisi amfoter özellik gösteren çinko (Zn) ile tepkimeye girdiğinde hidrojen gazı açığa çıkar.  Y’nin sulu çözeltisi yarı soy metal olan bakır (Cu) ile tepkimeye girdiğinde gaz açığa çıkar.  X ile Y tepkimeye girdiğinde tuz ve su oluşur. Buna göre X ve Y bileşikleri aşağıdakilerden hangisi olabilir? X Y\nA) HCl NaOH\nB) NaOH HCl\nC) HNO3 NaOH\nD) KOH HCl\nE) NaOH HNO3",
+     "answer": "E",
+     "subject": "Kimya"
+    },
+    {
+     "n": 15,
+     "img": "fen-15.webp",
+     "w": 718,
+     "h": 418,
+     "page": 42,
+     "text": "Hücre zarı ile ilgili,\nI. Zar yapısında yer alan fosfolipitler hareket hâlindedir.\nII. Zar yapısındaki glikoprotein ve glikolipit moleküllerinin dağılımı, tüm canlıların hücre zarlarında aynıdır.\nIII. Zar yapısında yer alan taşıyıcı proteinler, bütün moleküllerin zardan geçişinde görev alır. ifadelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "A",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 16,
+     "img": "fen-16.webp",
+     "w": 718,
+     "h": 418,
+     "page": 42,
+     "text": "Trigliseritler ile ilgili,\nI. Bir molekül trigliserit oluşurken bir molekül su açığa çıkar.\nII. Bir gliserol ile üç yağ asitinin esterleşmesi sonucu bir trigliserit molekülü oluşur.\nIII. İnsanlar, sentezledikleri trigliseritlerin yapısındaki yağ asitlerinin bir kısmını besinlerle dışarıdan almak zorundadır. ifadelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) II ve III",
+     "answer": "E",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 17,
+     "img": "fen-17.webp",
+     "w": 718,
+     "h": 395,
+     "page": 42,
+     "text": "Aynı cinse ait iki hayvan türü için aşağıdaki ifadelerden hangisi yanlıştır?\nA) Bu türler aynı aile içerisinde yer alır.\nB) Bu türlerin kromozom sayıları kesinlikle aynıdır.\nC) Bu türlerin genlerindeki nükleotit dizilimlerinde farklılık görülebilir.\nD) Bu türler çiftleştiklerinde verimli döller oluşturamaz.\nE) Bu türler ortak ataya dayalı benzerliklere sahiptir.",
+     "answer": "B",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 18,
+     "img": "fen-18.webp",
+     "w": 743,
+     "h": 519,
+     "page": 42,
+     "text": "İnsan eşey ana hücresinde gerçekleşen mayozla ilgili aşağıdaki ifadelerden hangisi yanlıştır?\nA) Mayoz tamamlandığında oluşan hücrelerin genetik yapıları birbirinden farklıdır.\nB) Profaz I evresinde homolog kromozom çiftlerinin kardeş olmayan kromatitleri arasında parça değişimi gerçekleşebilir.\nC) Anafaz I evresindeki kromozom sayısı anafaz II evresindekinin iki katıdır.\nD) Mayoz I tamamlandığında oluşan hücreler n kromozomludur.\nE) Anafaz I evresinde homolog kromozomların hangi kutuplara çekileceği şansa bağlı olarak gerçekleşir.",
+     "answer": "C",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 19,
+     "img": "fen-19.webp",
+     "w": 743,
+     "h": 865,
+     "page": 42,
+     "text": "Aşağıdaki soyağacında bir özelliğin bir ailedeki kalıtımı verilmiştir.\nBuna göre bu özelliğin kalıtımı ile ilgili,\nI. X kromozomundaki baskın bir alel ile kalıtılıyor olabilir.\nII. X kromozomundaki çekinik bir alel ile kalıtılıyor olabilir.\nIII. Otozomal baskın olarak kalıtılıyor olabilir.\nIV. Otozomal çekinik olarak kalıtılıyor olabilir. ifadelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız III C) II ve IV\nD) I, III ve IV E) II, III ve IV",
+     "answer": "D",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 20,
+     "img": "fen-20.webp",
+     "w": 718,
+     "h": 1150,
+     "page": 43,
+     "text": "Aşağıdaki şekilde bir denizel ekosistemde görülen küçük bir besin ağı verilmiştir.\nŞekildeki besin ağı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?\nA) Şeritli levrek, üçüncül tüketici basamağında yer alır.\nB) Bu besin ağında birden fazla besin zinciri yer almaktadır.\nC) Zooplanktonlar birincil tüketicidir.\nD) Denizanası, balık larvaları ile beslendiğinde ikincil tüketici olur.\nE) Bu besin ağında dört trofik düzey yer alır.",
+     "answer": "D",
+     "subject": "Biyoloji"
+    }
+   ]
+  }
+ ]
+}

@@ -212,12 +212,13 @@ export function CountUp({ value, decimals = 0 }: { value: number; decimals?: num
   return <>{v.toFixed(decimals)}</>
 }
 
-export function Badge({ children, tone = 'gray' }: { children: ReactNode; tone?: 'gray' | 'tint' | 'green' | 'red' }) {
+export function Badge({ children, tone = 'gray' }: { children: ReactNode; tone?: 'gray' | 'tint' | 'green' | 'red' | 'orange' }) {
   const cls = {
     gray: 'bg-fill text-secondary',
     tint: 'bg-tint-fill text-tint',
     green: 'bg-green/15 text-green-text',
     red: 'bg-red/12 text-red-text',
+    orange: 'bg-orange/18 text-orange-text',
   }[tone]
   return <span className={`t-cap inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-semibold ${cls}`}>{children}</span>
 }

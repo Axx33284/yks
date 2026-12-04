@@ -32,13 +32,32 @@ COLS = [(38.0, PAGE_MID - 1.5), (PAGE_MID + 1.5, 566.0)]
 CONTENT_BOTTOM = 745.0
 DPI = 200
 NUM_RE = re.compile(r"^\s*(\d{1,2})\.\s*$")
-GROUP_RE = re.compile(r"^\s*(\d{1,2})\s*-\s*(\d{1,2})\.\s*soruları", re.I)
+GROUP_RE = re.compile(r"^\s*(\d{1,2})\.?\s*[-–]\s*(\d{1,2})\.\s*soruları", re.I)
 HEADER_RE = re.compile(r"^\s*\d{4}-(TYT|AYT|YDT)/(\S+)")
 SUBJECT_RANGE_RE = re.compile(r"([A-ZÇĞİÖŞÜa-zçğıöşü][\wçğıöşüÇĞİÖŞÜ \-]+?)\s*\((\d+)\s*-\s*(\d+)\)")
 
 
 def slug(code):
     return code.translate(str.maketrans("ÇĞİÖŞÜçğıöşü", "CGIOSUcgiosu")).lower()
+
+
+# Older booklets (2018–2021) print "Türkçe", "Sosyal"… in the header instead of TÜR, SOS…;
+# map the section title to one code so every year shares the same section codes.
+TITLE_CODES = [
+    ("TÜRK DİLİ VE EDEBİYATI", "TDE-SB1"),
+    ("SOSYAL BİLİMLER-2", "SB2"),
+    ("SOSYAL BİLİMLER 2", "SB2"),
+    ("TEMEL MATEMATİK", "TEM"),
+    ("TÜRKÇE", "TÜR"),
+    ("SOSYAL BİLİMLER", "SOS"),
+    ("FEN BİLİMLERİ", "FEN"),
+    ("MATEMATİK", "MAT"),
+]
+
+
+def canonical_code(title, fallback):
+    t = title.upper()
+    return next((c for k, c in TITLE_CODES if k in t), fallback)
 
 
 def is_horizontal(line):
@@ -106,6 +125,7 @@ def save_clip(page, rect, path: Path):
 def parse_answer_key(doc):
     """Returns list of (section_heading, {n: letter})."""
     sections = []
+    cancelled = []
     for page in doc:
         text = page.get_text()
         if "CEVAP" not in text.upper() and not re.search(r"^\s*1\.\s+[A-E]\s*$", text, re.M):
@@ -120,7 +140,19 @@ def parse_answer_key(doc):
             m = re.match(r"^(\d{1,2})\.\s+([A-E])$", line)
             if m and current is not None:
                 current[1][int(m.group(1))] = m.group(2)
-    return [s for s in sections if s[1]]
+            # a cancelled question ("7. İPTAL") is printed after the whole key
+            c = re.match(r"^(\d{1,2})\.\s+İPTAL$", line)
+            if c:
+                cancelled.append(int(c.group(1)))
+    sections = [s for s in sections if s[1]]
+    # give each cancelled number to the section whose key skips it (it has n-1 and n+1)
+    for n in cancelled:
+        for _, ans in sections:
+            if n not in ans and (n - 1 in ans or n + 1 in ans):
+                ans[n] = None
+                print(f"cancelled by ÖSYM: question {n}", file=sys.stderr)
+                break
+    return sections
 
 
 def main():
@@ -155,9 +187,10 @@ def main():
                 if t.endswith(("TESTİ", "TESTI")):
                     title = t
                     # title wrapped onto two lines? (e.g. "TÜRK DİLİ VE EDEBİYATI-SOSYAL" / "BİLİMLER-1 TESTİ")
-                    if i > 0 and head[i - 1][1].isupper() and not HEADER_RE.match(head[i - 1][1]):
+                    if i > 0 and (head[i - 1][1].isupper() or t in ("TESTİ", "TESTI")) and not HEADER_RE.match(head[i - 1][1]):
                         title = head[i - 1][1] + " " + t
                     sec["title"] = title
+            sec["code"] = canonical_code(sec["title"], code)
             instr = " ".join(t for r, t in lines if r.y1 < top)
             for m in SUBJECT_RANGE_RE.finditer(instr):
                 name = re.sub(r"\s+", " ", m.group(1)).strip()
@@ -211,14 +244,14 @@ def main():
 
                 if kind == "q":
                     n = val
-                    fname = f"{slug(code)}-{n:02d}.webp"
+                    fname = f"{slug(sec['code'])}-{n:02d}.webp"
                     w, h = save_clip(page, clip, out_dir / fname)
                     sec["questions"][n] = {"n": n, "img": fname, "w": w, "h": h, "page": pno + 1,
                                            "text": region_text}
                 else:
                     a, b, text = val
                     is_passage = "aşağıdaki" in text.lower()
-                    fname = f"{slug(code)}-g{a:02d}-{b:02d}.webp"
+                    fname = f"{slug(sec['code'])}-g{a:02d}-{b:02d}.webp"
                     w, h = save_clip(page, clip, out_dir / fname)
                     sec["groups"].append({"from": a, "to": b, "img": fname, "w": w, "h": h,
                                           "kind": "passage" if is_passage else "note",

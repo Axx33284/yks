@@ -112,11 +112,37 @@ export const IconBack = ({ className = 'size-6' }: P) => (
     <path d="M15 4.5 7.5 12l7.5 7.5" />
   </svg>
 )
-export const IconFlag = ({ className = 'size-5' }: P) => (
+export const IconFlag = ({ className = 'size-5', filled }: P) => (
   <svg {...s(className)}>
-    <path d="M5 21.5V4m0 0h12.5l-2 4.2 2 4.3H5" />
+    <path d="M5 21.5V4m0 0h12.5l-2 4.2 2 4.3H5" fill={filled ? 'currentColor' : 'none'} />
   </svg>
 )
+export const IconReport = ({ className = 'size-5' }: P) => (
+  <svg {...s(className)}>
+    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z" />
+    <path d="M12 6.8v4.2M12 13.4v.1" />
+  </svg>
+)
+export const IconVideo = ({ className = 'size-5' }: P) => (
+  <svg {...s(className)}>
+    <rect x="2.8" y="5" width="18.4" height="14" rx="3.5" />
+    <path d="m10 9 5 3-5 3z" fill="currentColor" />
+  </svg>
+)
+export const IconBank = ({ className, filled }: P) =>
+  filled ? (
+    <svg {...s(className)} fill="currentColor" stroke="none">
+      <rect x="3" y="3" width="5" height="18" rx="1.5" />
+      <rect x="9.5" y="3" width="5" height="18" rx="1.5" />
+      <path d="M16.3 4.6a1.5 1.5 0 0 1 1.9-1l1.2.4a1.5 1.5 0 0 1 1 1.9l-4.4 14.6a1.5 1.5 0 0 1-1.9 1l-.2-.1z" />
+    </svg>
+  ) : (
+    <svg {...s(className)}>
+      <rect x="3.5" y="3.5" width="4.5" height="17" rx="1.2" />
+      <rect x="10" y="3.5" width="4.5" height="17" rx="1.2" />
+      <path d="m16.8 4.6 3.2 1-4.8 15.2-.6-.2" />
+    </svg>
+  )
 export const IconDownload = ({ className = 'size-5' }: P) => (
   <svg {...s(className)}>
     <path d="M12 3.5v11.5m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15" />

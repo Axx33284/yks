@@ -1,0 +1,1270 @@
+{
+ "id": "2018-tyt",
+ "type": "TYT",
+ "year": 2018,
+ "source": "ÖSYM",
+ "durationMin": 165,
+ "sections": [
+  {
+   "code": "TÜR",
+   "title": "TÜRKÇE TESTİ",
+   "groups": [
+    {
+     "from": 35,
+     "to": 36,
+     "img": "tur-g35-36.webp",
+     "w": 718,
+     "h": 585,
+     "kind": "passage",
+     "text": "35. - 36. soruları aşağıdaki parçaya göre cevaplayınız.\nGelenek ve inançlarımızda servi ağacı, insanın doğumdan ölüme kadar var olma çabasının bir sembolü olarak görülmüştür. Mevsimlerin zorlu şartlarına rağmen yeşilliğini hiç kaybetmemesi ve dayanıklı olması ile serviler, hayatı tasvir etmektedir. Gövdesi semaya dik bir şekilde uzandığı için de servinin doğruluğu temsil ettiğine inanılmaktadır. Onunla ilgili başka bir inanış da insana iyi şans getirdiği ve onu koruduğudur. Ayrıca serviler, eski Türk kültüründe bolluk ve bereketi simgeleyen \"hayat ağacı\" olarak da nitelendirilmiştir. Ağacın mevsim şartlarına rağmen hep yeşil kalması ise ölümsüzlüğü simgeler. Aynı zamanda minareyi andıran servi, Osmanlı kültüründe de hayat ağacına benzetilmiş ve dallarına konmuş kuşların, hayatın içindeki canlıları temsil ettiği düşünülmüştür."
+    },
+    {
+     "from": 37,
+     "to": 38,
+     "img": "tur-g37-38.webp",
+     "w": 718,
+     "h": 585,
+     "kind": "passage",
+     "text": "37. - 38. soruları aşağıdaki parçaya göre cevaplayınız.\nEskiden güvenlik şirketleri, piyasadan ikinci el bilgisayar ve sabit diskleri toplar, bunlardan kurtardığı verilere ilişkin de raporlar yayımlardı. Bu raporlar bize “Siz bilgisayarınızdan özel bilgileri sildiğinizi sanıyorsunuz ama bu işi düzgün yapmazsanız sildiklerinize başkaları kolaylıkla ulaşabilir.” mesajını verirdi. Geçtiğimiz aylarda bir güvenlik şirketi, benzer konuda yeni bir çalışmayı akıllı cep telefonlarıyla gerçekleştirdi. Şirket, kullanılmış 20 telefonu piyasadan toplayarak veri kurtarma prosedürlerini uyguladı ve telefonlardan çıkan verileri değerlendirdi. Bu uygulamadan elde edilen sonuçlar şaşırtıcıydı. Şirket sadece 20 telefondan; yaklaşık 40 bin fotoğraf, 1000 İnternet arama geçmişi, 750 e-posta ve kısa mesaj hatta bir adet onaylanmış kredi kartı bilgisine ulaşıldığını raporladı."
+    },
+    {
+     "from": 39,
+     "to": 40,
+     "img": "tur-g39-40.webp",
+     "w": 718,
+     "h": 700,
+     "kind": "passage",
+     "text": "39. - 40. soruları aşağıdaki parçaya göre cevaplayınız.\n1815 yılının nisan ayında Endonezya’daki Tambora Yanardağı’nda büyük bir patlama oldu. Yanardağın yakınındaki yerleşim bölgeleri volkanik külle kaplandı, atmosfere milyonlarca ton toz ve volkanik kül karıştı. Yanardağdan çıkan gazlar yoğunlaşarak aeorsol bulutları oluşturdu. Bu bulutlar yeryüzünün soğumasına neden oldu. Küresel sıcaklık düştü, iklimler geçici olarak değişti. 1816 yılında Kuzey Yarım Küre'nin büyük bölümünde sıcak bir yaz mevsimi yaşanmadı. Avrupa ve Kuzey Amerika’da soğuk havanın ekinleri tahrip etmesiyle başlayan kıtlık nedeniyle salgın hastalıklar baş gösterdi. Yeryüzündeki etkileri zamanla azalsa da patlama, edebiyat ve sanat dünyası üzerinde kalıcı izler bıraktı. Patlamanın edebiyat dünyasına kazandırdığı eserlerin başında ise Frankenstein adlı roman geliyordu. 1816 yazında İngiliz yazar Mary Shelley, bu doğa olayı yüzünden günlerce kapalı alanda yaşamak zorunda kaldı ve 1818’de yayımlanan ünlü korku romanını işte bu günlerde kaleme aldı."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "img": "tur-01.webp",
+     "w": 718,
+     "h": 383,
+     "page": 3,
+     "text": "Arkeogenetik, insanlığa dair geçmişi moleküler genetik teknikler ---- araştıran bir bilim dalı olarak tanımlanabilir. Bazı temel konular üzerindeki çalışmalar henüz sürmekteyse de hızla ---- bir bilim dalı hâline gelmiştir. Bu parçada boş bırakılan yerlere aşağıdakilerden hangisi sırasıyla getirilmelidir?\nA) yoluyla - değişken B) sayesinde - benimsenen\nC) deneyerek - bilinen D) geliştirerek - sevilen\nE) kullanarak - gelişen",
+     "answer": "E"
+    },
+    {
+     "n": 2,
+     "img": "tur-02.webp",
+     "w": 718,
+     "h": 719,
+     "page": 3,
+     "text": "Yüksel Pazarkaya, ülkemizde eşine az rastlanan I (ender görülen) bir titizlikle, Rainer Maria Rilke'nin\ntüm şiirlerini toplam on iki kitap hâlinde dilimize\nkazandırdı. Bu külliyat (toplu eserler), Rilke'nin II yazın çalışmalarını içeren Kâmuran Şipal çevirileriyle\nbirlikte değerlendirildiğinde (aynı kitapta toplandığında) III önemli bir kazanım niteliğinde. Çeviri eylemi,\nçoğu kez (genellikle), farklı kültürler arasında IV köprü kurmakla (bağ oluşturmakla) kalmıyor, V yeni imgesel yorumların kapısını da aralayabiliyor. Bu parçadaki numaralanmış sözlerden hangisinin anlamı parantez ( ) içinde verilen açıklamayla uyuşmamaktadır?\nA) I B) II C) III D) IV E) V",
+     "answer": "C"
+    },
+    {
+     "n": 3,
+     "img": "tur-03.webp",
+     "w": 743,
+     "h": 730,
+     "page": 3,
+     "text": "(I) Her atasözü bir genel kural, bir ilke niteliği taşır. (II) Bazı atasözleri sosyal ilişkiler üzerine görüş bildirir. (III) Bazı atasözleri ise uzun gözlemlere dayanarak doğa olaylarının gündelik yaşam üzerindeki etkilerini anlatır. (IV) Tecrübelere veya mantığa dayanarak doğrudan doğruya öğüt veren atasözleri de vardır. (V) İki yargı taşıyan atasözlerinde ise yargılar arasında benzetme ilgisinden ziyade iki yargının birbirini tamamladığı veya birbirine karşıt olduğu görülür. (VI) Bir de genelin aksine temsilî ve mecazi anlatıma sahip olmayan atasözlerimiz vardır. Bu parçada numaralanmış cümlelerdeki açıklamalara aşağıdaki atasözlerinden hangisi örnek olarak gösterilemez?\nA) II. cümle: Komşu komşunun külüne muhtaçtır.\nB) III. cümle: Mart kapıdan baktırır, kazma kürek yaktırır.\nC) IV. cümle: Çirkefe taş atma, üstüne sıçrar.\nD) V. cümle: Var evi kerem evi, yok evi verem evi.\nE) VI. cümle: Besle kargayı oysun gözünü.",
+     "answer": "E"
+    },
+    {
+     "n": 4,
+     "img": "tur-04.webp",
+     "w": 743,
+     "h": 671,
+     "page": 3,
+     "text": "Aşağıdaki yargılardan hangisi kişisel düşünce içermemektedir?\nA) Engin denizlerde, dünyanın gürültüsünden patırtısından uzak, düşsel bir adanın şiiriyle büyülenmemiş insan sayısı azımsanamayacak kadar çoktur.\nB) İnsanoğlu yüzyıllardır mutluluk, dirlik, düzenlik, ölümsüzlük yönündeki özlemlerini çoğunlukla uzak bir ada görüntüsüyle dile getirmeyi seçmiştir.\nC) Kendini ıssız bir adada en çetin güçlüklerle karşı karşıya düşünen, parklarda Robinsonculuk oynayan çocuklar bugün de var.\nD) Bir edebiyat yapıtında anlatılan olayın yeri olarak değerlendirilen ada, yalnızlığın sembolü olmasıyla coğrafyacının veya haritacının adasından farklıdır.\nE) Coğrafyacı açısından ada; konumu, yüzey şekilleri, yüz ölçümü, nüfusu ve iklimi incelenecek her yanı suyla çevrili bir kara parçasıdır.",
+     "answer": "E"
+    },
+    {
+     "n": 5,
+     "img": "tur-05.webp",
+     "w": 718,
+     "h": 670,
+     "page": 4,
+     "text": "I. Yazar, eserlerinde gelenekle arasına bir mesafe koymaktansa bu birikime, yaşadığı döneme özgü bir pencereden bakmayı tercih ediyor.\nII. Yazarın hiçbir edebiyat geleneğine bağlanmayışı, onu çağdaşı yazarlardan ayıran önemli bir özellik olarak ön plana çıkıyor.\nIII. Yazar, bu kitabıyla kendinden önce üretilen eserleri okumanın bir özgünlük sorununa yol açmayacağını herkese kanıtlıyor.\nIV. Yazar, tarihin kendisine aktardığı seslere kulak tıkamıyor ancak onları kendi döneminin gerçekliğinin süzgecinden geçiriyor.\nV. Yazarın kendi olma sorununu tartıştığı bu kitapta, yüzünün düne değil yarına dönük olduğu açık bir biçimde gözlemlenebiliyor. Yukarıdaki numaralanmış cümlelerden hangileri anlamca birbirine en yakındır?\nA) I ve III B) I ve IV C) II ve IV\nD) III ve V E) IV ve V",
+     "answer": "B"
+    },
+    {
+     "n": 6,
+     "img": "tur-06.webp",
+     "w": 743,
+     "h": 1156,
+     "page": 4,
+     "text": " Davies, eğitimi bireyleri kapasitelerine göre farklı statülere yerleştiren bir sistem olarak değerlendirmektedir.  Toplumsal tabakalaşmayı temel alarak en yeteneklilerin en önemli mesleklerle ödüllendirilmesi gerektiğine inananlar, bu görüşe destek vermişlerdir. Bu iki cümlede ifade edilenlerin anlamca doğru bir biçimde birleştirilmiş hâli aşağıdakilerden hangisidir?\nA) Davies, eğitimin tanımını yaparken, farklı yeteneklere sahip olan kişilerin buna bağlı olarak farklı mesleklere yerleştirilmesi gerektiğini ve bunun da toplumsal tabakalaşmanın gereği olduğunu savunmuştur.\nB) Toplumsal tabakalaşma temelinde en yetenekli insanların en önemli meslekleri elde etmesi gerektiğini düşünen kişiler; Davies’in, eğitimin bireyleri kapasitelerine bağlı olarak farklı statülere yerleştiren bir sistem olduğu düşüncesini desteklemişlerdir.\nC) Meslek seçiminde eğitimin belirleyici olması gerektiğini vurgulayan Davies ile toplumsal tabakalaşmayı esas alıp yetenekli kişilerin statüsü yüksek mesleklere yerleşmesi gerektiğini savunanların görüşleri örtüşmektedir.\nD) En yetenekli insanları en iyi mesleklere yönlendirmenin gerekli olduğunun ve bunun eğitimle sağlanacağının altını çizen Davies, bu konudaki tanımlarını toplumsal tabakalaşmayı savunanların görüşleriyle desteklemektedir.\nE) Toplumun meslekler açısından tabakalaşmasının, yani en yeteneklilerin en önemli mesleklere sahip olmasının toplumsal bir gerçeklik olduğunu belirten Davies’in eğitim tabakalaşma ilişkisine dayanan bu düşüncesi, geniş kitleler tarafından desteklenmiştir.",
+     "answer": "B"
+    },
+    {
+     "n": 7,
+     "img": "tur-07.webp",
+     "w": 718,
+     "h": 632,
+     "page": 5,
+     "text": "Ben, sisi zihnin bazı hâllerine benzetirim. Sis içindeyken I sanki başka bir dünyada, başka bir nizam içinde\noynayan muhayyilem, beni daima şaşırtır. Kimi zaman II temel karakterler üzerinde kalıp ayrıntılardan III uzaklaşmanın mutluluğunu yaşarım. Kimi zaman da\nzihnim ayrıntılara dalıp çevreyi kolaçan etmeye başlar. IV Birkaç gündür İstanbul’un üstünü bütünüyle örten sis de\nzihnim gibi oyunlar oynuyor ve görülen, işitilen her şeyi V farklı bir şekle sokuyor. Bu parçadaki altı çizili sözcüklerin hangisinde ünlü düşmesi yoktur?\nA) I B) II C) III D) IV E) V",
+     "answer": "E"
+    },
+    {
+     "n": 8,
+     "img": "tur-08.webp",
+     "w": 718,
+     "h": 671,
+     "page": 5,
+     "text": "Gelecekteki bilişsel sistemlerin çevreyle etkileşim I hâlinde olması bekleniyor. Canlı organizmaların\nsinir sistemlerinden esinlenerek geliştirilen bu II mekanizmaların en önemli özelliği, klasik işlemcilerin III aksine hafıza ve işlemci birimlerinin bir arada olmasıdır.\nİnsan beynine benzer biçimde çalışan elektronik cihazlar IV henüz tasarlanmamış olsa da yakın zamanda bu konuda\nönemli gelişmeler yaşanması bekleniyor. V Bu parçada numaralanmış sözcüklerden hangileri isim kökünden türemiştir?\nA) I ve II B) I ve III C) II ve IV\nD) III ve V E) IV ve V",
+     "answer": "D"
+    },
+    {
+     "n": 9,
+     "img": "tur-09.webp",
+     "w": 743,
+     "h": 443,
+     "page": 5,
+     "text": "Sırf kendi için okuyan, gezen, eğlenen bir aydın kendini yaşarken öldürmüyor mu? Bu cümledeki ögelerin doğru sıralanışı aşağıdakilerden hangisinde verilmiştir?\nA) Belirtisiz nesne - özne - zarf tümleci - yüklem\nB) Zarf tümleci - belirtili nesne - yüklem\nC) Özne - belirtili nesne - zarf tümleci - yüklem\nD) Özne - zarf tümleci - yüklem\nE) Belirtisiz nesne - zarf tümleci - yüklem",
+     "answer": "C"
+    },
+    {
+     "n": 10,
+     "img": "tur-10.webp",
+     "w": 743,
+     "h": 944,
+     "page": 5,
+     "text": "Cümledeki sözcüklerin arasına yerli yersiz, sıfat yerleştirmenin edebiyat metninin bir özelliği olduğunu sanan “yazar adayları” var. Bence yazmayla ilgili en temel yanlışlardan biridir bu. Yakın anlamlı sıfatların işlevsiz olarak kullanıldığı cümleler, dikiş izlerini belli eden bir elbiseye benziyor. Böyle olunca okur, bir bütün olarak kumaşı değil dikiş izlerini görüyor. Aşağıdakilerden hangisi bu parçada eleştirilen bakış açısıyla yazılmıştır?\nA) Günler, kuvvetli bir rüzgârın sürüklediği beyaz bulut kümecikleri gibi birbiri ardına geçip gidiyordu ve biz bunların sonunda muhakkak bir fırtına kopacağını seziyorduk.\nB) Sonbahar; yemişleri, bulutları, güneşi, maviliği ve yeşili ile insana şiir, edebiyat, musiki ve mesut insanlarla dolu bir dünya düşündürüyor.\nC) Yağışlı, donuk ve karlı bir kış akşamının karanlığında başlayan o derin yalnızlığım giderek artıyor; bu koyu kimsesizliğim beni, aydınlık ve ışıklı bir sabaha uzanmaktan men ediyor.\nD) O haftayı ve ondan sonra geleni, sadece onu düşünerek geçirdim; belki rastlarım ümidiyle birkaç defa Boğaziçi’ne gittim, Emirgân’da, Kandilli’de ve şurada burada dolaştım.\nE) Çardaklardaki yapraklar, kırmızının en son hâline doğru ağır ağır, kızara kızara kırmızının renk oyunları içinde düşmeden evvel sallanıp durdular.",
+     "answer": "C"
+    },
+    {
+     "n": 11,
+     "img": "tur-11.webp",
+     "w": 718,
+     "h": 436,
+     "page": 6,
+     "text": "Sosyalleşme süreci; gittikçe yoğunlaşan kontrol, yön I verme ve biçimlendirme etkisiyle doğal bir varlık olan II insanı; uygar, kanunlara saygılı, diğer insanların hak ve III sorumluluklarını hesaba katan, kendinden emin, sakin, IV mutlu, mesleki yeterliğe sahip bireyler hâline getirir. V Bu parçada altı çizili sözcüklerden hangisi yapım eki almamıştır?\nA) I B) II C) III D) IV E) V",
+     "answer": "D"
+    },
+    {
+     "n": 12,
+     "img": "tur-12.webp",
+     "w": 718,
+     "h": 352,
+     "page": 6,
+     "text": "Toprakla uğraşanları maddi açıdan desteklemek ülkemizin kalkınmasına önemli ölçüde katkı sağlayacaktır. Bu cümlenin öznesi, aşağıdaki sözcük gruplarının hangisinden oluşmuştur?\nA) Sıfat tamlaması B) İsim tamlaması\nC) İsim-fiil grubu D) Zarf-fiil grubu\nE) Sıfat-fiil grubu",
+     "answer": "C"
+    },
+    {
+     "n": 13,
+     "img": "tur-13.webp",
+     "w": 718,
+     "h": 520,
+     "page": 6,
+     "text": "(I) Tıpkı insanlar gibi şehirlerin de bir yazgısı, bir ömrü, doğumu ve ölümü vardır. (II) Zamanın karanlık katmanları arasından günümüze ulaşan antik şehirler; farklı dönemlerin, kültürlerin, inançların ve yaşama biçimlerinin tanıklığını yaparlar. (III) Bu nedenle şehirler, uygarlıkların kendi öykülerini yazdıkları bir kitap gibidir. (IV) Onların sayfaları arasında, mazinin acı tatlı anıları gömülüdür ve bunların pek azı tarihin açık sayfalarına yansımıştır. (V) Herhangi bir antik kentin sokaklarını dolaştığınızda, bu kentin tanıtım broşürlerinde yazılandan çok daha fazlasını göreceksiniz. Bu parçada numaralanmış cümlelerin hangilerinde fiilimsi yoktur?\nA) I ve III B) I ve IV C) II ve III\nD) II ve V E) IV ve V",
+     "answer": "B"
+    },
+    {
+     "n": 14,
+     "img": "tur-14.webp",
+     "w": 743,
+     "h": 685,
+     "page": 6,
+     "text": "Körlük, Nobel ödüllü yazar Jose Saramago’nun 1995 yılında yayımlanmış romanıdır. Okuyucu, bu kitapta kahramanları; adıyla değil, onları tanıtan ifadelerle görür. Yazar her birini “doktor, doktorun karısı, hırsız, koyu renk gözlüklü genç kız” gibi çeşitli sıfatlarla adlandırır. Kahramanların diyaloglarını da anlatıcının sesine yedirerek metni uzun bir monoloğa dönüştürür. Okur bu durum karşısında romanı takip etmekte güçlük çeker ve kendini âdeta bir labirentin içinde bulur. Ayrıca Saramago, roman boyunca nokta ve virgül dışında noktalama işareti kullanmaz. Bu da metnin bütüncüllüğüne katkıda bulunan bir başka yöntemdir. Bu parçadaki altı çizili ifadeyle\nI. Eserde kişilerin, özellikleriyle anımsatılması\nII. Birden fazla teknikten yararlanılmış olması\nIII. Olayların karmaşık bir şekilde aktarılması durumlarından hangilerine gönderme yapılmamıştır?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) II ve III",
+     "answer": "E"
+    },
+    {
+     "n": 15,
+     "img": "tur-15.webp",
+     "w": 743,
+     "h": 436,
+     "page": 6,
+     "text": "(I) Kişiye odaklı söyleşilerde amaç; soru sorulan kişinin yaşamını, yaptıklarını veya fikirlerini gündeme getirmektir. (II) Bu tür söyleşilerin öznesi, toplumda merak uyandıran ünlü şahsiyetler olabilir. (III) Örneğin sporcular, sanatçılar ve politikacılar bu söyleşilerde sıklıkla yer alır. (IV) Kimi zamanda tanınmamış ancak yaşamı ve yaptıklarıyla dikkatleri çekmiş kişiler seçilir. (V) Sorular aracılığıyla onların iç dünyalarında neler yaşadıkları okura aktarılmak istenir. Bu parçada numaralanmış cümlelerin hangisinde “de” bağlacının yazımıyla ilgili bir yanlışlık yapılmıştır?\nA) I B) II C) III D) IV E) V",
+     "answer": "D"
+    },
+    {
+     "n": 16,
+     "img": "tur-16.webp",
+     "w": 718,
+     "h": 505,
+     "page": 7,
+     "text": "Aşağıdakilerin hangisinde nesne, sadece isim tamlamasından oluşmuştur?\nA) Uzunca bir süre trenin penceresinden ağaçlarla kaplı köyleri seyretti.\nB) Büyükbabam, ailenin en küçüğüne en güzel odayı vermişti.\nC) Bunca yılın ardından sokak satıcılarının seslerini hâlâ özlüyorum.\nD) Geçmiş günlerin özlemi içimde her gün biraz daha büyüyordu.\nE) Emekliye ayrılınca evinin bahçesi âdeta sığınağı olmuştu.",
+     "answer": "C"
+    },
+    {
+     "n": 17,
+     "img": "tur-17.webp",
+     "w": 718,
+     "h": 601,
+     "page": 7,
+     "text": "“Birleşik sözcüğü oluşturan sözcüklerden biri veya her ikisi birleşme sırasında anlam değişmesine uğramışsa sözcük bitişik yazılır.” Aşağıdaki cümlelerin hangisinde bu kurala uyulmadığı için bir yazım yanlışı yapılmıştır?\nA) Adını şarkılarda duyduğumuz yalıçapkını, adalarda yaşayan bir kuş türüdür.\nB) Yemekten sonra tatlı olarak birer porsiyon bülbülyuvası siparişi verdik.\nC) Doğum günüm için annem bana camgöbeği renginde bir kazak örmüş.\nD) Pek çok kişinin sandığının aksine denizyılanı nehirlerde de yaşayabilir.\nE) Yazar bu öyküsünde semt pazarlarındaki ayaküstü sohbetlere önemli bir yer ayırmış.",
+     "answer": "D"
+    },
+    {
+     "n": 18,
+     "img": "tur-18.webp",
+     "w": 743,
+     "h": 469,
+     "page": 7,
+     "text": "Annesi şaşırarak şöyle dedi ( ) “Ne var ( ) neyi düşünüyorsun?” Şen şakrak kızının yüzündeki durgunluğa bir anlam verememişti ( ) “Bez bebeğimi, dedemin aldığı bisikleti, kırmızı uçurtmamı, parlak ayakkabılarımı ( ) Aslında ne kadar güzelmiş benim çocukluğum ( ) değil mi anne?” Bu parçada parantezle ( ) belirtilen yerlere, aşağıdaki noktalama işaretlerinden hangisi sırasıyla getirilmelidir?\nA) (:) (;) (.) (...) (,) B) (!) (,) (:) (.) (,)\nC) (!) (;) (...) (.) (;) D) (:) (,) (.) (...) (,)\nE) (,) (?) (:) (.) (!)",
+     "answer": "D"
+    },
+    {
+     "n": 19,
+     "img": "tur-19.webp",
+     "w": 743,
+     "h": 495,
+     "page": 7,
+     "text": "Aşağıdaki cümlelerin hangisinde kesme işaretinin kullanımıyla ilgili bir yanlışlık yapılmıştır?\nA) Pamukkale travertenleri, Denizli’mizin önde gelen turistik değerlerindendir.\nB) Bu yasa tasarısı Bakanlar Kurulu’nda uzun uzun tartışıldı.\nC) Ferhunde Hanım’dan gelen son mektubu ailecek sevinç içinde okuduk.\nD) Üniversitemizde tek ders sınavlarının 30 Haziran’da yapılacağı açıklandı.\nE) TDK'nin bir görevi de geçmişte yazılmış eserleri günümüze kazandırmaktır.",
+     "answer": "B"
+    },
+    {
+     "n": 20,
+     "img": "tur-20.webp",
+     "w": 718,
+     "h": 494,
+     "page": 8,
+     "text": "Bakmayın sahilinin dolguyla denizden yükseltilmiş olmasına; denizin içinden çıkıp içeri doğru yılan misali kıvrılan yokuşun ta Galata Kulesi’nin gölgesine kadar uzandığı bir semt Tophane. Ana sokakları bayır, ara sokakları çıkmaz. Bu nedenledir ki adımlar hafif hafif, ağır ağır atılır burada. Sanki semti derinlemesine hissettirmek ve geçmişi teneffüs ettirmek için yukarı doğru uzadıkça uzar yol. Bu parçanın anlatımında aşağıdakilerden hangisi yoktur?\nA) Karşılaştırma B) Benzetme\nC) İkileme D) Niteleme\nE) Mecazlı söyleyiş",
+     "answer": "A"
+    },
+    {
+     "n": 21,
+     "img": "tur-21.webp",
+     "w": 718,
+     "h": 436,
+     "page": 8,
+     "text": "(I) Eski çağlardan beri ticareti yapılan inci, bugün de yaygın bir şekilde alınıp satılmaktadır. (II) İnciyi oluşturabilen en tipik deniz hayvanının istiridye olduğu bilinmektedir. (III) Bu su canlısı, içine girip yerleşen kum tanecikleri veya larvalara karşı kendini korumak için sedef adı verilen sıvı bir madde salgılamaktadır. (IV) Sedef bir yandan salgılanıp çoğalırken diğer yandan istiridyenin içine yerleşen maddeyi kaplayarak incinin oluşmasını sağlamaktadır. (V) İncinin büyüklüğü, şekli, parlaklığı ve rengi de bu süreçte oluşmaktadır. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?\nA) I B) II C) III D) IV E) V",
+     "answer": "A"
+    },
+    {
+     "n": 22,
+     "img": "tur-22.webp",
+     "w": 743,
+     "h": 578,
+     "page": 8,
+     "text": "(I) Çoğumuz düşünmeyen bir dünyada yaşıyor olmaktan yakınıyoruz. (II) İnsanların büyük bir bölümü en az düşünceyle bütün bir yaşamı omuzlamak gibi bir kolaycılığı benimsiyor. (III) Hatta kimileri düşünceyle alay ederken kimileri gerçekten düşündüklerini sanıyorlar. (IV) Büyük çoğunluğunu düşünmeyenlerin oluşturduğu ve düşünmenin lüks sayıldığı bir dünyada her şeye karşın düşünen insanı “gerçek insan” diye tanımlamak gerekir. (V) Düşünmek; insana, insan yaşamına bütünsel bir bakışla bakmaktır. (VI) Düşünce alanımızı daralttığımız zaman dünyaya yeterince yerleştiğimizi söyleyemeyiz. (VII) Düşünmek, dünyaya bir veya birkaç açıdan değil bütün açılardan bakmayı bilmekle olur. Bu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?\nA) II B) III C) IV D) V E) VI",
+     "answer": "D"
+    },
+    {
+     "n": 23,
+     "img": "tur-23.webp",
+     "w": 743,
+     "h": 749,
+     "page": 8,
+     "text": "Bir anaokulundaki çocukların ebeveynleri, bazen işleri nedeniyle çocuklarını okulun kapanma saatinden sonra almaya gider. Böyle zamanlarda okul personelinden bazıları çocuklarla birlikte beklemek zorunda kalır. Bu durum birtakım sorunlara yol açar. Yöneticiler de çözüm olarak geciken ebeveynlere bir yaptırım uygulamaya karar verir. Ancak bir süre sonra ailelerin daha çok gecikmeye başladığı görülür. Çünkü aileler artık cezalarını çektikleri için kendilerini rahat hisseder. Diğer bir deyişle ----.\nI. daha önce yaşadıkları mahcubiyet duygusundan uzaklaşarak kendilerini haklı gördükleri bir konuma gelirler\nII. okulda bekleyen çocukların aileleri davranışlarıyla cezalardan hoşnut olmadıklarını gösterirler\nIII. yöneticiler uyguladıkları yöntemle asıl cezayı ailelere değil, okul personeline verdiklerini fark ederler Bu parçanın sonuna düşüncenin akışına göre yukarıdakilerden hangileri getirilebilir?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) II ve III",
+     "answer": "A"
+    },
+    {
+     "n": 24,
+     "img": "tur-24.webp",
+     "w": 718,
+     "h": 888,
+     "page": 9,
+     "text": "Soyut matematik problemleri Heisenberg’i büyülemekteydi. Kanıtlamaya çalışıp da başarılı olamadığı Fermat’ın son teoremi de bunlar arasındaydı. O sıralarda bir arkadaşı ona Einstein’ın görelilik kuramı üzerine yazılmış bir kitap verdi. Heisenberg, kitap üzerinde çalışarak kuramda kullanılan ve “Lorentz dönüşümleri” adı verilen özel matematiksel araçları anlamak için epey çaba sarf etti. Yine de fiziği o sırada meslek olarak düşünmüyordu. Onu büyüleyen fiziğin arkasındaki matematikti. Bu ilgisi ileride onun bir fizikçi olarak düşünüşünü de etkileyecek ve ona olanaksız görünen problemleri çözmede Einstein gibi ileri düzeyde matematik kullanma ayrıcalığı tanıyacaktı. Bu parçadan Heisenberg ile ilgili olarak aşağıdaki yargıların hangisine ulaşılabilir?\nA) Einstein’ın görelilik kuramını geliştirmesine çalışmalarıyla katkıda bulunmuştur.\nB) Fizik alanında başarılı olmak amacıyla ileri matematik çalışmaları yapmıştır.\nC) Fizik alanında çalışmış olmasına rağmen daha çok soyut matematikle ilgilenmiştir.\nD) Adını duyurmasında Fermat’ın teoremi üzerine yaptığı eleştirilerin payı olmuştur.\nE) Einstein’ın görelilik kuramı üzerinde çalışması, saygın bir fizikçi olmasını sağlamıştır.",
+     "answer": "C"
+    },
+    {
+     "n": 25,
+     "img": "tur-25.webp",
+     "w": 743,
+     "h": 710,
+     "page": 9,
+     "text": "Edebiyat ürünlerini kültür tarihinin deposu sayan anlayış üzerine düşünürken tarih ve edebiyat araştırmacılarının durumunu tartışmak gerekir. Aslında her iki yaratıcı çabanın da kazı alanı ortaktır ve edebî metnin sunduğu geçmişe ait bulgular üzerinde edebiyatçı da tarihçi de farklı yöntemlerle çalışarak ortak bir noktada buluşabilir. Ancak aralarında temel bir fark vardır. Edebiyatçının kazı çalışmaları, yönünü geleceğe de çevirebilirken tarihçinin bakışı geçmişle çerçevelenmiştir. Bu parçaya göre edebiyat ve tarih araştırmacıları ile ilgili olarak\nI. Kaynakları ortak olsa da yaklaşım ve yöntemleri arasında belirgin farklılıklar vardır.\nII. İnsan ve toplumun bugünü ve geleceğine dair genel çıkarımlarda bulunurlar.\nIII. Üzerinde çalıştıkları kültür malzemesini değiştirmeyi amaçlarlar. yargılarından hangilerine ulaşılabilir?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) II ve III",
+     "answer": "A"
+    },
+    {
+     "n": 26,
+     "img": "tur-26.webp",
+     "w": 743,
+     "h": 771,
+     "page": 9,
+     "text": "Son yıllarda yapılan araştırmalar, bugüne kadar koleksiyonculuk veya hobi olarak tanımlanan davranışın istifleme bağımlılığı olarak adlandırılan bir tür hastalık olabileceğini gösteriyor. Yıllardır biriktirilen bir yığın eşyanın içinden hangilerinin kalıp hangilerinin gideceğine karar verme anında kişiler, büyük ihtimalle hastalıklarıyla ilk kez yüzleşiyorlar. Küçücük ve işine hiç yaramayan/yaramayacak bir şeyi bile gözden çıkarmak, istifçilerde derin travmatik üzüntüler yaratabiliyor. Bu parçada istifleme bağımlılığıyla ilgili olarak aşağıdakilerden hangisine değinilmiştir?\nA) Yakın bir geçmişte yapılan araştırmalarla tedavisi bulunmuş bir hastalık olduğuna\nB) Kişinin, yakın çevresinin uyarılarını dikkate alarak bu bağımlılıktan kurtulabileceğine\nC) Hastaların, eşyalara duydukları bağlılığı psikolojik bir rahatsızlık olarak kabul ettiklerine\nD) Tedavi sürecinde, depresyona neden olabilecek müdahalelerden kaçınmak gerektiğine\nE) Eşyalarından ayrılma durumuyla karşı karşıya kaldıklarında bağımlı kişilerin verdiği tepkiye",
+     "answer": "E"
+    },
+    {
+     "n": 27,
+     "img": "tur-27.webp",
+     "w": 718,
+     "h": 717,
+     "page": 10,
+     "text": "Başından beri biliyordum ki şu veya bu çevreden, şu veya bu sayıda insanın iyi ve sevimli bulduğu şiirler yazmak mümkündü. Böyle bir yolu seçtikten sonra, geçerli ortalamayı fark etmek ve o normlara uygun olanı üretmeyi sürdürmek de gerekiyordu. Ama böylesi bir yol, toplumun beğenilerinin sürekli değişmesi yüzünden beni kendime yabancılaşma batağına götürürdü. Aşağıdakilerden hangisi bu sözleri söyleyen bir şairin düşüncesi olabilir?\nA) Toplumdaki eğilimleri izlemek şairlerin üretkenliğini yitirmesine neden olur.\nB) Bir şair beğenilmek için ortalamanın üstünde ürünler ortaya koymalıdır.\nC) Geniş okur kitlelerinin bir şairi takdir etmesi onun sanatı adına kötüye işarettir.\nD) Şiirin kurallarına sıkı sıkıya uymamak şairin popülaritesini olumsuz etkiler.\nE) Bir şairi özgün ve özel kılan, popüler olanı tercih etmiyor olmasıdır.",
+     "answer": "E"
+    },
+    {
+     "n": 28,
+     "img": "tur-28.webp",
+     "w": 718,
+     "h": 828,
+     "page": 10,
+     "text": "İsviçre’de son dönemlerde uyku üzerine yapılan bir araştırmada uyku sorunu olmayan 12 sağlıklı erkek, iki hafta arayla karanlık bir odada öğleden sonra 45 dakikalık uykuya yatırılmıştır. İlk seferde sabit, ikincisinde ise hafifçe sallanan bir yatakta uyumaları sağlanarak, çalışmaya katılan kişilerin beyinlerinin elektriksel etkinliği EEG yöntemi ile ölçülmüştür. Araştırma sonucunda ise sallanarak uyuyanların hafif uyku (N1) ve derin uyku (N2) aşamalarına daha çabuk geçtikleri, derin uykuda daha uzun süre kaldıkları saptanmıştır. Bu parçada sözü edilen araştırmanın amacı aşağıdakilerden hangisidir?\nA) Gündüz uykusunun sağlık üzerindeki etkilerini gözlemlemek\nB) Uyku düzeni konusunda erkekler arasındaki farklılıkları belirlemek\nC) Uyku rahatsızlıklarının uyku süresi ile ilişkisini ortaya koymak\nD) Cinsiyet faktörünün uyku süresi üzerindeki etkisini tespit etmek\nE) Uykuya dalmak ile sallanmak arasındaki ilişkiyi incelemek",
+     "answer": "E"
+    },
+    {
+     "n": 29,
+     "img": "tur-29.webp",
+     "w": 743,
+     "h": 859,
+     "page": 10,
+     "text": "Zaman zaman susuzlukla karşı karşıya kalan büyük kentlerin asıl sorunu su kaynağı sıkıntısı değil, eldeki suyun kalitesinin düşmesidir. Diğer bir deyişle kentte sınırsız su kaynağı bulunsa da susuzluk yaşanabilir. Bunun en büyük nedeni ise kirlenmedir. İçme suyu kaynaklarının kirlilik derecesi belli bir düzeyi aştıktan sonra en gelişmiş arıtma tesisleri bile bu kaynakları temizlemede yetersiz kalır. Bu sebeple susuzluk sorununun çözümü için yeni su kaynaklarının aranmasından çok baraj havzalarının daha iyi korunması, atıkların ayrıştırılarak yeniden kullanılması, çöplerin kontrol tesislerinde toplanması gibi uygulamalara gidilmesi gerekir. Bu parçadan aşağıdakilerin hangisine ulaşılabilir?\nA) Çöp ve atıkların dönüştürülmesindeki başarısızlığın su kaynaklarını azalttığına\nB) Baraj havzalarındaki yetersizliğin günümüz kentlerinin öncelikli sorunu olduğuna\nC) Su kaynaklarının kirlenmesinin arıtma tesislerindeki yetersizlikten kaynaklandığına\nD) Temiz su kaynaklarındaki azalmanın atık kontrolü uygulamalarını önemli kıldığına\nE) Doğal su kaynaklarındaki kirlenmenin alternatif kaynak arayışlarını hızlandırdığına",
+     "answer": "D"
+    },
+    {
+     "n": 30,
+     "img": "tur-30.webp",
+     "w": 718,
+     "h": 782,
+     "page": 11,
+     "text": "\"Bir ülkenin uygarlık düzeyi o ülkenin kâğıt tüketimi ile ölçülür.\" diye bir söz hatırlıyorum. Bana göre bu düşünce artık geçerliliğini kaybetti. Çünkü bugün kitap yazmak ve yayımlamak kâğıt kullanmadan da mümkün. İleride ne olacağı bilinmez ama şimdilik basılı ve elektronik kitaplar varlığını birlikte devam ettiriyor. Bu parçadan aşağıdaki yargıların hangisine ulaşılabilir?\nA) Uygarlık üretme ve yayma aracı olan kâğıt, işlevini günümüzün teknolojik imkânlarıyla paylaşarak sürdürmektedir.\nB) Uygarlığın önemli ögelerinden olan kâğıdın tüketimi ile üretimi arasındaki denge gelişmişlik göstergesidir.\nC) Uygarlığın gelişimi ve yayılımı ile kâğıt tüketimini ilişkilendirmenin ne kadar doğru olduğu bugün açıkça görülmektedir.\nD) Uygarlığı yalnız kâğıt üzerinden ölçmeye çalışmanın ne denli sığ bir düşünce olduğu yaygın olarak bilinmektedir.\nE) Uygarlığın günümüzde ulaştığı nokta, elektronik kitap çağının kapılarını sonuna kadar açmaktadır.",
+     "answer": "A"
+    },
+    {
+     "n": 31,
+     "img": "tur-31.webp",
+     "w": 718,
+     "h": 581,
+     "page": 11,
+     "text": "Bu eser, insanın içine taş gibi oturan öykülerle dolu olmasıyla ayrı bir yere sahip. Çoğunda olaylar doğrudan anlatılmıyor; en çok da bu hâliyle öyküler, didaktik olmanın tuzağına düşmekten kurtuluyor. Yazarın öykülerindeki bazı noktaları kendince birleştiren okur, metne dâhil olarak yine kendince anlamlar üretiyor. Anlatılan öyküler içimizden birilerinin hikâyesi olduğundan okur, günün sonunda iç açıcı bir resimle karşılaşmıyor. Çünkü her öykü, toplumun bireye sık sık yaşattığı haksızlığa uğramışlık duygusunu okuruna hissettiriyor. Aşağıdakilerden hangisi bu parçada söz edilen öykülerin bir özelliği değildir?\nA) Etkileyicilik B) Yoruma açıklık\nC) Yaşanmışlık D) Farklılık\nE) Yol göstericilik",
+     "answer": "E"
+    },
+    {
+     "n": 32,
+     "img": "tur-32.webp",
+     "w": 743,
+     "h": 856,
+     "page": 11,
+     "text": "Kurşun kalem yapan yaşlı bir adam, yaptığı kalemleri satıcıya vermek için kutuya koyarken içlerinden birini kenara ayırdı ve ona “Olabileceğin en iyi kalem olmak istiyorsan şu beş şeyi asla unutma!” diyerek şu öğütleri verdi:  Hayatta başarılı olmak için öncelikle kendini, seni kullanmayı bilen bir kişinin ellerine almasına izin vermelisin.  Zaman zaman ucunu açacaklar ve bu sana acı verecek fakat daha iyi bir kalem olmak için buna katlanmalısın.  Yaptığın yanlışlara üzülme, yeniden yazma fırsatın olacak daima. Bu fırsatları kaçırma!  Seni sen yapan en önemli parçanın, içindeki kurşun olduğunu unutma!  Üzerinde dolaştığın her yüzeye kendine ait bir işaret bırakmalısın ve yazmaya devam etmelisin. Bu parçada kurşun kalem ustasının kaleme verdiği öğütlere göre, kalemin başarı için sahip olması gereken özellikler arasında aşağıdakilerin hangisi yoktur?\nA) Gerçekçi olmak B) Sabırlı olmak\nC) Umudunu korumak D) Özünü hatırlamak\nE) Özgün olmak",
+     "answer": "A"
+    },
+    {
+     "n": 33,
+     "img": "tur-33.webp",
+     "w": 718,
+     "h": 791,
+     "page": 12,
+     "text": "Edebiyatımızın unutulmaz eseri Hababam Sınıfı, dünün video izleyicisinden bugünün üç boyutlu sinema tutkunlarına, milyonların gönlünde taht kuralı 40 yılı geçiyor. Her zaman zevkle izlediğimiz, kahkahalar attığımız, içimizi ısıtan Hababam Sınıfı, hepimizden bir parça bulundurur. Filmin bu başarısında yazarı Rıfat Ilgaz kadar yönetmeni Ertem Eğilmez’in de rolü büyüktür. Belirtilmesi gereken bir husus da filmin hepimizin aşina olduğu müziğidir. Yavaş çalındığında insana hüzün, hızlı çalındığında coşku veren ve Hababam Sınıfı’nı zihnimize kazıyan müzik, Melih Kibar’ın bestesidir. Müzisyen bu eseriyle Altın Portakal Film Festivali’nde “En İyi Film Müziği Ödülü”nü almıştır. Bu parçada Hababam Sınıfı’yla ilgili olarak aşağıdakilerden hangisine değinilmemiştir?\nA) Başarısında nelerin etkili olduğuna\nB) Seyircinin iç dünyasındaki tesirine\nC) Türk sinemasında yarattığı etkilere\nD) Edebî bir eserden sinemaya uyarlandığına\nE) Farklı kuşaklara hitap ettiğine",
+     "answer": "C"
+    },
+    {
+     "n": 34,
+     "img": "tur-34.webp",
+     "w": 743,
+     "h": 1366,
+     "page": 12,
+     "text": "Gazeteci: (I) ---- Uzman: — Bütün enerji kaynaklarını hesaba kattığımızda enerji tüketiminin XIX. yüzyılın başından beri on kat arttığını görüyoruz. Bunda dünya nüfusunun artmaya devam etmesinin yanı sıra teknolojik ilerlemelerin de payı var. Ülkelerin farklı enerji kaynaklarını bir arada kullanmaya başladığını da söylemek lazım. Gazeteci: (II) ---- Uzman: — Ülkeden ülkeye değişiklik gösterse de petrol dünya genelinde tahtını bırakmış değil. Hatta II. Dünya Savaşı’nın sona erdiği 1945 yılına göre yıllık tüketiminin dört katına çıktığını biliyoruz. Petrol tüm dünyada kullanılan enerjinin üçte birini sağlamayı sürdürüyor. Onu sırasıyla kömür, gaz, yenilenebilir enerji kaynakları ve nükleer enerji izliyor. Bu diyalogda boş bırakılan yerlere aşağıdakilerden hangisi sırasıyla getirilmelidir?\nA) (I) Nüfus hareketliliğinin enerji gereksinimi ile ilişkisi nedir? (II) Yenilenebilir enerji kullanımı hakkında ne söyleyebilirsiniz?\nB) (I) Dünyadaki enerji kaynaklarının azalmasını nelere bağlıyorsunuz? (II) Siz de petrolün birincil enerji kaynağı olduğunu mu düşünüyorsunuz?\nC) (I) Dünyada enerji tüketiminin nasıl bir seyir izlediğini düşünüyorsunuz? (II) Gelecekte başlıca enerji kaynaklarının hangileri olacağını öngörüyorsunuz?\nD) (I) Teknolojinin yanı sıra enerji tüketiminde sizce neler etkili? (II) Gelecekte petrole bağımlı olmaktan kurtulacak mıyız?\nE) (I) Günümüzde üretilen enerji, tüketim ihtiyacını karşılayabiliyor mu? (II) Günümüz insanı hangi enerji kaynaklarını kullanmayı tercih ediyor?",
+     "answer": "B"
+    },
+    {
+     "n": 35,
+     "img": "tur-35.webp",
+     "w": 718,
+     "h": 456,
+     "page": 13,
+     "text": "Bu parçaya göre servi ağacıyla ilgili inanışların ortaya çıkmasının temel nedeni aşağıdakilerden hangisidir?\nA) Diğer ağaçlara göre daha geniş bir alana yayılması\nB) İnsan topluluklarının yaşamına fayda sağlaması\nC) İnsanın fiziksel özellikleriyle benzerlik göstermesi\nD) Kimi özelliklerinden dolayı ona sembolik bir değer atfedilmesi\nE) Ömrünün uzunluk bakımından insan ömrüne denk olması",
+     "answer": "D",
+     "group": "tur-g35-36.webp"
+    },
+    {
+     "n": 36,
+     "img": "tur-36.webp",
+     "w": 743,
+     "h": 495,
+     "page": 13,
+     "text": "Bu parçadan hareketle aşağıdaki yargıların hangisine ulaşılabilir?\nA) Toplumun farklı katmanları tarafından benimsenen değerler kolayca yaygınlaşır.\nB) Hayatı anlamlandırırken doğadaki varlıklardan ve onların özelliklerinden faydalanılır.\nC) Hayatın zorluklarına karşı çıkabilmek için bazı kültürel ve toplumsal değerler üretilir.\nD) Doğa olaylarını doğru yorumlayabilen toplumlar, yaşamı ve ölümü daha iyi anlayabilir.\nE) Doğadaki nesnelere anlam yüklenirken geçmişten gelen tecrübelerden yararlanılır.",
+     "answer": "B",
+     "group": "tur-g35-36.webp"
+    },
+    {
+     "n": 37,
+     "img": "tur-37.webp",
+     "w": 718,
+     "h": 652,
+     "page": 14,
+     "text": "Bu parçada söz edilen araştırmanın sonucundan hareketle aşağıdakilerin hangisine ulaşılabilir?\nA) Teknoloji, yaptığımız işlemleri koruyabildiği ve ileriki aşamalarda tekrar kullanıma sunabildiği için kişilerin hayatına kolaylık getirebilir.\nB) Farklı uygulama ve araştırmalarla desteklenmediği sürece teknolojinin gelişim hızının ne kadar şaşırtıcı olacağını görmek zaman gerektirir.\nC) Elektronik cihazlardaki bilgiler silinmiş gibi görünse de başkalarının bu bilgilere erişebilme imkânının olması tehlike oluşturabilir.\nD) Akıllı telefonlardaki kişisel veriler, suçluların yakalanmasında ve hangi suçların işlendiğinin belirlenmesinde yol gösterici olabilir.\nE) Elektronik cihazlardaki verilerin silindikten sonra bile kurtarılmasına imkân veren teknoloji, bu cihazların üretim aşamasında kullanılabilir.",
+     "answer": "C",
+     "group": "tur-g37-38.webp"
+    },
+    {
+     "n": 38,
+     "img": "tur-38.webp",
+     "w": 743,
+     "h": 347,
+     "page": 14,
+     "text": "Bu parçada belirtilen eski ve yeni araştırmalar;\nI. incelenen teknolojik araçlar,\nII. çıkış noktaları,\nIII. ulaşılan sonuçlar bakımından karşılaştırıldığında hangilerinin benzeştiği söylenebilir?\nA) Yalnız I B) Yalnız II C) I ve III\nD) II ve III E) I, II ve III",
+     "answer": "D",
+     "group": "tur-g37-38.webp"
+    },
+    {
+     "n": 39,
+     "img": "tur-39.webp",
+     "w": 718,
+     "h": 403,
+     "page": 15,
+     "text": "Bu parçada Tambora Yanardağı’nın patlamasıyla ilgili olarak aşağıdakilerden hangisine değinilmemiştir?\nA) Kültürel yaşama olan etkilerine\nB) Bazı bölgelerde neden olduğu kuraklığa\nC) Etkisinin hissedildiği coğrafi bölgelere\nD) Dünyanın ısınması üzerindeki etkisine\nE) Atmosferde yarattığı değişikliklere",
+     "answer": "B",
+     "group": "tur-g39-40.webp"
+    },
+    {
+     "n": 40,
+     "img": "tur-40.webp",
+     "w": 743,
+     "h": 526,
+     "page": 15,
+     "text": "Tambora Yanardağı patlaması sonrasında Mary Shelley’nin ünlü romanı Frankenstein’ı yazmasıyla aşağıdaki sözlerden hangisi ilişkilendirilebilir?\nA) Dalgaların kıyıya sürüklediği çer çöp, ıssız adadaki kişi için hazine değerindedir.\nB) Rüzgârın uğultusu sadece kulübesinin korunaklı duvarları arasındaki kişiye güzel gelir.\nC) Bir çöl bedevisi için kum fırtınası, gündelik hayatın küçük cilvelerinden biridir.\nD) Burada sel olup akan yağmurun hangi köydeki güle can suyu olduğunu bilemezsin.\nE) Yangının küle çevirdiklerini, ne kadar zaman geçerse geçsin yeniden yeşertemezsin.",
+     "answer": "D",
+     "group": "tur-g39-40.webp"
+    }
+   ]
+  },
+  {
+   "code": "SOS",
+   "title": "SOSYAL BİLİMLER TESTİ",
+   "groups": [
+    {
+     "from": 16,
+     "to": 20,
+     "img": "sos-g16-20.webp",
+     "w": 743,
+     "h": 143,
+     "kind": "note",
+     "text": "16.-20. soruları Din Kültürü ve Ahlak Bilgisi dersini yasal olarak almak zorunda olanlar ve İmam Hatip Okulları öğrencileri/mezunları cevaplayacaktır."
+    },
+    {
+     "from": 21,
+     "to": 25,
+     "img": "sos-g21-25.webp",
+     "w": 743,
+     "h": 133,
+     "kind": "note",
+     "text": "21.-25. soruları Din Kültürü ve Ahlak Bilgisi dersini yasal olarak almak zorunda olmayan veya farklı müfredat ile alanlar cevaplayacaktır."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "img": "sos-01.webp",
+     "w": 718,
+     "h": 533,
+     "page": 16,
+     "text": "Ammianus, ''Hunlar piyade olarak savaşmaya hiç alışkın değillerdi. Şaşılacak kadar uzak mesafelere attıkları ve demir kadar sert ve öldürücü sivri kemikten uçlu oklarını atmada gösterdikleri maharete hiç kimse erişemezdi... Hunlar iyi savaşçılar olup yay ve kement kullanmakta eşsizdirler.'' demiştir.\nYalnız bu bilgiye göre Hunlarla ilgili olarak;\nI. orduda onlu sistemi oluşturdukları,\nII. savaş aletlerini etkin kullandıkları,\nIII. savaşlarda hilal taktiğini uyguladıkları ifadelerinden hangilerine ulaşılabilir?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) I ve III",
+     "answer": "B",
+     "subject": "Tarih"
+    },
+    {
+     "n": 2,
+     "img": "sos-02.webp",
+     "w": 718,
+     "h": 584,
+     "page": 16,
+     "text": "Gazneli hükümdarı Sultan Mahmut, bir gün mezâlim divanında iken; bir tacir, Şehzade Mesut’un kendisinden altmış bin dinarlık kumaş aldığından ancak parasını ödemediğinden şikâyet eder. Tacirin, hakkını aramak istediğini dile getirmesi üzerine Sultan Mahmut, taciri haklı bulur ve alacağının hemen ödenmesini emreder. Gazneli Devleti'nde yaşanan bu durumla ilgili olarak aşağıdakilerden hangisi söylenebilir?\nA) Dava açmanın sultanın iznine bağlı olduğu\nB) Mezâlim divanının Gaznelilere özgü bir kurum olduğu\nC) Sultanın gerektiği durumlarda yargı kararı verebildiği\nD) Mezâlim divanının yalnızca ticari davalara bakmak için kurulduğu\nE) Ticari konuların İslam hukukunun dışında bulunduğu",
+     "answer": "C",
+     "subject": "Tarih"
+    },
+    {
+     "n": 3,
+     "img": "sos-03.webp",
+     "w": 743,
+     "h": 843,
+     "page": 16,
+     "text": "1340’larda Osmanoğullarının egemenlik alanını gösteren bu haritaya göre aşağıdakilerden hangisi söylenemez?\nA) Anadolu'da Beylikler Dönemi’nin devam ettiği\nB) Selanik’in, Bizans hâkimiyetinde bulunduğu\nC) Osmanoğullarının topraklarının gaza için uygun konumda olduğu\nD) Osmanoğullarının Rumeli'ye geçtiği\nE) Kuzey Ege’deki bazı adaların Bizans’a ait olduğu",
+     "answer": "D",
+     "subject": "Tarih"
+    },
+    {
+     "n": 4,
+     "img": "sos-04.webp",
+     "w": 743,
+     "h": 450,
+     "page": 16,
+     "text": "Mondros Mütarekesi’nden sonra kurulan millî cemiyetlerle ilgili olarak aşağıdakilerden hangisi söylenemez?\nA) Mütareke sonrasındaki işgalleri protesto eden mitingler ve gösteriler düzenlemişlerdir.\nB) Kongrelerin toplanmasında rol oynamışlardır.\nC) Ülkede yeni bir rejim kurmayı amaçlamışlardır.\nD) Millî Mücadele’nin teşkilatlanmasında etkili olmuşlardır.\nE) Kuvayımilliye için silah ve malzeme temin etmişlerdir.",
+     "answer": "C",
+     "subject": "Tarih"
+    },
+    {
+     "n": 5,
+     "img": "sos-05.webp",
+     "w": 718,
+     "h": 514,
+     "page": 17,
+     "text": "II. Meşrutiyet Dönemi’nde İttihat ve Terakki Cemiyeti, toplumsal bütünlüğü sağlamak için ortak bir eğitim sistemine geçmek amacıyla çalışmalar yapmıştır.\nII. Meşrutiyet Dönemi’nde sonuç alınamayan bu girişim Cumhuriyet Dönemi’ndeki hangi düzenleme ile başarıya ulaşmıştır?\nA) Tevhid-i Tedrisat Kanunu’nun kabul edilmesi\nB) Üniversite reformunun yapılması\nC) Yeni Türk alfabesi ile ilgili bir kanun çıkarılması\nD) Millet mekteplerinin açılması\nE) Türk Tarih Kurumunun kurulması",
+     "answer": "A",
+     "subject": "Tarih"
+    },
+    {
+     "n": 6,
+     "img": "sos-06.webp",
+     "w": 718,
+     "h": 503,
+     "page": 17,
+     "text": "Aşağıda, bir yörenin bazı doğal ve beşerî özellikleri verilmiştir.\n Günlük ve yıllık sıcaklık farkları fazladır.  Kış mevsiminde karın yerde kalma süresi uzundur.  Sıcaklık farklarının fazla olması yörenin enerji ihtiyacını artırmaktadır.  Yaz sıcaklıklarına bağlı olarak tarımda sulamaya duyulan ihtiyaç fazladır.\nBu özellikler Coğrafya’nın aşağıdaki hangi alt dalı ile daha fazla ilgilidir?\nA) Hidrografya B) Jeomorfoloji C) Klimatoloji\nD) Biyocoğrafya E) Kartografya",
+     "answer": "C",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 7,
+     "img": "sos-07.webp",
+     "w": 718,
+     "h": 386,
+     "page": 17,
+     "text": "I. Nüfusun ülke içinde dengeli dağılması\nII. Beslenme sorunlarının yaşanması\nIII. İşsizlik sorunlarının artış göstermesi\nIV. Yaşlı nüfus oranının artması\nYukarıdakilerden hangileri, bir ülkede hızlı nüfus artışı sonucu oluşabilecek durumlar arasında gösterilebilir?\nA) I ve II B) I ve III C) II ve III\nD) II ve IV E) III ve IV",
+     "answer": "C",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 8,
+     "img": "sos-08.webp",
+     "w": 743,
+     "h": 897,
+     "page": 17,
+     "text": "Aşağıda, Türkiye’de bir il merkezine ait yıllık ortalama yağış ve sıcaklık grafiği verilmiştir.\nGrafikteki bilgiler dikkate alındığında bu il merkezinin aşağıdakilerden hangisi olduğu söylenebilir?\nA) Kayseri B) Şanlıurfa C) Erzurum\nD) Bursa E) Ardahan",
+     "answer": "A",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 9,
+     "img": "sos-09.webp",
+     "w": 743,
+     "h": 654,
+     "page": 17,
+     "text": "Aşağıdaki haritada bazı alanlar numaralandırılarak koyu renkle gösterilmiştir.\nBu alanlardan hangileri yüksek dağlık bölgeler arasında yer almaz?\nA) I ve II B) I ve III C) II ve IV\nD) III ve V E) IV ve V",
+     "answer": "E",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 10,
+     "img": "sos-10.webp",
+     "w": 718,
+     "h": 715,
+     "page": 18,
+     "text": "I. Sahra’nın güneyindeki ülkelerde 1984-1985 yıllarında görülen kuraklığa bağlı olarak 1 milyonun üzerinde insanın açlıktan hayatını kaybetmesi\nII. 2004 yılında depreme bağlı olarak gelişen ve Hint Okyanusu’nda etkili olan dev tsunaminin kıyı kesiminde 200 binden fazla insanın hayatını kaybetmesine neden olması\nIII. Muson Asyası’nda 2004 yılının haziran ve temmuz aylarında meydana gelen aşırı yağışlar sonucu 300 kişinin yaşamını yitirmesi ve binlerce kişinin ise çeşitli şekillerde zarar görmesi\nIV. Şili’de 2010 yılının şubat ayında meydana gelen 8,8 büyüklüğündeki depremde 524 kişinin hayatını kaybetmesi ve binlerce kişinin evsiz kalması\nFarklı zamanlarda meydana gelen yukarıdaki doğal afetlerden hangilerinin oluşumunda iklimin etkisi daha fazladır?\nA) I ve II B) I ve III C) II ve III\nD) II ve IV E) III ve IV",
+     "answer": "B",
+     "subject": "Coğrafya"
+    },
+    {
+     "n": 11,
+     "img": "sos-11.webp",
+     "w": 718,
+     "h": 826,
+     "page": 18,
+     "text": "Sokrates bilgeliği tanımlarken onun özelliğinin her şeyi bilmek değil, neyi bilip neyi bilmediğini bilmek olduğunu söyler. Bu bakımdan felsefe bilgelik arayışı diye de tanımlanır. Felsefe öğreniminin insanlara kazandıracağı önemli özelliklerden biri de, insanların bildikleri konuda konuşmayı, bilmediklerindeyse susmayı öğrenmeleri olacaktır. Bu özelliği kazanan kişi fikri sorulduğunda bilmediği bir konuda insanları yanlış yönlendirmeyecektir. Örneğin biri ona \"Hangi eylemlerimiz erdemlidir?\" diye sorduğunda, \"erdem\" kavramının tanımına ilişkin bir bilgisi yoksa \"Bilmiyorum.\" deyip, karşısındakini yanlış yönlendirmemiş olacaktır.\nBu parçada felsefenin aşağıdaki işlevlerinden hangisi vurgulanmaktadır?\nA) Hakikati arama ve ona ulaşma isteğini güçlendirmesi\nB) Kavramsal ve refleksif bilginin pratik yaşama aktarılmasını sağlaması\nC) Eleştirel bakış açısını geliştirmesi\nD) Tümel bilgiyi hedef edindirmesi\nE) Soruların yanıtlar kadar önemli olduğunun farkındalığını kazandırması",
+     "answer": "B",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 12,
+     "img": "sos-12.webp",
+     "w": 743,
+     "h": 717,
+     "page": 18,
+     "text": "İnsanların yüzyıllardan beri doğru olarak kabul ettikleri bilgilerin bile bir gün yanlış olduğu anlaşılabilir. Örneğin yüzyıllarca Aristoteles fiziğiyle desteklenen Batlamyus astronomisine göre Dünya’nın evrenin merkezinde hareketsiz bir şekilde durduğu doğru ve kesin bir bilgi olarak kabul edilmiştir. Oysa modern çağdaki bilimsel gelişmeler bu teorinin yanlış olduğunu gösterdi. Acaba gelecek yüzyıllarda yeni bilimsel gelişmelerle şu anda doğru ve kesin olarak kabul ettiğimiz Newton fiziği ve Kepler astronomisinin de yanlış olduğu ortaya çıkabilir mi? Bundan kuşku duymamızı kim, nasıl engelleyebilir?\nBu parçada aşağıdaki sorulardan hangisi tartışılmaktadır?\nA) Bilginin kaynağı nedir?\nB) İnsan bilgisinin bir sınırı var mıdır?\nC) Bilimselliğin ölçütü nedir?\nD) Doğru bilgi mümkün müdür?\nE) Bilginin değeri nedir?",
+     "answer": "D",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 13,
+     "img": "sos-13.webp",
+     "w": 743,
+     "h": 609,
+     "page": 18,
+     "text": "Beynin fotoğrafı, zihnin veya bilincin fotoğrafı değildir. Fiziksel bir şey olmadığı için zihnin bir fotoğrafı olamaz. Bu yüzden büyük olasılıkla kaynağı zihin olduğu için bir inancın, düşüncenin, algının, imgelemin, arzunun ve duygunun fotoğrafını da çekemeyiz. Çünkü zihin ve beden birbirinden farklı iki tözdür. Düşünmemizi sağlayan beynimiz değil zihnimizdir.\nBu parçadaki görüşler aşağıdaki varlık anlayışlarından hangisiyle açıklanır?\nA) Herakleitos’un oluşu esas alan anlayışı\nB) Descartes’ın düalist anlayışı\nC) Husserl’in fenomenolojik anlayışı\nD) Hegel’in idealist anlayışı\nE) La Mettrie’nin maddeci anlayışı",
+     "answer": "B",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 14,
+     "img": "sos-14.webp",
+     "w": 718,
+     "h": 787,
+     "page": 19,
+     "text": "Aristoteles’e göre ahlakta bazı davranışlar amaç, bazıları araçtır. Örneğin insanların çoğu zenginliği arzular ve elde etmeye çalışır. Ancak onlar için zenginlik, zenginlik olarak amaç mıdır; yoksa zenginlikle elde etmek istedikleri başka bir amaç, mesela haz veya ün mü söz konusudur? Bu durumda insanların eylemlerinde peşinden koştukları iyi, kendisinden öte herhangi bir şeyin elde edilmesi için “araç olarak istenmeyen”dir. İşte insanın bizatihi kendisi için istediği bu nihai iyi, mutluluğun ta kendisidir.\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?\nA) Ahlaken iyi davranış insanın koşullarına göre değişir.\nB) Bir eylemin ahlaken iyiliği başkalarına sağladığı yarara bağlıdır.\nC) İnsanın nihai amacı olan mutluluk; esenlik ve fayda gibi değerlerin toplamıdır.\nD) Başka bir amaç için yapılan ahlaki bir eylem insana mutluluk verir.\nE) Niçin diye sorulduğunda başka bir amaca işaret etmeyen eylem ahlaken iyidir.",
+     "answer": "E",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 15,
+     "img": "sos-15.webp",
+     "w": 718,
+     "h": 769,
+     "page": 19,
+     "text": "Gazali, doğadaki nedenselliğe yönelik şüpheci bir yaklaşım sergiler. Ona göre filozoflar, doğadaki düzeni doğa yasası dedikleri ilkelerle açıklar. Buna göre doğada olup biten hiçbir şey bu ilkelere aykırı olamaz. Ancak Gazali için filozofların nedensellik dedikleri şey, terimlerin ve bu terimlere karşılık gelen nesnelerin birbirini gerektirmesi değil, olayların birbiri ardı sıra gelmesinden ibarettir. Çünkü ateş ile yanma arasındaki ilişkiye bakıldığında ateşin yakmayabileceğini düşünmek mantıksal olarak çelişkili değildir.\nGazali’nin bu parçada nedensellikle ilgili düşüncesini aşağıdakilerden hangisi ifade etmektedir?\nA) Doğadaki her şey doğal nedenlerden meydana gelir.\nB) Aynı koşullar altında hep aynı sonuçlar ortaya çıkar.\nC) Neden sonuç ilişkisi tanrısal iradenin sonucudur.\nD) Doğa denilen karmaşık yapıda, mucize veya rastlantı söz konusu değildir.\nE) Neden ve sonuç arasında doğada zorunlu bir ilişki yoktur.",
+     "answer": "E",
+     "subject": "Felsefe"
+    },
+    {
+     "n": 16,
+     "img": "sos-16.webp",
+     "w": 743,
+     "h": 655,
+     "page": 19,
+     "text": "“İş bitirilince Şeytan da diyecek ki: ‘Şüphesiz Allah, size gerçek olanı söz verdi. Ben de size söz verdim ama yalancı çıktım. Zaten benim sizi zorlayacak bir gücüm yoktu. Ben sadece sizi çağırdım, siz de hemen bana geliverdiniz. O hâlde beni kınamayın, kendinizi kınayın. Artık ben sizi kurtaramam, siz de beni kurtaramazsınız. Şüphesiz ben, daha önce sizin, beni Allah’a ortak koşmanızı kabul etmemiştim. Şüphesiz, zalimlere elem dolu bir azap vardır.’” (İbrahim, 14:22)\nBu ayette vurgulanan husus aşağıdakilerden hangisidir?\nA) Sorumluluğun bireyselliği\nB) Hak ve özgürlük dengesi\nC) İlahi cezanın gerekliliği\nD) Öz eleştirinin önemi\nE) Kötülüğün göreceliliği",
+     "answer": "A",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 17,
+     "img": "sos-17.webp",
+     "w": 743,
+     "h": 432,
+     "page": 19,
+     "text": "Teyemmümle ilgili olarak,\nI. Abdestte farz olan yüz, el, baş ve ayakların mesh edilmesiyle yapılır.\nII. Abdesti bozan durumların hepsi teyemmümü de bozar.\nIII. Gerektiğinde hem abdest hem de gusül yerine yapılabilir.\nyargılarından hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) II ve III",
+     "answer": "E",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 18,
+     "img": "sos-18.webp",
+     "w": 718,
+     "h": 641,
+     "page": 20,
+     "text": " “Senden önce gönderdiğimiz bütün peygamberler de hiç şüphesiz yemek yer, çarşıda dolaşırlardı. (...)” (Furkan, 25:20)  “De ki: Ben size ‘Allah’ın hazineleri benim yanımdadır.’ demiyorum. Ben gaybı da bilmem. Size ‘Ben bir meleğim.’ de demiyorum. Ben sadece bana gönderilen vahye uyuyorum. (...)” (Enam, 6:50)\nMekkeli müşriklerin Hz. Muhammed’le ilgili hangi itirazı, bu ayetlerin inişinin temel sebebidir?\nA) Önceki peygamberlere benzer şekilde davranması\nB) Güçsüz bir kabileye mensup olması\nC) Allah tarafından zenginlik verilmemiş olması\nD) Kendileri gibi bir insan olması\nE) Yetim ve öksüz olarak yetişmesi",
+     "answer": "D",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 19,
+     "img": "sos-19.webp",
+     "w": 718,
+     "h": 418,
+     "page": 20,
+     "text": "“... insanlar arasında hiçbir bilgisi, yol göstericisi ve aydınlatıcı bir kitabı olmadan Allah hakkında tartışıp duranlar vardır. Kendilerine, ‘Allah’ın indirdiğine uyun!’ denildiği zaman, ‘Hayır, biz babalarımızı üzerinde bulduğumuz şeye uyarız.’ derler. Şeytan, kendilerini cehennem azabına çağırıyor olsa da mı?” (Lokman, 31:20-21)\nBu ayetlerde kınanan hususu en iyi ifade eden kavram aşağıdakilerden hangisidir?\nA) Kibir B) Taassup C) Riya\nD) Gıybet E) Haset",
+     "answer": "B",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 20,
+     "img": "sos-20.webp",
+     "w": 743,
+     "h": 841,
+     "page": 20,
+     "text": "İslam dini, insanların ahlaklı olmalarına önem verir ve bu konuda öğütlerde bulunur. Nitekim Hz. Muhammed’in “Ben güzel ahlakı tamamlamak için gönderildim.” sözü de bunu gösterir. Bu kapsamda İslam, bir olan Allah’a itaat temeline dayalı bir ahlaki ve dinî birlik sağlama vazifesini üstlenir. İnsanlar arasında bir üstünlüğün olmadığını, Allah katındaki üstünlüğün de ancak takva ile olabileceğini belirtir. Dolayısıyla İslam, yaratılmışlara karşı merhametli olmayı, güvenirliği, sevgiyi, fedakârlığı, iyi niyetli olmayı ve kötü davranışlardan uzak durmayı tavsiye eder.\nBu parçadan hareketle aşağıdakilerin hangisine ulaşılamaz?\nA) İslam dini, ahlaki duygu ve düşüncelerin yaşantıya dönüşmesini ister.\nB) İyi ahlaklı bir kişi kendisi dışındaki insanların durumlarını da önemser.\nC) İslam ahlakı, temel motivasyonunu Allah inancından alır.\nD) İslam dini ahlakı, kurtuluşun yegâne yolu olarak öngörür.\nE) İslamın ahlak anlayışı bütün canlıları önemseyen kuşatıcı bir niteliğe sahiptir.",
+     "answer": "D",
+     "subject": "Din Kültürü ve Ahlak Bilgisi",
+     "group": "sos-g16-20.webp"
+    },
+    {
+     "n": 21,
+     "img": "sos-21.webp",
+     "w": 743,
+     "h": 486,
+     "page": 20,
+     "text": "Wittgenstein Tractatus isimli kitabının ön sözünde: “Bu kitap felsefe sorunlarını ele alıyor ve -sanıyorum- gösteriyor ki bu sorunların soru olarak ortaya çıkmaları, dilimizin mantığının yanlış anlaşılmasına dayanır. Kitabın bütün anlamı, şuna benzer bir sözde toplanabilir: Söylenebilir ne varsa, açık söylenebilir; üzerine konuşulamayan konusunda da susmalı.” demektedir.\nWittgenstein’ın bu ifadeleri onu hangi felsefi anlayışa dâhil etmektedir?\nA) Çözümleyici Felsefe B) Yararcılık\nC) Görüngü Bilim D) Sezgicilik\nE) Eleştiricilik",
+     "answer": "A",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 22,
+     "img": "sos-22.webp",
+     "w": 718,
+     "h": 841,
+     "page": 21,
+     "text": "İnsanın özüne ilişkin herhangi bir tanım varsa bu tanım tözsel değil işlevsel bir tanım olarak anlaşılmalıdır. İnsanı, ne metafiziksel özünü oluşturan bir ilkeyle ne de deneysel gözlemle araştırılabilecek herhangi bir doğal yeti veya içgüdü aracılığıyla tanımlayabiliriz. İnsanın ayırıcı niteliği metafiziksel doğası değil yaptığı iştir. Yapılan bu işler, insanlık halkasını tanımlayıp belirler. Dil, söylence, din, sanat, bilim ve tarih gibi edimler bu halkanın ögeleri ve çeşitli dilimleridir. Bu edimler soyutlanmış rastgele yaratılar değil daha çok işlevsel olan ortak bir bağ vasıtasıyla ortaya çıkmış unsurlardır.\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?\nA) İnsanın neliği sorusu onun somut üretimlerine bakılarak cevaplandırılabilir.\nB) İnsanı farklı kılan, aklı sayesinde fizikötesi bir varoluşa sahip olmasıdır.\nC) Bilimsel bir yöntemle insanın varlığının anlamı ortaya konabilir.\nD) Erdemli davranış, insanın doğasına uygun olanı yapmasıdır.\nE) İnsan doğası, karmaşık yapısı dolayısıyla tanımlanamaz.",
+     "answer": "A",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 23,
+     "img": "sos-23.webp",
+     "w": 718,
+     "h": 539,
+     "page": 21,
+     "text": "Dışa vurumculuk akımına göre, sanatçının yaratma süreci bir eylemdir. Bu süreçte sanatçının duyguları, sezgileri, tavırları açığa çıkar ve yapıta yansır. Sanatın temeli nesne, yapıt veya ürün değil, sanatçının tecrübeleri ve hisleridir. Sanat eserinin değeri; yaratıcı ruhun tazeliği, bireyselliği, özgünlüğü ve içtenliği tarafından belirlenir. Sanatçının gerçekliğe bağlı kalmak, alımlayıcısının hoşuna gitmek veya takdirini kazanmak gibi bir sorumluluğu yoktur.\nBu parçada sanat eserinin aşağıdaki özelliklerinden hangisi vurgulanmaktadır?\nA) Kalıcı olma B) Yaratıcı olma\nC) Evrensel olma D) Temsil edici olma\nE) Kişisel olma",
+     "answer": "E",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 24,
+     "img": "sos-24.webp",
+     "w": 743,
+     "h": 687,
+     "page": 21,
+     "text": "Platon için Demiurgos, yaratıcı değil de mimari bir Tanrı'dır. İdeaları model alarak fenomenler dünyasında maddeye şekil vermiştir. Platon’un öğrencisi Aristoteles’e göre Tanrı, varlığın yaratıcısı değil onun amacıdır. Aristoteles’ten önemli ölçüde etkilenen Farabi ise ölümsüz olduğuna inandığı ruhlar dâhil, tüm varlığın Tanrı’dan bir tür taşmayla ortaya çıktığını ileri sürer. Orta Çağ’ın ünlü isimlerinden Anselmus ise Hristiyanlıktaki yaratılış anlayışını temel alarak Tanrı’nın her şeyi yoktan var ettiğini savunur.\nBu parça din felsefesinin aşağıdaki problemlerinden hangisiyle ilişkilidir?\nA) Tanrının varlığı\nB) Maddenin sonsuzluğu\nC) Tanrı evren ilişkisi\nD) Tanrının ezelî ebedî oluşu\nE) Ruhun ölümsüzlüğü",
+     "answer": "C",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    },
+    {
+     "n": 25,
+     "img": "sos-25.webp",
+     "w": 743,
+     "h": 851,
+     "page": 21,
+     "text": "Rawls’a göre aristokrasiyle yönetilen veya kast sisteminin hâkim olduğu toplumlar adil değildir. Çünkü onlar insanın doğuştan gelen farklı özelliklerini kendilerine göre üstün görüp içselleştirmiş, bu özellikleri devletin temeli yapmışlardır. Ancak Rawls için doğadaki bu rastlantısal durumlar, ölüm gibi değiştirilemez değildir. Eğer toplumsal sistemdeki kurumlar adaletin iki ilkesine göre düzenlenirse adil bir toplum ortaya çıkar. Bu ilkelerden biri eşit temel özgürlüklere sahip olma, diğeri de sosyal ve ekonomik eşitsizliğin giderilmesi için kanunların en az avantajlı olanın yararına olacak şekilde düzenlenmesidir.\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?\nA) Adaletsizlik toplumsal yaşamın zorunlu sonucudur.\nB) Doğanın sunduğu adaletsizlik; özgürlük ve eşitlik ilkeleriyle giderilebilir.\nC) Doğuştan gelen farklı özellikler siyasi sistemler için zenginliktir.\nD) Adaletsiz toplumlarda insanlar kaderlerini kabul etmelidir.\nE) Adaletli toplumlarda toplumsal sınıflar doğuştan gelen farklılıklarla oluşur.",
+     "answer": "B",
+     "subject": "Felsefe",
+     "group": "sos-g21-25.webp"
+    }
+   ]
+  },
+  {
+   "code": "TEM",
+   "title": "TEMEL MATEMATİK TESTİ",
+   "groups": [],
+   "questions": [
+    {
+     "n": 1,
+     "img": "tem-01.webp",
+     "w": 718,
+     "h": 570,
+     "page": 22,
+     "text": "Aslı, doğum günü pastasını aşağıdaki gibi dört eş dilime ayırmıştır.\nSonra, bu pastanın bir dilimini Burcu, Cem ve Deniz arasında eşit miktarda paylaştırmıştır. Buna göre, bu pastadan Cem’in payına düşen miktarın pastanın tamamına oranı kaçtır?\nA) B) C)\nD) E)",
+     "answer": "D"
+    },
+    {
+     "n": 2,
+     "img": "tem-02.webp",
+     "w": 718,
+     "h": 577,
+     "page": 22,
+     "text": "Eline bir oyun hamuru alan Melis, şekilde gösterildiği gibi her adımda elindeki her bir oyun hamurunu 2 parçaya ayırıyor ve 3. adım sonunda 8 parça oyun hamuru elde ediyor.\nMelis başlangıçtan itibaren her adımda, elindeki her bir oyun hamurunu 2 yerine 3 parçaya ayırsaydı 4. adım sonunda kaç parça oyun hamuru elde ederdi?\nA) 12 B) 36 C) 51 D) 72 E) 81",
+     "answer": "E"
+    },
+    {
+     "n": 3,
+     "img": "tem-03.webp",
+     "w": 743,
+     "h": 704,
+     "page": 22,
+     "text": "İki bölmeli dikdörtgenler prizması şeklindeki bir buzdolabının alt bölmesi 1,5 metre, üst bölmesi ise 0,5 metre yüksekliğindedir. Buzdolabının üst bölmesinin üzerine şeklindeki bir süs aşağıdaki gibi yapıştırılıyor.\nBuna göre, yapıştırılan bu süsün yerden yüksekliği metre türünden aşağıdakilerden hangisi olabilir?\nA) B) C) D) E)",
+     "answer": "B"
+    },
+    {
+     "n": 4,
+     "img": "tem-04.webp",
+     "w": 743,
+     "h": 646,
+     "page": 22,
+     "text": "I.\nII.\nIII. ifadelerindeki boş kutuların içine toplama ( ), çıkarma (–) ve çarpma ( ) sembolleri hangi sırayla yerleştirilirse üç işlemin sonucu da aynı sayıya eşit olur? I II III\nA) –\nB) –\nC) –\nD) –\nE) –",
+     "answer": "C"
+    },
+    {
+     "n": 5,
+     "img": "tem-05.webp",
+     "w": 718,
+     "h": 657,
+     "page": 23,
+     "text": "n kenarlı bir düzgün çokgenin içine yazılan bir a doğal sayısıyla oluşturulan sembol ile sayısı gösterilmektedir.\nÖrneğin, sembolü ile sayısı gösterilmektedir.\nBuna göre,\nçarpımının değerini gösteren sembol aşağıdakilerden hangisidir?\nA) B) C)\nD) E)",
+     "answer": "B"
+    },
+    {
+     "n": 6,
+     "img": "tem-06.webp",
+     "w": 718,
+     "h": 598,
+     "page": 23,
+     "text": "a, b ve c sıfırdan ve birbirinden farklı rakamlar olmak üzere, ondalık gösterimleri\nbiçiminde olan üç sayı veriliyor.\nOndalık gösterimi verilen sayılarda sıralama konusunu yanlış öğrenen Alican, bu üç sayının sıralamasının, birler basamağı yerine onda birler basamağındaki değerin büyüklüğüne göre yapılacağını düşünerek sıralamasını elde ediyor.\nBuna göre, bu sayıların doğru sıralaması aşağıdakilerden hangisidir?\nA) B) C)\nD) E)",
+     "answer": "C"
+    },
+    {
+     "n": 7,
+     "img": "tem-07.webp",
+     "w": 743,
+     "h": 450,
+     "page": 23,
+     "text": "Her iki tarafında da 0,8 cm mesafe olan 10 cm’lik bir cetvelin altına, her iki tarafında da 0,2 cm mesafe olan 6 cm’lik özdeş iki cetvel, aralarında boşluk bırakılmadan uç uca birleştirilerek şekildeki gibi soldan hizalanmıştır.\nBuna göre, 10 cm’lik cetvelin sağ kenarı 6 cm’lik cetvelin hangi noktasıyla hizalanmıştır?\nA) 4 B) 4,5 C) 4,8 D) 5 E) 5,2",
+     "answer": "D"
+    },
+    {
+     "n": 8,
+     "img": "tem-08.webp",
+     "w": 743,
+     "h": 535,
+     "page": 23,
+     "text": "Bir hava durumu spikeri pazar akşamı canlı yayında aşağıdaki açıklamayı yapmıştır. “Bu hafta boyunca sıcaklığın 5 derece olduğu kentimizde yarından itibaren hava ani şekilde ısınacak ve kış, yerini adeta bahar havasına bırakacak. Pazartesi günü öğleden sonra kent genelinde hava sıcaklığı bir önceki güne göre 6 ila 10 derece artmış olacak.”\nBu bilgiye göre, Pazartesi günü öğleden sonra kentteki sıcaklığın alabileceği değerlerin aralığını ifade eden eşitsizlik aşağıdakilerden hangisidir?\nA) B)\nC) D)\nE)",
+     "answer": "A"
+    },
+    {
+     "n": 9,
+     "img": "tem-09.webp",
+     "w": 718,
+     "h": 520,
+     "page": 24,
+     "text": "a, b ve c pozitif tam sayıları için\nifadesi bir tek sayıya eşittir.\nBuna göre,\nI.\nII.\nIII.\nifadelerinden hangileri her zaman tek sayıya eşittir?\nA) Yalnız II B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "B"
+    },
+    {
+     "n": 10,
+     "img": "tem-10.webp",
+     "w": 718,
+     "h": 773,
+     "page": 24,
+     "text": "Üzerlerinde kütleleri yazılı olan ağırlıklar, eşit kollu bir terazinin kefelerine şekildeki gibi yerleştirilerek terazi dengelenmiştir.\nAşağıda verilen ağırlıklardan biri terazinin B kefesine eklenip B kefesindeki ağırlıklardan biri A kefesine aktarıldığında bu terazi yine dengede kalmaktadır.\nBuna göre, bu işlem sırasında B kefesine eklenen ağırlık kaç gramdır?\nA) 10 B) 15 C) 30 D) 35 E) 40",
+     "answer": "E"
+    },
+    {
+     "n": 11,
+     "img": "tem-11.webp",
+     "w": 743,
+     "h": 574,
+     "page": 24,
+     "text": "Kenar uzunluğu a birim olan bir kare, şekildeki gibi dört bölgeye ayrıldığında I numaralı bölge kenar uzunluğu b birim olan bir kare belirtmektedir.\nBu koşulu sağlayan her a ve b sayısı için\nifadesi hangi iki bölgenin alanları toplamına eşittir?\nA) I ve II B) I ve IV C) II ve III\nD) II ve IV E) III ve IV",
+     "answer": "B"
+    },
+    {
+     "n": 12,
+     "img": "tem-12.webp",
+     "w": 743,
+     "h": 237,
+     "page": 24,
+     "text": "Bir n doğal sayısının 9 katı, her bir basamağında 3 rakamı bulunan bir sayıya eşitse n sayısına üçsel sayı denir. Buna göre, en küçük üçsel sayının rakamları toplamı kaçtır?\nA) 7 B) 8 C) 9 D) 10 E) 11",
+     "answer": "D"
+    },
+    {
+     "n": 13,
+     "img": "tem-13.webp",
+     "w": 718,
+     "h": 663,
+     "page": 25,
+     "text": "Aşağıdaki Venn şemasında  A harfi ile başlayan isimler kümesi A,  N harfi ile biten isimler kümesi N,  5 harfli isimler kümesi B ile gösterilmiştir.\nBuna göre,\nkümesinin elemanlarından kaç tanesi şekildeki boyalı bölgeler ile gösterilen kümenin elemanıdır?\nA) 1 B) 2 C) 3 D) 4 E) 5",
+     "answer": "C"
+    },
+    {
+     "n": 14,
+     "img": "tem-14.webp",
+     "w": 743,
+     "h": 724,
+     "page": 25,
+     "text": "Dik koordinat düzleminde f, g ve h fonksiyonlarının grafikleri şekilde verilmiştir.\nBuna göre, koşulunu sağlayan bir a gerçel sayısı için\nI. olduğunda olur.\nII. olduğunda olur.\nIII. olduğunda olur. ifadelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) I ve III",
+     "answer": "A"
+    },
+    {
+     "n": 15,
+     "img": "tem-15.webp",
+     "w": 743,
+     "h": 549,
+     "page": 25,
+     "text": "P(x) bir polinom olmak üzere, eşitliğini sağlayan a sayısına bu polinomun bir kökü denir. P(x) ve R(x) polinomları için\neşitlikleri veriliyor. Buna göre,\nI. –1\nII. 0\nIII. 1 sayılarından hangileri R(x) polinomunun köküdür?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) II ve III",
+     "answer": "B"
+    },
+    {
+     "n": 16,
+     "img": "tem-16.webp",
+     "w": 718,
+     "h": 703,
+     "page": 26,
+     "text": "Türkiye’deki 81 ilin tamamını kapsayan bir projede; önce her bir ile p tane park yapılması, sonra da yapılan her bir parka a tane ağaç dikilmesi planlanmıştır. Fakat, bu planda yapılacak park ve dikilecek ağaç sayısı yeterli bulunmamış ve önce her bir ile yapılması planlanan park sayısından 1 fazla sayıda park yapılmış, sonra da yapılan her bir parka dikilmesi planlanan sayıdan 1 fazla sayıda ağaç dikilmiştir. Buna göre, son durumda dikilen toplam ağaç sayısı ile başlangıçta dikilmesi planlanan toplam ağaç sayısı arasındaki fark aşağıdakilerin hangisinde doğru olarak verilmiştir?\nA) 162\nB)\nC)\nD)\nE)",
+     "answer": "E"
+    },
+    {
+     "n": 17,
+     "img": "tem-17.webp",
+     "w": 718,
+     "h": 481,
+     "page": 26,
+     "text": "Bir veri grubundaki sayılar küçükten büyüğe doğru sıralandığında veri sayısı tek ise ortadaki sayıya, veri sayısı çift ise ortadaki iki sayının aritmetik ortalamasına o veri grubunun medyanı (ortanca), veri grubunda en çok tekrar eden sayıya ise o veri grubunun modu (tepe değer) denir. Tam sayılardan oluşan ve küçükten büyüğe doğru sıralanmış 6, x, 10, y, 14, z, 23 veri grubunda sadece iki değer birbirine eşittir. Bu veri grubunun mod, medyan ve aritmetik ortalama değerleri birbirine eşit olduğuna göre, z değeri kaçtır?\nA) 22 B) 21 C) 18 D) 16 E) 15",
+     "answer": "A"
+    },
+    {
+     "n": 18,
+     "img": "tem-18.webp",
+     "w": 743,
+     "h": 645,
+     "page": 26,
+     "text": "Belirli bir bölgede ev ve arsa alım satım işlemi yapan Ali Bey’in bu işlemlerde kullandığı birim fiyatlar tabloda verilmiştir.\nAli Bey, 450 000 TL’ye aldığı bir evin satışından elde ettiği paranın tamamı ile bir arsa almış ve sonra bu arsayı da satmıştır. Buna göre, Ali Bey’in bu arsa satışından elde ettiği kâr kaç TL’dir?\nA) 90 000 B) 105 000 C) 110 000\nD) 120 000 E) 125 000",
+     "answer": "D"
+    },
+    {
+     "n": 19,
+     "img": "tem-19.webp",
+     "w": 743,
+     "h": 370,
+     "page": 26,
+     "text": "Üniversitede tanışan üç arkadaşın, tanıştıkları zamanki yaş ortalaması 20’dir. Belirli bir süre geçtikten sonra, bu üç arkadaş birer çocuğuyla birlikte bir araya gelmiş ve bu altı kişinin yaş ortalamasının yine 20 olduğu görülmüştür. Bu üç arkadaşın, çocuklarıyla aralarındaki yaş farklarının 28, 30 ve 32 olduğu bilinmektedir.\nBuna göre, bu üç arkadaş tanıştıktan kaç yıl sonra bir araya gelmiştir?\nA) 15 B) 16 C) 18 D) 20 E) 21",
+     "answer": "A"
+    },
+    {
+     "n": 20,
+     "img": "tem-20.webp",
+     "w": 718,
+     "h": 428,
+     "page": 27,
+     "text": "Kirazın kilogramını K TL’den, muzun kilogramını ise M TL’den satan bir manava gelen bir müşteri, 3 kg kiraz ve 3 kg muz alıp manava 30 TL veriyor. Sonrasında manav ile müşteri arasında aşağıdaki konuşma geçiyor. Manav: “Hiç bozuk param yok. Bunun yerine 1 kg kiraz daha vereyim.” Müşteri: “Daha fazla kiraz istemiyorum. Bunun yerine bana 1 kg muz daha ver, ben de sana 3 TL daha vereyim.”\nBuna göre, toplamı kaçtır?\nA) 7 B) 7,5 C) 8 D) 8,5 E) 9",
+     "answer": "E"
+    },
+    {
+     "n": 21,
+     "img": "tem-21.webp",
+     "w": 743,
+     "h": 753,
+     "page": 27,
+     "text": "Belirli sayıda A, B ve C marka topların bulunduğu bir spor salonunda aynı marka olan her bir top eşit ağırlıktadır. Bu topların sayıca dağılımı 1. grafikte, toplam ağırlıklarının dağılımı ise 2. grafikte gösterilmiştir.\nA, B ve C marka topların her birinin ağırlığı sırasıyla KA, KB ve KC olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?\nA) B)\nC) D)\nE)",
+     "answer": "E"
+    },
+    {
+     "n": 22,
+     "img": "tem-22.webp",
+     "w": 743,
+     "h": 396,
+     "page": 27,
+     "text": "Bir ayakkabı fabrikasında üretilen her bir ayakkabının A ve B standartlarına göre belirlenen numara değerleri arasında doğrusal bir ilişki bulunmaktadır. Bu fabrikada üretilen en küçük ayakkabının numara değeri A standardında 34, B standardında 7; en büyük ayakkabının numara değeri ise A standardında 46, B standardında 13’tür.\nBuna göre, B standardında numara değeri 11,5 olan bir ayakkabının, A standardındaki numara değeri kaçtır?\nA) 43 B) 42 C) 41 D) 40 E) 39",
+     "answer": "A"
+    },
+    {
+     "n": 23,
+     "img": "tem-23.webp",
+     "w": 718,
+     "h": 600,
+     "page": 28,
+     "text": "Defne soldaki hesap makinesinde 29 sayısı ile iki basamaklı bir doğal sayıyı topluyor.\nDefne’nin kardeşi Burcu ise rakamları bilmediği için ablasının bastığı tuşlarla aynı konumdaki tuşlara aynı sırada sağdaki hesap makinesinde basıyor. Burcu’nun elde ettiği sonuç 95 olduğuna göre, Defne’nin elde ettiği sonuç kaçtır?\nA) 100 B) 103 C) 105 D) 107 E) 110",
+     "answer": "D"
+    },
+    {
+     "n": 24,
+     "img": "tem-24.webp",
+     "w": 718,
+     "h": 490,
+     "page": 28,
+     "text": "Arif bir tarifte, yaş mısırın kurutulduğunda ağırlığının % 20 oranında azaldığını, kurutulmuş mısırın ise patlatıldığında ağırlığının % 10 oranında azaldığını okumuştur. Sonra, bu oranlara uygun olarak 720 gram patlamış mısır elde etmek için yeterli miktarda yaş mısır satın almıştır. Arif, aldığı yaş mısırın tamamını kurutup patlattıktan sonra istediği miktardan daha az patlamış mısır elde etmiş ve bu durumun tarifteki bir hatadan kaynaklandığını, % 20 olarak yazılan oranın aslında % 30 olması gerektiğini fark etmiştir. Buna göre, Arif’in elde ettiği patlamış mısır miktarı kaç gramdır?\nA) 630 B) 640 C) 660 D) 680 E) 690",
+     "answer": "A"
+    },
+    {
+     "n": 25,
+     "img": "tem-25.webp",
+     "w": 743,
+     "h": 702,
+     "page": 28,
+     "text": "Filiz bir miktar özdeş karton bardağı iç içe koyarak bardak kuleleri oluşturuyor. Art arda olan her iki bardağın tabanları arasındaki uzaklık, oluşturduğu tüm bardak kulelerinde birbirine eşit oluyor. Sonra, bu kuleleri masanın üzerine koyarak yüksekliklerini ölçüyor.\nFiliz, 6 ve 9 bardaklı iki kulenin yükseklikleri toplamının 18 bardaklı kulenin yüksekliğine eşit olduğunu görüyor. Buna göre, 8 ve 12 bardaklı iki kulenin yükseklikleri toplamı kaç bardaklı kulenin yüksekliğine eşit olur?\nA) 23 B) 24 C) 26 D) 27 E) 29",
+     "answer": "A"
+    },
+    {
+     "n": 26,
+     "img": "tem-26.webp",
+     "w": 718,
+     "h": 561,
+     "page": 29,
+     "text": "Bir açılışa katılan 25 davetlinin her biri için mandalina suyu, nar suyu ve portakal suyunun her birinden birer bardak hazırlanmış ve davetlilere ikram edilmiştir. İkram edilen bu içeceklerle ilgili aşağıdakiler bilinmektedir.  Tüm davetliler en az bir çeşit içecek almıştır.  Aynı çeşit içecekten birden fazla bardak alan davetli bulunmamaktadır.  Yalnızca iki çeşit içecek alan davetli bulunmamaktadır. Açılış sonunda 7 bardak mandalina suyu, 8 bardak nar suyu ve 9 bardak portakal suyunun alınmadığı belirlenmiştir.\nBuna göre, bu açılışta üç çeşit içecek alan davetli sayısı kaçtır?\nA) 7 B) 9 C) 11 D) 13 E) 15",
+     "answer": "D"
+    },
+    {
+     "n": 27,
+     "img": "tem-27.webp",
+     "w": 743,
+     "h": 796,
+     "page": 29,
+     "text": "Aşağıda, 12 kalem ve 1’den 9’a kadar birbirinden farklı rakamlarla numaralandırılacak 9 topun görünümü verilmiştir.\nŞekilde, her bir kalemin yazan ucunun gösterdiği topun numarası kalemin yazmayan ucunun gösterdiği topun numarasından büyüktür. Örneğin, yukarıdaki şekilde B sayısı A sayısından büyüktür.\nBuna göre, toplamı kaçtır?\nA) 13 B) 14 C) 15 D) 16 E) 17",
+     "answer": "E"
+    },
+    {
+     "n": 28,
+     "img": "tem-28.webp",
+     "w": 718,
+     "h": 796,
+     "page": 30,
+     "text": "Bir anaokulunda; sarı renkli küplerden oluşan dört basamaklı bir oyuncağın en üst basamağında bulunan bir çocuk, şekilde gösterilen mavi renkli minderlerden herhangi birine ulaşmak istemektedir.\nBu çocuk ilk üç adımda, bulunduğu küple ortak ayrıta sahip olan bir basamak aşağıdaki küplerden herhangi birine, son adımda ise bulunduğu küple ortak ayrıta sahip olan minderlerden herhangi birine zıplayacaktır. Buna göre, bu çocuk minderlere kaç farklı yoldan ulaşabilir?\nA) 8 B) 12 C) 16 D) 18 E) 20",
+     "answer": "C"
+    },
+    {
+     "n": 29,
+     "img": "tem-29.webp",
+     "w": 718,
+     "h": 365,
+     "page": 30,
+     "text": "Bir elektronik tartı; her ölçümde, üzerine konulan ağırlığı % 20 olasılıkla gerçek ağırlığından 1 kilogram fazla, % 30 olasılıkla gerçek ağırlığından 1 kilogram az, % 50 olasılıkla da doğru tartmaktadır. Gerçek ağırlıkları sırasıyla 80 ve 81 kilogram olan Ali ile Mehmet bu tartıda birer kere tartılacaklardır. Buna göre, ölçüm sonunda Ali ile Mehmet’in ağırlıklarının birbirine eşit çıkma olasılığı yüzde kaçtır?\nA) 40 B) 35 C) 30 D) 25 E) 20",
+     "answer": "D"
+    },
+    {
+     "n": 30,
+     "img": "tem-30.webp",
+     "w": 743,
+     "h": 561,
+     "page": 30,
+     "text": "Amblem tasarlayan Hande, Şekil 1’deki ikizkenar üçgen biçimindeki kartondan dört tanesini bir masa üzerinde aralarında boşluk bırakmadan birleştirerek her birinin tamamen göründüğü Şekil 2’deki deseni elde ediyor.\nBuna göre, x açısının ölçüsü kaç derecedir?\nA) 15 B) 20 C) 30 D) 36 E) 48",
+     "answer": "D"
+    },
+    {
+     "n": 31,
+     "img": "tem-31.webp",
+     "w": 743,
+     "h": 624,
+     "page": 30,
+     "text": "Doğrusal bir yol üzerinde, aralarındaki uzaklık 9 metre olan 3 ve 5 metre yüksekliğindeki iki lamba direği ve bu direklerin arasında bulunan 1 metre yüksekliğindeki bir çubuk şekilde gösterilmiştir.\nDirekler üzerindeki lambaların çubuğun her iki tarafında oluşturduğu gölgelerin boyları birbirine eşittir. Buna göre, lambalardan birinin oluşturduğu gölgenin boyu kaç metredir?\nA) 1 B) 1,2 C) 1,5 D) 1,8 E) 2",
+     "answer": "C"
+    },
+    {
+     "n": 32,
+     "img": "tem-32.webp",
+     "w": 718,
+     "h": 640,
+     "page": 31,
+     "text": "Uzunluğu 20 metre olan mavi renkli elektrik direği, fırtına nedeniyle tam ortadan kırılmış ve direğin uç noktası şekilde görüldüğü gibi direğe 8 metre uzaklıkta bulunan duvarın üzerine gelmiştir.\nBuna göre, duvarın yüksekliği kaç metredir?\nA) 2 B) 3 C) 4 D) 5 E) 6",
+     "answer": "C"
+    },
+    {
+     "n": 33,
+     "img": "tem-33.webp",
+     "w": 718,
+     "h": 790,
+     "page": 31,
+     "text": "Aşağıda, dikdörtgen biçiminde bir televizyon ekranı ile köşegeni televizyonun üst kenarında bulunan kare şeklindeki bir dantelin yarısı gösterilmiştir.\nBu dantelin ekranın üzerinde kalan köşeleri, aşağıdaki gibi düşey doğrultuda 2 birim aşağı kaydırıldığında, dantelin ekranın üzerinde kapladığı alanın ilk duruma göre 16 birimkare arttığı görülüyor.\nBuna göre, dantelin alanı kaç birimkaredir?\nA) 48 B) 49 C) 50 D) 56 E) 64",
+     "answer": "C"
+    },
+    {
+     "n": 34,
+     "img": "tem-34.webp",
+     "w": 743,
+     "h": 752,
+     "page": 31,
+     "text": "Dikdörtgen şeklinde bir kâğıt; önce kısa kenarına paralel olan AB doğrusu boyunca Şekil 1’deki gibi ok yönünde, sonra uzun kenarına paralel olan CD doğrusu boyunca Şekil 2’deki gibi ok yönünde katlanarak Şekil 3 elde ediliyor.\nSon şekilde oluşan dikdörtgenlerin alanları a, b, c ve d birimkaredir. Buna göre, başlangıçta kullanılan kâğıdın alanının a, b, c ve d türünden ifadesi aşağıdakilerden hangisidir?\nA) B)\nC) D)\nE)",
+     "answer": "D"
+    },
+    {
+     "n": 35,
+     "img": "tem-35.webp",
+     "w": 718,
+     "h": 702,
+     "page": 32,
+     "text": "Birim karelerden oluşan ve her birim karenin alanının 1 olduğu bir harita üzerinde A, B, C, D ve E köylerinin konumları şekildeki gibi gösterilmiştir.\nO noktasında bulunan bir helikopterin 4 kilometre uçmasına yetecek kadar yakıtı bulunmaktadır. Bu helikopterin ulaşabileceği en uzak köy aşağıdakilerden hangisidir?\nA) A B) B C) C D) D E) E",
+     "answer": "B"
+    },
+    {
+     "n": 36,
+     "img": "tem-36.webp",
+     "w": 743,
+     "h": 664,
+     "page": 32,
+     "text": "Yarıçapı r olan bir dairenin alanı formülü ile hesaplanır. Bir arabanın yarım daire biçimindeki arka camında O noktası etrafında dönebilen bir silecek bulunmaktadır. Bu silecek, cam üzerinde O noktasına uzaklığı en az 1 birim, en fazla 5 birim olan noktaları temizlemektedir. Çalıştırılan bu silecek şekildeki gibi döndüğünde sileceğin temizlediği alan camın alanının yarısı olmaktadır.\nBuna göre, camın yarıçapı kaç birimdir?\nA) B) C)\nD) E)",
+     "answer": "A"
+    },
+    {
+     "n": 37,
+     "img": "tem-37.webp",
+     "w": 743,
+     "h": 600,
+     "page": 32,
+     "text": "n kenarlı bir düzgün çokgenin bir iç açısının ölçüsü\nolarak hesaplanır.\nŞekilde, birer kenarı ortak olan bir düzgün dokuzgen ve bir düzgün beşgen ile bu çokgenlerin birer köşesini birleştiren mavi renkli bir doğru parçası verilmiştir.\nBuna göre, x açısının ölçüsü kaç derecedir?\nA) 64 B) 66 C) 68 D) 70 E) 72",
+     "answer": "B"
+    },
+    {
+     "n": 38,
+     "img": "tem-38.webp",
+     "w": 718,
+     "h": 978,
+     "page": 33,
+     "text": "Dik koordinat düzleminde A(a, b) ve B(c, d) noktaları arasındaki uzaklık\nformülüyle hesaplanır. Aşağıdaki ölçeklendirilmiş haritada; A, B ve C noktalarının dik koordinat düzlemindeki koordinatları belirli bir uzunluk birimine göre verilmiştir.\nİki nokta arasındaki uzaklığı hesaplayan bir harita programı, A(2, 8) ile B(10, 14) noktaları arasındaki mavi çizgi ile gösterilen uzaklığı 6 kilometre olarak hesaplıyor.\nBuna göre, bu harita programı A ile C noktaları arasındaki mavi çizgi ile gösterilen uzaklığı kaç kilometre olarak hesaplar?\nA) 7,8 B) 8,1 C) 9,6 D) 10,4 E) 11,7",
+     "answer": "A"
+    },
+    {
+     "n": 39,
+     "img": "tem-39.webp",
+     "w": 743,
+     "h": 473,
+     "page": 33,
+     "text": "Başlangıçta tüm yüzleri beyaz renkli olan bir dikdörtgenler prizmasının bir yüzü kırmızı, bir yüzü mavi ve bir yüzü sarı renge boyandığında  kırmızı boyalı yüz haricindeki yüzlerinin alanları toplamı 82 birimkare,  mavi boyalı yüz haricindeki yüzlerinin alanları toplamı 79 birimkare,  sarı boyalı yüz haricindeki yüzlerinin alanları toplamı 74 birimkare olarak hesaplanıyor. Buna göre, bu dikdörtgenler prizmasının yüzey alanı kaç birimkaredir?\nA) 90 B) 92 C) 94 D) 96 E) 98",
+     "answer": "C"
+    },
+    {
+     "n": 40,
+     "img": "tem-40.webp",
+     "w": 743,
+     "h": 614,
+     "page": 33,
+     "text": "Yarıçapı r ve yüksekliği h olan bir dik dairesel silindirin hacmi formülüyle hesaplanır. Yükseklikleri eşit, içleri boş ve tabanları birbirine paralel olacak şekilde iç içe bulunan iki dik dairesel silindirin üzerinde iki musluk bulunmaktadır. Bu musluklardan biri içteki silindire, diğeri ise silindirler arasında kalan bölgeye birim zamanda aynı miktarda su doldurmaktadır. Bu musluklar aynı anda açılıp içteki silindirin tamamı dolduğu an musluklar kapatılıyor. Son durumda, içteki silindirde bulunan suyun yüksekliği, silindirler arasında kalan bölgedeki suyun yüksekliğinin 4 katı oluyor.\nBuna göre, dıştaki silindirin yarıçapının içteki silindirin yarıçapına oranı kaçtır?\nA) B) C)\nD) 2 E) 3",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "code": "FEN",
+   "title": "FEN BİLİMLERİ TESTİ",
+   "groups": [],
+   "questions": [
+    {
+     "n": 1,
+     "img": "fen-01.webp",
+     "w": 718,
+     "h": 361,
+     "page": 34,
+     "text": "Bilimsel bilgiye ulaşmak için;\nI. deney,\nII. gözlem,\nIII. akıl yürütme\neylemlerinden hangileri kullanılabilir?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) I, II ve III",
+     "answer": "E",
+     "subject": "Fizik"
+    },
+    {
+     "n": 2,
+     "img": "fen-02.webp",
+     "w": 743,
+     "h": 1196,
+     "page": 34,
+     "text": "Bir hareketlinin zamana göre aldığı yol, aşağıdaki tabloda verilmiştir.\nBuna göre, bu hareketlinin sürat-zaman grafiği aşağıdakilerden hangisi gibi olabilir?\nA) B)\nC) D)\nE)",
+     "answer": "C",
+     "subject": "Fizik"
+    },
+    {
+     "n": 3,
+     "img": "fen-03.webp",
+     "w": 718,
+     "h": 511,
+     "page": 35,
+     "text": "Ahsen, tamamen su dolu bir taşırma kabına suda çözünmeyen K ve L katı cisimlerini ayrı ayrı yavaşça bıraktığında; her ikisinin eşit hacimde su taşırdığını gözlemliyor. Ahsen’in bu gözlemine göre;\nI. K ve L cisimlerine suyun uyguladığı kaldırma kuvvetleri eşittir.\nII. K ve L cisimlerinin hacimleri eşittir.\nIII. K ve L cisimlerinin özkütleleri eşittir. yargılarından hangileri kesinlikle doğrudur?\nA) Yalnız I B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "A",
+     "subject": "Fizik"
+    },
+    {
+     "n": 4,
+     "img": "fen-04.webp",
+     "w": 718,
+     "h": 574,
+     "page": 35,
+     "text": "Hava sıcaklığının deniz suyu sıcaklığından yüksek olduğu bir yaz günü, Akdeniz sahilinde deniz kenarında oynamakta olan bir çocuk, denizden bir kova su alıyor. Deniz suyunun homojen olduğu bilindiğine göre, deniz suyu ve kovadaki su ile ilgili;\nI. Bir kova su aldığı anda kovadaki suyun öz ısısı denizdeki suyun öz ısısına eşittir.\nII. Kovadaki suyun ısı sığası denizdeki suyun ısı sığasına eşittir.\nIII. Kısa bir süre sonra kovadaki suyun sıcaklığı deniz suyunun sıcaklığına göre daha fazla artacaktır. yargılarından hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) II ve III",
+     "answer": "D",
+     "subject": "Fizik"
+    },
+    {
+     "n": 5,
+     "img": "fen-05.webp",
+     "w": 743,
+     "h": 570,
+     "page": 35,
+     "text": "Elektriksel olarak nötr olmadığı bilinen K, L ve M iletken küreleri ayrı ayrı birbirlerine yaklaştırılıyor. Küreler arası elektriksel etkileşmelerden dolayı K küresinin L küresini ittiği, L küresinin ise M küresini çektiği gözleniyor. Buna göre, kürelerin yüklerinin cinsleri ile ilgili aşağıdakilerden hangisi doğru olabilir?\nK küresi L küresi M küresi\nA) Pozitif Pozitif Pozitif\nB) Negatif Negatif Negatif\nC) Negatif Pozitif Pozitif\nD) Negatif Negatif Pozitif\nE) Pozitif Negatif Negatif",
+     "answer": "D",
+     "subject": "Fizik"
+    },
+    {
+     "n": 6,
+     "img": "fen-06.webp",
+     "w": 743,
+     "h": 472,
+     "page": 35,
+     "text": "Aydınlanma ile ilgili kavramlardan; ışık şiddetinin birimi cd, ışık akısının birimi lm ve aydınlanma şiddetinin birimi lüx’tür. Buna göre;\nI. kaynağın ışık şiddeti,\nII. toplam ışık akısı,\nIII. aydınlanma şiddeti değişkenlerinden hangilerinin büyüklüğü ışık kaynağına olan uzaklığa bağlı olarak değişir?\nA) Yalnız I B) Yalnız III C) I ve II\nD) II ve III E) I, II ve III",
+     "answer": "B",
+     "subject": "Fizik"
+    },
+    {
+     "n": 7,
+     "img": "fen-07.webp",
+     "w": 718,
+     "h": 1337,
+     "page": 36,
+     "text": "I ışık ışınının K ortamından L ve M ortamlarına geçişi Şekil I ve Şekil II’de verilmiştir.\nBuna göre I ışık ışını L ortamından M ortamına geçerken;\nşekillerindeki yollardan hangilerini izleyebilir?\nA) Yalnız I B) I ve IV C) II ve III\nD) I, II ve III E) II, III ve IV",
+     "answer": "E",
+     "subject": "Fizik"
+    },
+    {
+     "n": 8,
+     "img": "fen-08.webp",
+     "w": 743,
+     "h": 330,
+     "page": 36,
+     "text": "I. Kütlenin korunumu kanunu\nII. Sabit oranlar kanunu\nIII. Katlı oranlar kanunu Yukarıdaki kimya kanunlarından hangileri Dalton Atom Kuramı ile açıklanabilir?\nA) Yalnız I B) Yalnız II C) I ve III\nD) II ve III E) I, II ve III",
+     "answer": "E",
+     "subject": "Kimya"
+    },
+    {
+     "n": 9,
+     "img": "fen-09.webp",
+     "w": 743,
+     "h": 432,
+     "page": 36,
+     "text": "4Be, 6C, 9F elementleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?\nA) C elementi metal olarak sınıflandırılır.\nB) Birinci iyonlaşma enerjisi en küçük olan element F’dir.\nC) Atom yarıçapı en büyük olan element Be’dir.\nD) Be’nin elektron alma eğilimi, C’ninkinden daha fazladır.\nE) C’nin elektronegatifliği, F’nin elektronegatifliğinden daha büyüktür.",
+     "answer": "C",
+     "subject": "Kimya"
+    },
+    {
+     "n": 10,
+     "img": "fen-10.webp",
+     "w": 718,
+     "h": 694,
+     "page": 37,
+     "text": "NaCl, HCl, Cl2 maddelerindeki atom veya iyonlar arası bağ türleri aşağıdakilerin hangisinde doğru olarak verilmiştir?\nA) iyonik polar apolar kovalent kovalent\nB) polar polar apolar kovalent kovalent kovalent\nC) iyonik iyonik polar kovalent\nD) apolar apolar apolar kovalent kovalent kovalent\nE) iyonik apolar polar kovalent kovalent",
+     "answer": "A",
+     "subject": "Kimya"
+    },
+    {
+     "n": 11,
+     "img": "fen-11.webp",
+     "w": 718,
+     "h": 401,
+     "page": 37,
+     "text": "Sıvıların buhar basıncı ve kaynama sıcaklığıyla ilgili,\nI. Aynı sıcaklıkta buhar basıncı büyük olan sıvının kaynama sıcaklığı da büyüktür.\nII. Ağzı açık bir kapta sıvının buhar basıncı atmosfer basıncına eşit olduğunda sıvı kaynamaya başlar.\nIII. Sıcaklık arttıkça sıvının buhar basıncı artar. yargılarından hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) I ve III\nD) II ve III E) I, II ve III",
+     "answer": "D",
+     "subject": "Kimya"
+    },
+    {
+     "n": 12,
+     "img": "fen-12.webp",
+     "w": 743,
+     "h": 401,
+     "page": 37,
+     "text": "Mürekkeplerle ilgili,\nI. Renklendirici olarak pigment ya da boya içerirler.\nII. Kolay kurumaları amacıyla çözücü olarak sudan daha uçucu organik sıvılar kullanılabilir.\nIII. Uygulanan yüzeye tutunmaları için bağlayıcı içerirler. ifadelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) I, II ve III",
+     "answer": "E",
+     "subject": "Kimya"
+    },
+    {
+     "n": 13,
+     "img": "fen-13.webp",
+     "w": 743,
+     "h": 567,
+     "page": 37,
+     "text": "Sıvı hâlde bulunan aşağıdaki maddelerden üç ayrı kapta 100’er mL yer almaktadır.\nI. kap : C2H5OH (etanol)\nII. kap : CCl4 (karbon tetraklorür)\nIII. kap : C6H14 (heksan) Daha sonra her bir kaba aynı koşullarda 100’er mL saf su ilave edilmiştir. Buna göre kaplardan hangilerinde homojen bir karışım oluşur? (Su ve etanol polar, karbon tetraklorür ve heksan apolar moleküllerdir.)\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve II E) II ve III",
+     "answer": "A",
+     "subject": "Kimya"
+    },
+    {
+     "n": 14,
+     "img": "fen-14.webp",
+     "w": 718,
+     "h": 441,
+     "page": 38,
+     "text": "Bileşik Hidrokarbon türü\nI. Alken\nII. Alkol\nIII. Alkan\nYukarıda verilen bileşik-hidrokarbon türü eşleştirmelerinden hangileri doğrudur?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) II ve III",
+     "answer": "D",
+     "subject": "Kimya"
+    },
+    {
+     "n": 15,
+     "img": "fen-15.webp",
+     "w": 743,
+     "h": 1035,
+     "page": 38,
+     "text": "Bir grup öğrenci proje çalışması kapsamında “Işığın, patates bitkisinin filizlenmesi üzerinde olumlu etkisi vardır.” görüşünü ileri sürerek araştırmaya başlıyor. Öğrencilerin bu amaçla yaptığı çalışmaların aşamaları aşağıda verilmiştir.  10 adet patates alınarak her biri uzunlamasına ikiye kesilmiştir.  Her bir patates parçasının üzerindeki göz bölgeleri sayılıp kaydedilmiştir.  Her bir patates parçasının alt kısmı, ıslatılmış kağıt havlulara sarılmış ve kesik kısımları üste gelecek şekilde şeffaf naylon torbalara yerleştirilmiştir.  Naylon torbaların ağızları kapatılarak üzerlerine toplu iğneyle eşit sayıda delik açılmıştır.  Bu şekilde hazırlanan patateslerden yarısı ışık alan yarısı da karanlık ortama konulup diğer koşullar özdeş tutulmuştur.  Öğrenciler bir hafta sonra naylon torbaların ağızlarını açarak her bir patates parçasının üzerindeki filizleri sayarak kaydetmişlerdir. Bu çalışmayı üç kez tekrarlamışlardır.  Bulgularına göre ışığın, filizlenmeyi olumlu yönde etkilediğini kaydetmişlerdir. Öğrencilerin bu proje çalışmasında aşağıdakilerin hangisi yer almaz?\nA) Kontrollü deney yapma B) Gözlem yapma\nC) Teori oluşturma D) Çıkarım yapma\nE) Hipotez oluşturma",
+     "answer": "C",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 16,
+     "img": "fen-16.webp",
+     "w": 718,
+     "h": 1039,
+     "page": 39,
+     "text": "Aşağıdaki şekilde hücre zarında gerçekleşen iki farklı taşıma olayı gösterilmiştir.\nBu taşıma olaylarıyla ilgili,\nI. Madde geçişleri derişim farkına göre kendiliğinden gerçekleşir.\nII. Zar proteinleri işlev görür.\nIII. Hücre tarafından enerji harcanarak gerçekleşir. ifadelerinden hangilerinin her iki taşıma şekli için ortak olduğu söylenebilir?\nA) Yalnız I B) Yalnız II C) I ve II\nD) I ve III E) II ve III",
+     "answer": "B",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 17,
+     "img": "fen-17.webp",
+     "w": 743,
+     "h": 451,
+     "page": 39,
+     "text": "“Aşağıdaki özelliklerden hangisine sahip olması bir hayvanın kuş olduğunun kanıtı sayılır?” Bu sorunun yöneltildiği bir öğrenci, aşağıdakilerden hangisini işaretlerse soruyu doğru cevaplamış olur?\nA) Uçma yeteneğine sahip olma\nB) Kanatlara sahip olma\nC) Yumurtlayarak çoğalma\nD) Sabit vücut sıcaklığına sahip olma\nE) Vücutlarında tüylere sahip olma",
+     "answer": "E",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 18,
+     "img": "fen-18.webp",
+     "w": 743,
+     "h": 411,
+     "page": 39,
+     "text": "Soğan kökü hücrelerinde hücre bölünmesi incelenirken aşağıdaki olaylardan hangisiyle karşılaşılmaz?\nA) Çekirdek zarının parçalanması\nB) Kromatin ipliklerin kısalıp kalınlaşması\nC) İğ ipliklerinin oluşumu\nD) Kromatitlerin hücrenin kutuplarına çekilmesi\nE) Sitokinezin boğumlanmayla gerçekleşmesi",
+     "answer": "E",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 19,
+     "img": "fen-19.webp",
+     "w": 718,
+     "h": 1534,
+     "page": 40,
+     "text": "Meyve sineklerinde eşey kromozomları dişilerde XX, erkeklerde XY'dir. Göz renginden sorumlu gen, X kromozomu üzerinde yer alır. Kırmızı göz renginden sorumlu alel (R), beyaz göz renginden sorumlu alele (r) baskındır.\n Laboratuvarda yapılan bir deneyde kırmızı gözlü bir dişi, beyaz gözlü bir erkekle çaprazlanarak F1 dölü (kırmızı gözlü erkek ve dişi, beyaz gözlü erkek ve dişi bireyler) elde edilmiştir.  Deneyin ikinci aşamasında ise F1 dölünden alınan kırmızı gözlü erkek ve dişi birey çaprazlanarak F2 dölü elde edilmiştir.\nBu deneye göre,\nI. F1 dölündeki beyaz gözlü erkek ve dişi bireylerin oranı yaklaşık olarak birbirine eşittir.\nII. F2 dölünde beyaz gözlü bireylerin ortaya çıkması beklenmez.\nIII. F2 dölünde göz rengi fenotipinin cinsiyetler arasında dağılım oranı bakımından farklılığın olması beklenir.\nyargılarından hangilerine ulaşılabilir?\nA) Yalnız I B) Yalnız II C) Yalnız III\nD) I ve III E) I, II ve III",
+     "answer": "D",
+     "subject": "Biyoloji"
+    },
+    {
+     "n": 20,
+     "img": "fen-20.webp",
+     "w": 743,
+     "h": 409,
+     "page": 40,
+     "text": "Tropikal Yağmur Ormanları biyomuyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?\nA) Tropik ormanda dikey tabakalaşma çok belirgindir.\nB) Ağaç türleri bakımından çok zengindir.\nC) Orman içinde mikroklima farklılaşması görülür.\nD) Yıllık yağış ve sıcaklık ortalamaları yüksektir.\nE) Ekvator çevresinde yer aldığından, bu biyomdaki bitki türleri arasında ışık için rekabet şiddetli değildir.",
+     "answer": "E",
+     "subject": "Biyoloji"
+    }
+   ]
+  }
+ ]
+}

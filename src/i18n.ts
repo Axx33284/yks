@@ -176,10 +176,48 @@ const dict = {
   min: { ar: 'د', tr: 'dk', en: 'min' },
   remaining: { ar: 'متبقٍ', tr: 'kaldı', en: 'left' },
   keyboardHint: {
-    ar: 'لوحة المفاتيح: A–E للإجابة، ← → للتنقل',
-    tr: 'Klavye: A–E cevap, ← → gezin',
-    en: 'Keyboard: A–E to answer, ← → to move',
+    ar: 'لوحة المفاتيح: A–E للإجابة، ← → للتنقل، F للعودة لاحقاً',
+    tr: 'Klavye: A–E cevap, ← → gezin, F sonra dön',
+    en: 'Keyboard: A–E to answer, ← → to move, F to flag',
   },
+  // v3: question bank, builder, flags, video
+  bank: { ar: 'بنك الأسئلة', tr: 'Soru Bankası', en: 'Question bank' },
+  bankDesc: {
+    ar: 'كل أسئلة ÖSYM السابقة مرتّبة حسب المادة',
+    tr: 'Tüm çıkmış ÖSYM soruları derslere göre',
+    en: 'Every past ÖSYM question, sorted by subject',
+  },
+  buildTest: { ar: 'أنشئ اختبارك', tr: 'Kendi testini oluştur', en: 'Build your own test' },
+  buildTestDesc: {
+    ar: 'اختر المواد والسنوات وعدد الأسئلة',
+    tr: 'Ders, yıl ve soru sayısını sen seç',
+    en: 'Pick subjects, years and a question count',
+  },
+  subjects: { ar: 'المواد', tr: 'Dersler', en: 'Subjects' },
+  years: { ar: 'السنوات', tr: 'Yıllar', en: 'Years' },
+  questionCount: { ar: 'عدد الأسئلة', tr: 'Soru sayısı', en: 'Number of questions' },
+  order: { ar: 'الترتيب', tr: 'Sıralama', en: 'Order' },
+  random: { ar: 'عشوائي', tr: 'Karışık', en: 'Shuffled' },
+  byYear: { ar: 'حسب السنة', tr: 'Yıla göre', en: 'By year' },
+  onlyUnsolved: { ar: 'فقط الأسئلة التي لم أحلّها', tr: 'Sadece çözmediklerim', en: 'Only questions I haven’t solved' },
+  available: { ar: 'سؤال متاح', tr: 'uygun soru', en: 'questions available' },
+  selectAll: { ar: 'تحديد الكل', tr: 'Tümünü seç', en: 'Select all' },
+  clearAll: { ar: 'إلغاء الكل', tr: 'Temizle', en: 'Clear' },
+  customTest: { ar: 'اختبار مخصص', tr: 'Özel test', en: 'Custom test' },
+  pickSubject: { ar: 'اختر مادة واحدة على الأقل', tr: 'En az bir ders seç', en: 'Pick at least one subject' },
+  videoSolution: { ar: 'حل بالفيديو', tr: 'Video çözüm', en: 'Video solution' },
+  flag: { ar: 'العودة لاحقاً', tr: 'Sonra dön', en: 'Come back later' },
+  flagged: { ar: 'للمراجعة', tr: 'İşaretli', en: 'Flagged' },
+  flaggedLeft: { ar: 'المعلَّمة للمراجعة:', tr: 'İşaretli:', en: 'Flagged:' },
+  avgTime: { ar: 'متوسط الوقت لكل سؤال', tr: 'Soru başına ortalama', en: 'Average per question' },
+  slow: { ar: 'استغرق وقتاً طويلاً', tr: 'Uzun sürdü', en: 'Took long' },
+  cancelled: {
+    ar: 'ألغت ÖSYM هذا السؤال، فلا يُحتسب',
+    tr: 'Bu soru ÖSYM tarafından iptal edildi, değerlendirilmez',
+    en: 'ÖSYM cancelled this question, so it isn’t scored',
+  },
+  cancelledShort: { ar: 'ملغى', tr: 'İptal', en: 'Cancelled' },
+  legendAnswered: { ar: 'مُجاب', tr: 'Cevaplı', en: 'Answered' },
   wrongShort: { ar: 'خطأ', tr: 'Y', en: 'W' },
   correctShort: { ar: 'صح', tr: 'D', en: 'C' },
 } as const
@@ -229,4 +267,9 @@ export function sectionName(code: string, title: string, lang: Lang) {
 
 export function subjectName(name: string, lang: Lang) {
   return SUBJECT_NAMES[name]?.[lang] ?? name
+}
+
+/** A subject name or a section code (TUR, TEM, MAT…), localized. */
+export function topicName(name: string, lang: Lang) {
+  return SUBJECT_NAMES[name] ? SUBJECT_NAMES[name][lang] : sectionName(name, name, lang)
 }

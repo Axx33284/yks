@@ -289,6 +289,238 @@
      "count": 20
     }
    ]
+  },
+  {
+   "id": "2021-ayt",
+   "type": "AYT",
+   "year": 2021,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2021-tyt",
+   "type": "TYT",
+   "year": 2021,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2020-ayt",
+   "type": "AYT",
+   "year": 2020,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ VE EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2020-tyt",
+   "type": "TYT",
+   "year": 2020,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2019-ayt",
+   "type": "AYT",
+   "year": 2019,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ ve EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2019-tyt",
+   "type": "TYT",
+   "year": 2019,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "2018-ayt",
+   "type": "AYT",
+   "year": 2018,
+   "source": "ÖSYM",
+   "questionCount": 166,
+   "sections": [
+    {
+     "code": "TDE-SB1",
+     "title": "TÜRK DİLİ ve EDEBİYATI-SOSYAL BİLİMLER-1 TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SB2",
+     "title": "SOSYAL BİLİMLER-2 TESTİ",
+     "count": 46
+    },
+    {
+     "code": "MAT",
+     "title": "MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "2018-tyt",
+   "type": "TYT",
+   "year": 2018,
+   "source": "ÖSYM",
+   "questionCount": 125,
+   "sections": [
+    {
+     "code": "TÜR",
+     "title": "TÜRKÇE TESTİ",
+     "count": 40
+    },
+    {
+     "code": "SOS",
+     "title": "SOSYAL BİLİMLER TESTİ",
+     "count": 25
+    },
+    {
+     "code": "TEM",
+     "title": "TEMEL MATEMATİK TESTİ",
+     "count": 40
+    },
+    {
+     "code": "FEN",
+     "title": "FEN BİLİMLERİ TESTİ",
+     "count": 20
+    }
+   ]
   }
  ]
 }

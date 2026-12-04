@@ -29,6 +29,7 @@
   --color-red: var(--red);
   --color-red-text: var(--red-text);
   --color-orange: var(--orange);
+  --color-orange-text: var(--orange-text);
   --color-ring-q: var(--ring-q);
   --color-ring-a: var(--ring-a);
   --color-ring-t: var(--ring-t);
@@ -52,6 +53,7 @@
   --red: #ff3b30;
   --red-text: #d70015;
   --orange: #ff9500;
+  --orange-text: #a84b00;
   --ring-q: #fa114f;
   --ring-a: #34c759;
   --ring-t: #0a84ff;
@@ -77,6 +79,7 @@
   --red: #ff453a;
   --red-text: #ff6961;
   --orange: #ff9f0a;
+  --orange-text: #ffb340;
   --ring-q: #fa114f;
   --ring-a: #a6ff00;
   --ring-t: #00e5ff;

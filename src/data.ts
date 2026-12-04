@@ -134,3 +134,7 @@ export async function cacheExamOffline(exam: Exam, onProgress?: (done: number, t
 export function examTitle(e: { type: string; year: number }) {
   return `${e.year} ${e.type}`
 }
+
+/** Every exam in the index (for the question bank). Each file is cached after the first load. */
+export const loadAllExams = () => loadIndex().then((idx) => Promise.all(idx.map((e) => loadExam(e.id))))
+export const useAllExams = () => useAsync(loadAllExams, [])

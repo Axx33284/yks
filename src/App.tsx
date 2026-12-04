@@ -11,6 +11,8 @@ import Mistakes from './pages/Mistakes'
 import Stats from './pages/Stats'
 import SettingsPage from './pages/Settings'
 import NetCalc from './pages/NetCalc'
+import Bank from './pages/Bank'
+import Builder from './pages/Builder'
 
 function useApplySettings() {
   const { lang, theme } = useStore((s) => s.settings)
@@ -71,6 +73,8 @@ function Shell() {
             <Route path="/stats" element={<Stats />} />
             <Route path="/settings" element={<SettingsPage />} />
             <Route path="/calc" element={<NetCalc />} />
+            <Route path="/bank" element={<Bank />} />
+            <Route path="/build" element={<Builder />} />
             <Route path="*" element={<Home />} />
           </Routes>
         </div>

@@ -2,14 +2,16 @@ import { NavLink } from 'react-router-dom'
 import { useT, type TKey } from '../i18n'
 import { useStore } from '../store'
 import { useIsDark } from './ui'
-import { IconHome, IconMistakes, IconMoon, IconSettings, IconStats, IconSun, IconTests } from './Icons'
+import { IconBank, IconHome, IconMistakes, IconMoon, IconSettings, IconStats, IconSun, IconTests } from './Icons'
 
-const tabs: { to: string; label: TKey; Icon: typeof IconHome }[] = [
+// Five tabs on phones (HIG › Tab bars); Settings lives in the sidebar and in the Home header there.
+const tabs: { to: string; label: TKey; Icon: typeof IconHome; phone?: false }[] = [
   { to: '/', label: 'home', Icon: IconHome },
   { to: '/tests', label: 'tests', Icon: IconTests },
+  { to: '/bank', label: 'bank', Icon: IconBank },
   { to: '/mistakes', label: 'mistakes', Icon: IconMistakes },
   { to: '/stats', label: 'stats', Icon: IconStats },
-  { to: '/settings', label: 'settings', Icon: IconSettings },
+  { to: '/settings', label: 'settings', Icon: IconSettings, phone: false },
 ]
 
 function useBadge() {
@@ -23,7 +25,7 @@ export function TabBar() {
   return (
     <nav className="material fixed inset-x-0 bottom-0 z-30 border-t border-separator safe-bottom lg:hidden" aria-label="Main">
       <div className="mx-auto flex max-w-2xl">
-        {tabs.map(({ to, label, Icon }) => (
+        {tabs.filter((x) => x.phone !== false).map(({ to, label, Icon }) => (
           <NavLink
             key={to}
             to={to}
